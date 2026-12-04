@@ -369,14 +369,20 @@ body.no-symbols .font-warning { display: flex; }
 .ds-btn--primary { background: linear-gradient(var(--button-primary-top), var(--button-primary-bottom)); color: var(--text-on-color); border-color: transparent; }
 .ds-btn--danger { color: var(--text-destructive); }
 .ds-btn--inverse { background: linear-gradient(var(--button-inverse-top), var(--button-inverse-bottom)); color: var(--text-on-inverse); border-color: transparent; }
-.ds-btn--subtle, .ds-btn--link-subtle, .ds-btn--link { height: auto; padding: 0; border: 0; background: none; font-weight: 400; }
+.ds-btn--subtle, .ds-btn--link-subtle, .ds-btn--link { height: auto; padding: 0; gap: 6px; border: 0; background: none; font-weight: 400; line-height: 17px; }
 .ds-btn--subtle { color: var(--accent-primary); }
 .ds-btn--link-subtle { color: var(--text-secondary); text-decoration: underline; }
 .ds-btn--link { color: var(--accent-primary); text-decoration: underline; }
 .ds-btn--compact { height: 31px; padding: 0 10px; }
-.ds-btn--icon { width: 46px; padding: 0; color: var(--icon-default); }
-.ds-btn--icon.ds-btn--compact { width: 31px; }
+/* An icon-only button's icon takes the appearance's label colour. */
+.ds-btn--icon { width: 46px; padding: 0; }
+.ds-btn--icon.ds-btn--compact { width: 36px; }
+.ds-btn--icon:is(.ds-btn--subtle, .ds-btn--link, .ds-btn--link-subtle) { width: auto; }
 .ds-btn:disabled, .ds-btn.is-disabled { background: var(--surface-input-disabled); color: var(--text-disabled); border-color: transparent; cursor: not-allowed; }
+.ds-btn:is(.ds-btn--subtle, .ds-btn--link, .ds-btn--link-subtle):is(:disabled, .is-disabled) { background: none; }
+/* An icon beside a label: Default uses icon/default and both Link appearances text/secondary, as in the library; the others take the label colour. */
+.ds-btn:not(.ds-btn--primary, .ds-btn--inverse, .ds-btn--danger, .ds-btn--subtle, .ds-btn--link, .ds-btn--link-subtle, .ds-btn--icon, .ds-btn--signin, :disabled, .is-disabled) > svg.i { color: var(--icon-default); }
+.ds-btn:is(.ds-btn--link, .ds-btn--link-subtle):not(.ds-btn--icon, :disabled, .is-disabled) > svg.i { color: var(--text-secondary); }
 .ds-btn--fill { width: 100%; }
 
 /* Tag */

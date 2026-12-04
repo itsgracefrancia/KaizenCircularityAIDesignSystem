@@ -46,69 +46,139 @@ Inline actions, as accent text with no padding.
 
 ## Spacing
 
-Default is 39 high; Compact is 31 high and goes in settings rows and dense toolbars.
+### Default spacing
+39 high. Use it everywhere except dense rows.
 
-```example Default and compact
-<button class="ds-btn ds-btn--primary">Default</button>
-<button class="ds-btn ds-btn--primary ds-btn--compact">Compact</button>
-<button class="ds-btn">Default</button>
-<button class="ds-btn ds-btn--compact">Compact</button>
+```example Default spacing
+<button class="ds-btn ds-btn--primary">Save</button>
+<button class="ds-btn">Cancel</button>
+<button class="ds-btn ds-btn--danger">Delete</button>
+<button class="ds-btn ds-btn--inverse">Start new task</button>
+```
+
+### Compact spacing
+31 high, for settings rows and dense toolbars. Subtle looks the same at both spacings.
+
+```example Compact spacing
+<button class="ds-btn ds-btn--primary ds-btn--compact">Save</button>
+<button class="ds-btn ds-btn--compact">Cancel</button>
+<button class="ds-btn ds-btn--danger ds-btn--compact">Delete</button>
+<button class="ds-btn ds-btn--inverse ds-btn--compact">Start new task</button>
 ```
 
 ## States
 
-Any filled appearance can be disabled.
+### Disabled
+Every filled appearance turns the same grey, with no border.
 
 ```example Disabled
 <button class="ds-btn ds-btn--primary" disabled>Save</button>
 <button class="ds-btn" disabled>Cancel</button>
+<button class="ds-btn ds-btn--danger" disabled>Delete</button>
+<button class="ds-btn ds-btn--inverse" disabled>Start new task</button>
+```
+
+### Disabled subtle
+Grey text, still with no fill.
+
+```example Disabled subtle
+<button class="ds-btn ds-btn--subtle" disabled><i class="i" data-i="add"></i>Add</button>
+<button class="ds-btn ds-btn--subtle" disabled>Clear all</button>
 ```
 
 ## With icons
 
-### Icon before and icon after
+Icons are Small (16).
 
-```example Icon before and icon after
+### Icon before
+
+```example Icon before
 <button class="ds-btn ds-btn--primary"><i class="i" data-i="add"></i>Add user</button>
+<button class="ds-btn"><i class="i" data-i="refresh"></i>Refresh</button>
+<button class="ds-btn ds-btn--danger"><i class="i" data-i="delete_forever"></i>Delete</button>
+<button class="ds-btn ds-btn--subtle"><i class="i" data-i="add"></i>Add</button>
+```
+
+### Icon after
+
+```example Icon after
 <button class="ds-btn ds-btn--primary">Next<i class="i" data-i="arrow_forward"></i></button>
+<button class="ds-btn">Open<i class="i" data-i="open_in_new"></i></button>
 ```
 
 ### Icon only
-
-Default appearance, 46 × 39 at Default spacing. The icon is Small (16).
+46 × 39 at Default spacing and 36 × 31 at Compact. The icon takes the label's colour.
 
 ```example Icon only
 <button class="ds-btn ds-btn--icon" aria-label="Menu"><i class="i" data-i="dehaze"></i></button>
 <button class="ds-btn ds-btn--icon" aria-label="Notifications"><i class="i" data-i="notifications"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--primary" aria-label="Add"><i class="i" data-i="add"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--danger" aria-label="Delete"><i class="i" data-i="delete_forever"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--inverse" aria-label="Add"><i class="i" data-i="add"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--subtle" aria-label="Add"><i class="i" data-i="add"></i></button>
+```
+
+```example Icon only, compact
 <button class="ds-btn ds-btn--icon ds-btn--compact" aria-label="Previous page"><i class="i" data-i="chevron_left"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--compact" aria-label="Next page"><i class="i" data-i="chevron_right"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--compact" aria-label="Close"><i class="i" data-i="close"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--compact ds-btn--primary" aria-label="Add"><i class="i" data-i="add"></i></button>
+```
+
+```example Icon only, disabled
+<button class="ds-btn ds-btn--icon" disabled aria-label="Add"><i class="i" data-i="add"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--compact" disabled aria-label="Previous page"><i class="i" data-i="chevron_left"></i></button>
+<button class="ds-btn ds-btn--icon ds-btn--subtle" disabled aria-label="Add"><i class="i" data-i="add"></i></button>
 ```
 
 # Specs
 
+## Anatomy
+
+```tree
+Button        39 high (Default) or 31 (Compact); hugs its label
+              padding 10/15 (Compact 6/10), gap 5, radius 5
+  Icon before   Small (16), optional
+  Label         body/strong
+  Icon after    Small (16), optional
+```
+
+Subtle has no fill and no padding: it hugs its label, 17 high, with a gap of 6.
+
 ## Spacing
 
-| Spacing | Height | Padding | Use |
-|---|---|---|---|
-| Default | 39 | 10/15 | Everywhere else |
-| Compact | 31 | 6/10 | Settings rows and dense toolbars |
-| Icon only, Default | 46 × 39 | — | App bar: menu and notifications |
+| Spacing | Height | Padding | Icon only | Use |
+|---|---|---|---|---|
+| Default | 39 | 10/15 | 46 × 39 | Everywhere else, including the app bar |
+| Compact | 31 | 6/10 | 36 × 31 | Settings rows, dense toolbars, pagination, closing a panel |
 
 ## Tokens by appearance
 
-| Appearance | Fill | Text | Border | Text style |
-|---|---|---|---|---|
-| Primary | `button/primary-top` → `button/primary-bottom` | `text/on-color` | — | `body/strong` |
-| Default | `button/secondary-top` → `button/secondary-bottom` | `text/primary` | 1 px `border/default` | `body/strong` |
-| Danger | As Default | `text/destructive` | 1 px `border/default` | `body/strong` |
-| Inverse | `button/inverse-top` → `button/inverse-bottom` | `text/on-inverse` | — | `body/strong` |
-| Subtle | None, no padding | `accent/primary` | — | `body/default` |
-| Disabled (any filled appearance) | `surface/input-disabled` | `text/disabled` | — | `body/strong` |
+| Appearance | Fill | Label | Icon beside the label | Border | Text style |
+|---|---|---|---|---|---|
+| Primary | `button/primary-top` → `button/primary-bottom` | `text/on-color` | `text/on-color` | — | `body/strong` |
+| Default | `button/secondary-top` → `button/secondary-bottom` | `text/primary` | `icon/default` | 1 px `border/default` | `body/strong` |
+| Danger | As Default | `text/destructive` | `text/destructive` | 1 px `border/default` | `body/strong` |
+| Inverse | `button/inverse-top` → `button/inverse-bottom` | `text/on-inverse` | `text/on-inverse` | — | `body/strong` |
+| Subtle | None | `accent/primary` | `accent/primary` | — | `body/default` |
+| Disabled, filled appearances | `surface/input-disabled` | `text/disabled` | `text/disabled` | — | `body/strong` |
+| Disabled, Subtle | None | `text/disabled` | `text/disabled` | — | `body/default` |
 
-Radius 5 for every filled appearance.
+An icon-only button's icon takes the label colour, so it's `text/primary` in Default. Radius 5 for every filled appearance.
 
-:::caution Not set yet
-The icon size inside a labelled button.
-:::
+## Properties
+
+| Property | Values |
+|---|---|
+| Appearance | Primary (default), Default, Danger, Inverse, Subtle |
+| Spacing | Default (default), Compact |
+| State | Default (default), Disabled |
+| Icon only | False (default), True |
+| Label | The action, in sentence case |
+| Icon before, Icon after | Off by default |
+| Icon | `add` by default; used by Icon before, Icon after and Icon only |
+
+There's no hover, pressed or focus state.
 
 # Usage
 
@@ -123,6 +193,8 @@ Buttons trigger actions. Pick the appearance by the weight of the action: one Pr
 | Danger | Delete, Disable, Remove |
 | Inverse | A high-contrast alternative to Primary on a panel |
 | Subtle | Inline actions: “+ Add”, “Clear all”, “Show 5 more” |
+
+Use Compact spacing in settings rows and dense toolbars, and Default everywhere else.
 
 ## Placement
 
@@ -140,6 +212,12 @@ Put Cancel at the left of the footer and the primary action at the right.
 ---
 Don't put the primary action at the left.
 :::
+
+## Accessibility
+
+- **Keyboard:** Tab moves to the button; Enter or Space activates it. A disabled button is skipped. There's no focus state yet, so keep the browser's focus ring.
+- **Screen reader:** use a `<button>`; its label is its name. An icon-only button needs a name (`aria-label`), such as "Notifications". An icon beside a label is decorative.
+- **Contrast:** Default and Inverse labels meet 4.5:1. Known issues: Primary's white label is 2.9 to 3.9:1 on its blue gradient in light mode and 2.8 to 3.6:1 in dark; Subtle's blue is 3.5:1 in light mode and 4.4:1 on a card in dark; Danger's red is 4.46:1 at the top of its fill in dark mode, just under. Disabled buttons have no minimum.
 
 ## Content guidelines
 
@@ -169,6 +247,7 @@ Don't use Title Case.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: every appearance at both spacings, disabled, icons before, after and alone, Properties and Accessibility. An icon-only Compact button is 36 × 31 (was 31 × 31), and its icon takes the label colour (was `icon/default`). An icon beside a label is Small (16) |
 | 3 Dec 2026 | Renamed: Type is now Appearance (Secondary is Default, Destructive is Danger, Tertiary is Subtle) and Size is now Spacing. The two text-link types moved to [Link](#/components/link) |
 | 3 Dec 2026 | First version |
 | 3 Dec 2026 | Case rule: button labels in sentence case |
