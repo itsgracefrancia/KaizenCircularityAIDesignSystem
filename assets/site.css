@@ -784,6 +784,24 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-day-states .ds-calendar__day.is-selected, .ds-day-states .ds-calendar__day.is-range-start, .ds-day-states .ds-calendar__day.is-range-end { color: var(--text-on-color); }
 .ds-day-states .ds-calendar__day.is-disabled { color: var(--text-disabled); }
 
+
+/* Icon, Logo, Avatar, App icon */
+.ds-icon-sizes { display: flex; align-items: flex-end; gap: 30px; font: 400 11px/1 var(--font); color: var(--text-secondary); }
+.ds-icon-sizes > span { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; }
+.ds-icon-sizes :is(svg.i, .msym) { color: var(--icon-default); }
+.ds-logo { display: inline-flex; align-items: center; gap: 15px; }
+.ds-logo-mark { flex: none; width: 48px; height: 48px; }
+.ds-logo-mark--39 { width: 39px; height: 39px; }
+.ds-logo-wordmark { flex: none; width: 219px; height: 24px; }
+.ds-logo-wordmark--plain { width: 195px; }
+.ds-avatar--default { width: 39px; height: 39px; font-size: 16px; }
+.ds-avatar--edit { position: relative; width: 34px; height: 34px; font-size: 16px; overflow: hidden; }
+.ds-avatar--edit::after { content: ""; position: absolute; inset: 0; background: var(--surface-avatar-overlay); }
+.ds-avatar--edit :is(svg.i, .msym) { position: absolute; z-index: 1; font-size: 19px; color: var(--text-on-color); }
+/* The app icon's tile is white in both modes: it isn't a token. */
+.ds-app-icon { flex: none; width: 46px; height: 46px; display: inline-flex; align-items: center; justify-content: center; background: #ffffff; }
+.ds-app-icon svg { width: 36px; height: 36px; }
+
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }
 }

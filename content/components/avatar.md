@@ -1,0 +1,92 @@
+---
+lead: A person's initials in a small square: in the app bar, on the profile and in table rows.
+---
+# Examples
+
+## Default
+
+39 × 39, in the app bar and on the profile.
+
+```example Default
+<span class="ds-avatar ds-avatar--default" role="img" aria-label="F. Lastname">FL</span>
+```
+
+## Edit
+
+34 × 34, with a dark wash and an edit icon, where the picture can be changed.
+
+```example Edit
+<span class="ds-avatar ds-avatar--edit" role="button" aria-label="Change your picture">FL<i class="i" data-i="edit"></i></span>
+```
+
+## Row
+
+20 × 20, next to a name in a table row or a list.
+
+```example Row
+<span style="display:inline-flex;align-items:center;gap:10px;font:400 12px/1 var(--font);color:var(--text-primary)"><span class="ds-avatar" aria-hidden="true">FL</span>F. Lastname</span>
+```
+
+## In the app bar
+
+At the right end of the app bar, after the Notifications button.
+
+```example In the app bar {block}
+<div style="display:flex;justify-content:flex-end;align-items:center;gap:10px;padding:10px 15px;background:var(--surface-header);border:1px solid var(--border-default);border-radius:5px">
+<span class="ds-btn ds-btn--icon" aria-label="Notifications"><i class="i" data-i="notifications"></i></span>
+<span class="ds-avatar ds-avatar--default" role="img" aria-label="F. Lastname">FL</span>
+</div>
+```
+
+## In a table
+
+```example In a table {block}
+<div class="ds-table" style="max-width:520px">
+<div class="ds-row ds-row--head"><span class="ds-cell" style="flex:1">Name</span><span class="ds-cell" style="width:140px">Role</span></div>
+<div class="ds-row"><span class="ds-cell" style="flex:1"><span class="ds-avatar" aria-hidden="true">FL</span>F. Lastname</span><span class="ds-cell" style="width:140px"><span class="ds-tag">Admin</span></span></div>
+<div class="ds-row"><span class="ds-cell" style="flex:1"><span class="ds-avatar" aria-hidden="true">AN</span>A. Name</span><span class="ds-cell" style="width:140px"><span class="ds-tag">Viewer</span></span></div>
+</div>
+```
+
+# Specs
+
+## Variants
+
+| Variant | Size | Initials | Extra |
+|---|---|---|---|
+| Default | 39 × 39 | `avatar` (16), `text/on-color` | — |
+| Edit | 34 × 34 | `avatar` (16) | A `surface/avatar-overlay` wash and an edit icon (19) |
+| Row | 20 × 20 | About 10, `text/on-color` | — |
+
+Every variant: `surface/avatar` fill, radius 5, initials centred.
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Variant | Default (default), Edit, Row |
+
+# Usage
+
+## Usage
+
+- Show two initials: the first letters of the first and last names.
+- Use Default in the app bar and on the profile, Row next to names in tables and lists, and Edit only where the picture can be changed.
+- In a row, put the name next to the avatar. The avatar doesn't replace the name.
+
+## Accessibility
+
+- **Screen reader:** an avatar next to the person's name is decorative: hide it. On its own, name it with the full name. When the avatar is a button, name it by what it does.
+- **Touch:** the app-bar avatar is 39 × 39, a full touch target.
+- **Contrast:** known issue: the white initials are 2.2:1 on the avatar fill in light mode and 2.6:1 in dark, under 4.5:1.
+
+## Related
+
+- [App bar](#/patterns/app-bar), [Tables](#/patterns/tables)
+
+# Changelog
+
+| Date | Change |
+|---|---|
+| 4 Dec 2026 | Full page: the three variants, the app bar and a table; specs, usage and accessibility |
+| 3 Dec 2026 | Renamed from PFP |

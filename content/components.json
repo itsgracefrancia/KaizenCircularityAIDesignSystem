@@ -120,23 +120,23 @@
       "thumb": "<span class=\"ds-menu\" style=\"display:inline-block;width:150px\"><span class=\"ds-menu__row\" style=\"height:30px\">Edit</span><span class=\"ds-menu__row ds-menu__row--danger\" style=\"height:30px\">Delete</span></span>"
     },
     {
-      "slug": "icon", "name": "Icon", "group": "Images and icons", "status": "draft",
+      "slug": "icon", "name": "Icon", "group": "Images and icons", "status": "draft", "doc": "components/icon.md",
       "variants": "Each icon in three sizes: Small 16, Default 19, Large 24.",
       "use": "Material Symbols, filled `icon/default`. See [Icons](#/foundations/icons)."
     },
     {
-      "slug": "logo", "name": "Logo", "group": "Images and icons", "status": "draft",
+      "slug": "logo", "name": "Logo", "group": "Images and icons", "status": "draft", "doc": "components/logo.md",
       "variants": "Two parts: the mark (AI=On) and the wordmark (AI=On / Off).",
       "use": "The mark and the wordmark, “kaizen circularity AI”, in the drawer header and on the sign-in screen. In the drawer, the AI=Off wordmark sits beside the mark."
     },
     {
-      "slug": "avatar", "name": "Avatar", "group": "Images and icons", "status": "draft",
+      "slug": "avatar", "name": "Avatar", "group": "Images and icons", "status": "draft", "doc": "components/avatar.md",
       "variants": "Default 39 · Edit 34 (a wash and an edit icon) · Row 20.",
       "use": "The app-bar avatar, the profile picture and the avatar in table rows."
     },
     {
-      "slug": "app-icon", "name": "App icon", "group": "Images and icons", "status": "draft",
-      "variants": "Default, 88 × 88.",
+      "slug": "app-icon", "name": "App icon", "group": "Images and icons", "status": "draft", "doc": "components/app-icon.md",
+      "variants": "Default, 46 × 46: the logo mark (36) on a white tile.",
       "use": "The app icon."
     },
     {
