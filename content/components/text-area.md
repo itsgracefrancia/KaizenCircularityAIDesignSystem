@@ -1,0 +1,116 @@
+---
+lead: Text that runs over more than one line, such as a note or a reason.
+---
+# Examples
+
+## Placeholder
+
+```example Placeholder
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Note</span><span class="ds-input ds-input--area"><span class="ph">Add a note</span></span></label>
+```
+
+## Filled
+
+```example Filled
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Note</span><span class="ds-input ds-input--area">Moved to the new schedule from Monday. Check the totals before the next run.</span></label>
+```
+
+## Focused
+
+```example Focused
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Note</span><span class="ds-input ds-input--area is-focused">Moved to the new schedule from Monday.</span></label>
+```
+
+## Invalid
+
+```example Invalid
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Reason <b>*</b></span><span class="ds-input ds-input--area is-invalid"><span class="ph">Say why you're changing it</span></span><span class="ds-field__msg is-invalid">Add a reason to save the change.</span></label>
+```
+
+## Disabled
+
+```example Disabled
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Note</span><span class="ds-input ds-input--area is-disabled">Moved to the new schedule from Monday.</span></label>
+```
+
+## Inactive
+
+```example Inactive
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Note</span><span class="ds-input ds-input--area is-inactive">Moved to the new schedule from Monday.</span></label>
+```
+
+## Required
+
+```example Required
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Reason <b>*</b></span><span class="ds-input ds-input--area"><span class="ph">Say why you're changing it</span></span></label>
+```
+
+## With a message
+
+```example With a message
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Note</span><span class="ds-input ds-input--area"><span class="ph">Add a note</span></span><span class="ds-field__msg">Everyone on the team can see this.</span></label>
+```
+
+## Taller
+
+The field is 69 high by default. Make it taller for longer text.
+
+```example Taller
+<label class="ds-field ds-field--wide"><span class="ds-field__label">Description</span><span class="ds-input ds-input--area" style="height:120px"><span class="ph">Describe the change</span></span></label>
+```
+
+# Specs
+
+## Anatomy
+
+```tree
+Label row     label/default, text/primary; a red * when required
+   5
+Field         69 high, padding 10/15; surface/input, 1 px border/default, radius 5
+  Value       body/default, wraps; placeholder text/placeholder
+  Resize grip two short lines at the bottom-right corner, border/default
+Message       optional, body/default, text/secondary
+```
+
+## States
+
+The same as the [Text field](#/components/text-field): Placeholder, Filled, Focused (2 px `border/focus`), Disabled, Invalid (2 px `border/error` and a red message) and Inactive (no fill, `border/subtle`, `text/disabled`).
+
+## Properties
+
+| Property | Values |
+|---|---|
+| State | Placeholder (default), Filled, Focused, Disabled, Invalid, Inactive |
+| Label, Show Label, Required | Label shown by default |
+| Value | The placeholder or the text |
+| Show Message, Message | Off by default |
+
+# Usage
+
+## Usage
+
+- Use a Text area for notes, reasons and descriptions. For one line, use a [Text field](#/components/text-field).
+- Size it to the text you expect. People can drag the grip to make it taller.
+- If there's a length limit, say so in the message.
+
+## Accessibility
+
+- **Keyboard:** Tab moves to the field. Enter adds a new line; it doesn't submit the form.
+- **Screen reader:** the label names the field. Link the message with `aria-describedby`; when it's Invalid, set `aria-invalid`.
+- **Contrast:** the text and label meet 4.5:1. Known issues, light mode: the placeholder is 3.5:1 and the field's border 1.3:1. In dark mode, Inactive text is 2.5:1.
+
+## Content guidelines
+
+- Use the placeholder for a short hint, not for instructions people need after they start typing: put those in the message.
+
+## Related
+
+- [Text field](#/components/text-field)
+- [Forms](#/patterns/forms)
+
+# Changelog
+
+| Date | Change |
+|---|---|
+| 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |
+| 3 Dec 2026 | Added to the catalogue; Error is now Invalid |

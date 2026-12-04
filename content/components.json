@@ -55,34 +55,34 @@
       "thumb": "<span class=\"ds-field\" style=\"width:180px\"><span class=\"ds-field__label\">Name</span><span class=\"ds-input\"><span class=\"ph\">[Placeholder]</span></span></span>"
     },
     {
-      "slug": "number-field", "name": "Number field", "group": "Forms and input", "status": "draft",
+      "slug": "number-field", "name": "Number field", "group": "Forms and input", "status": "draft", "doc": "components/number-field.md",
       "variants": "Value right-aligned; a Unit box (`surface/input-unit`, left border); Previous value (struck through); Stepper=True has − and + segments instead of a unit.",
       "use": "A number with its unit.",
       "thumb": "<span class=\"ds-input\" style=\"width:170px\"><span class=\"num\">XX.X</span><span class=\"ds-input__unit\">lbs</span></span>"
     },
     {
-      "slug": "search-field", "name": "Search field", "group": "Forms and input", "status": "draft",
+      "slug": "search-field", "name": "Search field", "group": "Forms and input", "status": "draft", "doc": "components/search-field.md",
       "variants": "A fixed search icon; a Clear button when Filled or Focused.",
       "use": "Searches a list or table; on its own row under the filter bar.",
       "thumb": "<span class=\"ds-input\" style=\"width:200px\"><i class=\"i\" data-i=\"search\"></i><span class=\"ph\">Search</span></span>"
     },
     {
-      "slug": "phone-field", "name": "Phone field", "group": "Forms and input", "status": "draft",
+      "slug": "phone-field", "name": "Phone field", "group": "Forms and input", "status": "draft", "doc": "components/phone-field.md",
       "variants": "A country prefix (flag and dial code) at the start; it opens the country menu. Parts: Country prefix, Country flag, Country menu item.",
       "use": "Phone numbers."
     },
     {
-      "slug": "code-field", "name": "Code field", "group": "Forms and input", "status": "draft",
+      "slug": "code-field", "name": "Code field", "group": "Forms and input", "status": "draft", "doc": "components/code-field.md",
       "variants": "Code field and Code digit; 4 or 6 digits.",
       "use": "Two-factor codes."
     },
     {
-      "slug": "text-area", "name": "Text area", "group": "Forms and input", "status": "draft",
+      "slug": "text-area", "name": "Text area", "group": "Forms and input", "status": "draft", "doc": "components/text-area.md",
       "variants": "Field 69 high.",
       "use": "Multi-line text."
     },
     {
-      "slug": "select", "name": "Select", "group": "Forms and input", "status": "draft",
+      "slug": "select", "name": "Select", "group": "Forms and input", "status": "draft", "doc": "components/select.md",
       "variants": "Shows a value or a Tag (Show Value off, Show Tag on); `expand_more` at the end.",
       "use": "A choice in a form or settings row."
     },
