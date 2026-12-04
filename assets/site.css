@@ -802,6 +802,44 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-app-icon { flex: none; width: 46px; height: 46px; display: inline-flex; align-items: center; justify-content: center; background: #ffffff; }
 .ds-app-icon svg { width: 36px; height: 36px; }
 
+
+/* Menu item, Chip, Context selector, Progress tracker */
+.ds-nav-item { display: flex; align-items: center; gap: 10px; width: 238px; max-width: 100%; min-height: 39px; padding: 10px; border-radius: 5px; font: 400 12px/1.4 var(--font); color: var(--text-primary); }
+.ds-nav-item :is(svg.i, .msym) { font-size: 19px; color: var(--icon-default); }
+.ds-nav-item.is-selected { background: var(--surface-navigation-selected); color: var(--text-navigation-selected); font-weight: 600; }
+.ds-nav-item__text-icon { min-width: 31px; font: 600 16px/23px var(--font); color: var(--text-secondary); }
+.ds-nav-item.is-selected .ds-nav-item__text-icon { color: var(--accent-primary-deep); }
+.ds-nav-item--compact { min-height: 31px; padding: 6px 10px; }
+.ds-nav-item--compact :is(svg.i, .msym) { font-size: 16px; }
+.ds-nav-item--compact .ds-nav-item__text-icon { min-width: 23px; font-size: 12px; line-height: 17px; }
+.ds-nav-item--danger, .ds-nav-item--danger :is(svg.i, .msym) { color: var(--text-destructive); }
+.ds-nav-col { display: flex; flex-direction: column; gap: 10px; width: 270px; max-width: 100%; padding: 20px 15px; background: var(--surface-navigation); border: 1px solid var(--border-divider); border-radius: 5px; }
+.ds-nav-col .ds-nav-item { width: 100%; }
+.ds-nav-group { display: flex; flex-direction: column; }
+.ds-nav-group__label { padding: 0 10px 6px; font: 400 10px/14px var(--font); text-transform: uppercase; letter-spacing: .06em; color: var(--text-tertiary); }
+.ds-appbar-demo { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; padding: 15px; background: var(--surface-header); border: 1px solid var(--border-default); border-radius: 5px; }
+.ds-appbar-demo > span { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.ds-context { display: inline-flex; align-items: center; gap: 15px; width: 352px; max-width: 100%; height: 39px; padding: 0 15px 0 0; background: var(--surface-input); border: 1px solid var(--border-default); border-radius: 5px; font: 600 16px/1 var(--font); color: var(--text-primary); }
+.ds-context__code { align-self: stretch; display: flex; align-items: center; padding: 0 15px; background: var(--surface-input-unit); border-right: 1px solid var(--border-default); border-radius: 4px 0 0 4px; }
+.ds-context__name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ds-context :is(svg.i, .msym) { font-size: 19px; color: var(--icon-default); }
+.ds-context--no-code { padding-left: 15px; }
+.ds-context.is-open { border: 2px solid var(--border-focus); padding-right: 14px; }
+.ds-context.is-open.ds-context--no-code { padding-left: 14px; }
+.ds-menu--selector { width: 352px; max-width: 100%; padding: 10px 0; }
+.ds-menu__code { width: 56px; flex: none; font-weight: 400; color: var(--text-secondary); }
+.ds-menu__row.is-selected .ds-menu__code { font-weight: 600; color: var(--text-primary); }
+.ds-tracker { display: flex; gap: 8px; width: 100%; margin: 0; padding: 12px 15px; list-style: none; background: var(--surface-stepper); border: 1px solid var(--border-default); border-radius: 8px; box-shadow: var(--elev-card); }
+.ds-tracker__step { flex: 1; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 5px; font: 400 12px/1.4 var(--font); color: var(--text-tertiary); }
+.ds-tracker__step::after { content: ""; height: 4px; border-radius: 2px; background: var(--border-default); }
+.ds-tracker__step.is-visited { color: var(--text-secondary); }
+.ds-tracker__step.is-current { color: var(--text-primary); font-weight: 600; }
+.ds-tracker__step.is-visited::after, .ds-tracker__step.is-current::after { background: var(--accent-primary); }
+.ds-tracker__label { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.ds-tracker__label :is(svg.i, .msym) { font-size: 13px; color: inherit; }
+.ds-tracker__over { font: 400 10px/14px var(--font); text-transform: uppercase; letter-spacing: .06em; }
+.ds-tracker__step.is-current .ds-tracker__over { color: var(--accent-primary-deep); }
+
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }
 }

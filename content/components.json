@@ -203,18 +203,18 @@
       "thumb": "<span class=\"ds-breadcrumbs\"><span class=\"ds-breadcrumbs__item\">Projects</span><span class=\"ds-breadcrumbs__sep\">/</span><span class=\"ds-breadcrumbs__item\">Tasks</span></span>"
     },
     {
-      "slug": "menu-item", "name": "Menu item", "group": "Navigation", "status": "draft",
+      "slug": "menu-item", "name": "Menu item", "group": "Navigation", "status": "draft", "doc": "components/menu-item.md",
       "variants": "Selected × Spacing (Default: 39 with an icon, 43 with a Text Icon; Compact 31). Properties: Icon, Label, Text Icon.",
       "use": "Items in the drawer and side navs. Selected: `surface/navigation-selected`, `body/strong`, `text/navigation-selected`."
     },
     {
-      "slug": "chip", "name": "Chip", "group": "Navigation", "status": "draft",
+      "slug": "chip", "name": "Chip", "group": "Navigation", "status": "draft", "doc": "components/chip.md",
       "variants": "Default.",
       "use": "The page title in the app bar.",
       "thumb": "<span class=\"chip\" style=\"font-size:16px\">Settings</span>"
     },
     {
-      "slug": "context-selector", "name": "Context selector", "group": "Navigation", "status": "draft",
+      "slug": "context-selector", "name": "Context selector", "group": "Navigation", "status": "draft", "doc": "components/context-selector.md",
       "variants": "State Default / Open. Properties: Code, Show Code, Name.",
       "use": "Switches the location or unit a whole page is about, in the app bar."
     },
@@ -237,7 +237,7 @@
       "thumb": "<span class=\"ds-badge\">8</span> <span class=\"ds-badge ds-badge--information-bold\">12</span> <span class=\"ds-badge ds-badge--danger\">3</span>"
     },
     {
-      "slug": "progress-tracker", "name": "Progress tracker", "group": "Status indicators", "status": "draft",
+      "slug": "progress-tracker", "name": "Progress tracker", "group": "Status indicators", "status": "draft", "doc": "components/progress-tracker.md",
       "variants": "Progress tracker: Steps 3 / 4 / 5. Step: Current, Visited, Unvisited.",
       "use": "Shows the steps of a flow."
     },
