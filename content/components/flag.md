@@ -95,4 +95,5 @@ Don't use a flag for a field's error: show it on the field.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Every appearance uses a filled Material Symbols icon, error included (it was unfilled) |
 | 4 Dec 2026 | First version |
