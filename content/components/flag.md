@@ -5,27 +5,68 @@ lead: A short message about an action or event, at the bottom left of the screen
 
 ## Appearances
 
-The icon's colour gives the tone.
+### Success
 
-```example Default flags
-<div class="ds-flags">
+The icon's colour gives the tone. Every part but the title is optional.
+
+```example Success
 <div class="ds-flag"><i class="i" data-i="check_circle"></i><div class="ds-flag__content"><div class="ds-flag__title">Task saved</div></div><i class="i ds-flag__close" data-i="close"></i></div>
+```
+
+### Information
+
+```example Information
 <div class="ds-flag ds-flag--information"><i class="i" data-i="info"></i><div class="ds-flag__content"><div class="ds-flag__title">Export started</div><div class="ds-flag__desc">We'll tell you when the file is ready.</div></div><i class="i ds-flag__close" data-i="close"></i></div>
+```
+
+### Warning
+
+```example Warning
 <div class="ds-flag ds-flag--warning"><i class="i" data-i="warning"></i><div class="ds-flag__content"><div class="ds-flag__title">Two tasks have no owner</div><div class="ds-flag__desc">Assign them before the review.</div><div class="ds-flag__actions"><span>Assign</span></div></div><i class="i ds-flag__close" data-i="close"></i></div>
+```
+
+### Error
+
+```example Error
 <div class="ds-flag ds-flag--error"><i class="i" data-i="error"></i><div class="ds-flag__content"><div class="ds-flag__title">The file didn't upload</div><div class="ds-flag__desc">Check your connection and try again.</div><div class="ds-flag__actions"><span>Try again</span></div></div><i class="i ds-flag__close" data-i="close"></i></div>
-</div>
 ```
 
 ## Bold
 
+### Success bold
+
 Filled with the status colour, for messages that need attention. No close button.
 
-```example Bold flags
-<div class="ds-flags">
+```example Success bold
 <div class="ds-flag ds-flag--bold"><i class="i" data-i="check_circle"></i><div class="ds-flag__content"><div class="ds-flag__title">Task deleted</div><div class="ds-flag__actions"><span>Undo</span></div></div></div>
+```
+
+### Information bold
+
+```example Information bold
 <div class="ds-flag ds-flag--information ds-flag--bold"><i class="i" data-i="info"></i><div class="ds-flag__content"><div class="ds-flag__title">A new version is ready</div><div class="ds-flag__actions"><span>Reload</span></div></div></div>
+```
+
+### Warning bold
+
+```example Warning bold
 <div class="ds-flag ds-flag--warning ds-flag--bold"><i class="i" data-i="warning"></i><div class="ds-flag__content"><div class="ds-flag__title">You're offline</div><div class="ds-flag__desc">Changes will save when you reconnect.</div></div></div>
+```
+
+### Error bold
+
+```example Error bold
 <div class="ds-flag ds-flag--error ds-flag--bold"><i class="i" data-i="error"></i><div class="ds-flag__content"><div class="ds-flag__title">Changes weren't saved</div><div class="ds-flag__actions"><span>Try again</span><span>View details</span></div></div></div>
+```
+
+## Stacked
+
+Flags stack at the bottom left of the screen, newest on top, 10 apart.
+
+```example Stacked
+<div class="ds-flags">
+<div class="ds-flag ds-flag--warning"><i class="i" data-i="warning"></i><div class="ds-flag__content"><div class="ds-flag__title">Two tasks have no owner</div><div class="ds-flag__desc">Assign them before the review.</div><div class="ds-flag__actions"><span>Assign</span></div></div><i class="i ds-flag__close" data-i="close"></i></div>
+<div class="ds-flag"><i class="i" data-i="check_circle"></i><div class="ds-flag__content"><div class="ds-flag__title">Task saved</div></div><i class="i ds-flag__close" data-i="close"></i></div>
 </div>
 ```
 
@@ -46,7 +87,18 @@ Filled with the status colour, for messages that need attention. No close button
 | Bold text and icon | `text/on-inverse` on Success and Warning; `text/on-color` on Information and Error. Actions underlined |
 | Position | The bottom left of the screen, over the content |
 | Stack | Newest on top, 10 apart |
-| Properties | Title, Description, Action, Second action; Show description, Show actions, Show second action, Show close; Appearance; Bold |
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Appearance | Success (default), Information, Warning, Error |
+| Bold | False (default), True. A bold flag has no close |
+| Title | What happened |
+| Description, Show description | Shown by default |
+| Action, Show actions | Shown by default |
+| Second action, Show second action | Shown by default |
+| Show close | True (default), False |
 
 ## Timing
 
@@ -79,6 +131,13 @@ Confirm what happened, and offer Undo when it can be reversed.
 Don't use a flag for a field's error: show it on the field.
 :::
 
+## Accessibility
+
+- **Keyboard:** a flag doesn't take focus when it opens. Its actions and close are in the tab order.
+- **Screen reader:** announce flags through a live region: `role="status"` for Success and Information, `role="alert"` for Warning and Error. Name the close button "Close".
+- **Timing:** a flag that closes by itself pauses while it's hovered or focused, so there's time to use Undo.
+- **Contrast:** titles and descriptions meet 4.5:1. Known issues: actions are 3.5:1 in light mode; the Success icon is 2.2:1 and the Warning icon 1.9:1 in light mode, under the 3:1 icons need; in Bold flags, Information is 3.5:1 in light mode and 3.2:1 in dark, Error 3.6:1 and 3.4:1, and Warning 3.1:1 in light mode.
+
 ## Content guidelines
 
 - The title says what happened, in a few words: “Task saved”, “The file didn't upload”.
@@ -95,5 +154,6 @@ Don't use a flag for a field's error: show it on the field.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: each appearance as its own example, stacked flags, Properties and Accessibility |
 | 4 Dec 2026 | Every appearance uses a filled Material Symbols icon, error included (it was unfilled) |
 | 4 Dec 2026 | First version |

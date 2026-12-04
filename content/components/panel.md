@@ -74,7 +74,16 @@ When there isn't room for 320 of content beside a 320 panel, the panel opens ove
 | Header buttons | Compact icon-only Default buttons: back (`arrow_left_alt`) before the title; one action (`more_horiz`) and close (`close`) after it |
 | Body | Padding 20, gap 20; scrolls |
 | Footer | 70 high, padding 10/20/20, `surface/footer`, a 1 px rule above. Cancel at the left, the primary action at the right |
-| Properties | Title, Show back, Show action, Show footer; Layout Inline or Overlay |
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Layout | Inline (default), Overlay |
+| Title | "Edit task" by default |
+| Show back | False (default), True |
+| Show action | False (default), True |
+| Show footer | True (default), False |
 
 # Usage
 
@@ -101,6 +110,12 @@ Edit one item in a panel while its list stays in view.
 Don't add something in a panel: use a dialog.
 :::
 
+## Accessibility
+
+- **Keyboard:** opening a panel moves focus into it. Escape or Close closes it and returns focus to what opened it. Inline, the page stays usable, so Tab can leave the panel.
+- **Screen reader:** name the panel by its title (`aria-labelledby`): a `complementary` region when Inline, a `dialog` as an overlay. Name the header buttons: "Back", "More actions", "Close".
+- **Contrast:** the title and body meet 4.5:1; the header buttons follow [Button](#/components/button).
+
 ## Content guidelines
 
 - The title names the item or the task: “Ana Lima”, “Edit task”.
@@ -116,4 +131,5 @@ Don't add something in a panel: use a dialog.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: Properties and Accessibility |
 | 4 Dec 2026 | First version |

@@ -30,6 +30,14 @@ Inside the card, under the header band, so the columns stay in view.
 </div>
 ```
 
+## Title only
+
+Only the title is required.
+
+```example Title only {block}
+<div class="ds-empty ds-empty--narrow"><div class="ds-empty__text"><div class="ds-empty__title">No comments yet</div></div></div>
+```
+
 # Specs
 
 | Part | Value |
@@ -41,7 +49,16 @@ Inside the card, under the header band, so the columns stay in view.
 | Title | `heading/h2`, `text/primary`, centred |
 | Description | `body/default`, `text/secondary`, centred |
 | Actions | A Primary button, then a Default button, 10 apart |
-| Properties | Title, Description, Image; Show image, Show description, Show primary action, Show default action; Width Wide or Narrow |
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Width | Wide (default), Narrow |
+| Title | Required: "No tasks yet" by default |
+| Description, Show description | Shown by default |
+| Image, Show image | `description` by default; shown |
+| Show primary action, Show default action | Shown by default |
 
 # Usage
 
@@ -67,6 +84,12 @@ Say what's missing and what to do next.
 Don't show a bare “No data”.
 :::
 
+## Accessibility
+
+- **Screen reader:** the image is decorative. When a search or filter empties a list, announce the title through a live region (`role="status"`), such as "No tasks match".
+- **Keyboard:** the actions are buttons in the tab order.
+- **Contrast:** the title and description meet 4.5:1.
+
 ## Content guidelines
 
 - The title says what's missing, in plain words: “No tasks yet”, “No tasks match”.
@@ -83,4 +106,5 @@ Don't show a bare “No data”.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: title only, Properties and Accessibility |
 | 4 Dec 2026 | First version |
