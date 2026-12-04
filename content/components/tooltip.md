@@ -1,0 +1,73 @@
+---
+lead: A short text label that names or explains an element, shown on hover or keyboard focus.
+---
+# Examples
+
+## Default
+
+```example On an icon button
+<span class="ds-tooltip-demo"><span class="ds-tooltip">Copy link</span><span class="ds-btn ds-btn--icon ds-btn--compact"><i class="i" data-i="content_copy"></i></span></span>
+```
+
+## Long text
+
+Text wraps at 240.
+
+```example Wrapping
+<span class="ds-tooltip">Download the last 30 days of activity as a spreadsheet</span>
+```
+
+# Specs
+
+| Part | Value |
+|---|---|
+| Fill | `surface/inverse`: dark in light mode, light in dark mode |
+| Text | `body/default`, `text/on-inverse` |
+| Padding | 5/10 |
+| Radius | 5 |
+| Width | Hugs its text; wraps at 240 |
+| Pointer | None |
+| Position | 5 from its trigger, above it by default; below or beside it when there isn't room |
+| Opening | On hover or keyboard focus, after a short delay. Closes when the pointer or focus leaves, or on Escape |
+| Property | Label |
+
+# Usage
+
+:::decision 4 Dec 2026
+A Tooltip holds a short text label only. It opens on hover or keyboard focus after a short delay. Touch screens don't show it, so it never holds anything essential.
+:::
+
+## Usage
+
+- Name every icon-only button with a tooltip.
+- Show the full text of a truncated label.
+- Never put something essential in a tooltip: touch screens don't show it. Instructions, errors and required information go on the screen.
+- No links, buttons or other controls in a tooltip.
+
+:::do
+<span class="ds-tooltip-demo"><span class="ds-tooltip">Copy link</span><span class="ds-btn ds-btn--icon ds-btn--compact"><i class="i" data-i="content_copy"></i></span></span>
+---
+Name an icon-only button.
+:::
+:::dont
+<span class="ds-tooltip-demo"><span class="ds-tooltip">Passwords need 12 characters, a number and a symbol</span><span class="ds-input" style="width:200px"><span class="ph">Password</span></span></span>
+---
+Don't hide what someone needs to complete a field: put it in the field's message.
+:::
+
+## Content guidelines
+
+- A few words, sentence case, no end punctuation.
+- For an icon button, use the action's name: Copy link, Download, Delete.
+
+## Related
+
+- [Button](#/components/button)
+- [Text field](#/components/text-field)
+- [Motion and interaction](#/foundations/motion)
+
+# Changelog
+
+| Date | Change |
+|---|---|
+| 4 Dec 2026 | First version |

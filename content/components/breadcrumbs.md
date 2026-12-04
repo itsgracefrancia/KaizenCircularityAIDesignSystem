@@ -1,0 +1,77 @@
+---
+lead: Shows where a page sits in the hierarchy, with links back up it, above the page title.
+---
+# Examples
+
+## Default
+
+```example Breadcrumbs
+<div class="ds-breadcrumbs"><span class="ds-breadcrumbs__item">Home</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item is-hover">Projects</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item">Q3 launch</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item">Tasks</span></div>
+```
+
+## Collapsed
+
+Past 8 items, the middle collapses to an ellipsis. Selecting it shows the hidden items.
+
+```example Collapsed
+<div class="ds-breadcrumbs"><span class="ds-breadcrumbs__item">Home</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item">…</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item">Edit task</span></div>
+```
+
+## Above a page title
+
+```example With a title
+<div style="display:flex;flex-direction:column;gap:10px"><div class="ds-breadcrumbs"><span class="ds-breadcrumbs__item">Projects</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item">Q3 launch</span></div><div style="font:600 16px/1.2 var(--font);color:var(--text-primary)">Tasks</div></div>
+```
+
+# Specs
+
+| Part | Value |
+|---|---|
+| Text | `body/default`, `text/secondary` |
+| Link | Underlined on hover |
+| Separator | `/` in `text/tertiary`, 5 on each side |
+| Current page | Last; not a link, with no separator after it |
+| Collapsing | Past 8 items, the first and the last stay and the middle becomes an ellipsis |
+| Wrapping | Wraps to a second line when it doesn't fit |
+| Place | The top left of the page, 10 above the page title |
+| Parts | Breadcrumbs (Collapsed) and Breadcrumbs item: Type Link, Current or Ellipsis × State Default or Hover. Properties: Label, Show separator |
+
+# Usage
+
+:::decision 4 Dec 2026
+Breadcrumbs sit above the page title at the top left: links in secondary text with / between them, the current page last. Past 8 items the middle collapses to an ellipsis.
+:::
+
+## Usage
+
+- Use them on pages two or more levels deep. Top-level pages don't need them.
+- They add to the navigation; they don't replace it.
+- Each item is that page's title.
+- The steps of a flow are a [Progress tracker](#/components/progress-tracker), not breadcrumbs.
+
+:::do
+<div class="ds-breadcrumbs"><span class="ds-breadcrumbs__item">Projects</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item">Q3 launch</span></div>
+---
+Name each level by its page title.
+:::
+:::dont
+<div class="ds-breadcrumbs"><span class="ds-breadcrumbs__item">Details</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item">Review</span><span class="ds-breadcrumbs__sep">/</span><span class="ds-breadcrumbs__item">Confirm</span></div>
+---
+Don't show the steps of a flow as breadcrumbs.
+:::
+
+## Content guidelines
+
+- Use the page titles as they are, without abbreviations.
+
+## Related
+
+- [Link](#/components/link)
+- [Page templates](#/patterns/page-templates)
+- [Progress tracker](#/components/progress-tracker)
+
+# Changelog
+
+| Date | Change |
+|---|---|
+| 4 Dec 2026 | First version |

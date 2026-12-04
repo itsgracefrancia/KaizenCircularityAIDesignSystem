@@ -16,7 +16,7 @@
     {
       "name": "Large",
       "px": 24,
-      "use": "Not set yet"
+      "use": "Flag icons and the Empty state image"
     }
   ],
   "meanings": [
@@ -114,6 +114,9 @@
     "dark_mode",
     "question_mark",
     "error",
+    "check_circle",
+    "info",
+    "warning",
     "change_history",
     "experiment",
     "lab_profile",

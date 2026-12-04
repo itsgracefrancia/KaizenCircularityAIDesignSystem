@@ -178,6 +178,18 @@
           "use": "Count badges; Neutral Lozenge"
         },
         {
+          "name": "surface/skeleton",
+          "light": "#ecedef",
+          "dark": "#38383a",
+          "use": "Skeleton shapes while content loads; the start colour of the shimmer"
+        },
+        {
+          "name": "surface/skeleton-subtle",
+          "light": "#f4f4f5",
+          "dark": "#2c2c2e",
+          "use": "The lighter colour the Skeleton shimmer moves through"
+        },
+        {
           "name": "surface/sunken",
           "light": "#f4f4f5",
           "dark": "#000000",

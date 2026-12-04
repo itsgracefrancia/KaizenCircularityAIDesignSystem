@@ -9,6 +9,7 @@ lead: Motion is short and rare. The drawer slides in, cards collapse, and everyt
 | The navigation drawer | Slides in from the left, 50 ms |
 | Collapsing a card or group | Animates, 50 ms |
 | Dialogs, menus and page changes | Instant |
+| Spinner, Skeleton shimmer, indeterminate Progress bar | Loop until the content arrives; still when motion is reduced |
 
 ## What opens what
 
@@ -20,6 +21,10 @@ lead: Motion is short and rare. The drawer slides in, cards collapse, and everyt
 | Row menu button, filter chip | The action or filter menu | Opens 5 below its anchor, with no scrim; a click outside closes it |
 | Collapse arrow on a card | The collapsed card | Animates, 50 ms |
 | A flow's Next | The next step | Instant |
+| A row or its Edit action | [Panel](#/components/panel) | Opens at the right edge below the app bar, beside the content, with no scrim; its close button and Cancel close it |
+| Date picker, Time picker | The calendar or the time menu | Opens 5 below the field, with no scrim; picking a value or a click outside closes it |
+| Hover or keyboard focus on an element | [Tooltip](#/components/tooltip) | Opens after a short delay; closes when the pointer or focus leaves |
+| An action or event | [Flag](#/components/flag) | Appears at the bottom left; Success and Information may close after 8 s |
 
 Dialogs close from the close button and from Cancel.
 

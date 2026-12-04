@@ -2,6 +2,16 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 4 Dec 2026
+
+- **Twelve new components:** [Date picker](#/components/date-picker), [Time picker](#/components/time-picker), [Date time picker](#/components/date-time-picker), [Panel](#/components/panel), [Badge](#/components/badge), [Spinner](#/components/spinner), [Progress bar](#/components/progress-bar), [Skeleton](#/components/skeleton), [Tooltip](#/components/tooltip), [Flag](#/components/flag), [Empty state](#/components/empty-state) and [Breadcrumbs](#/components/breadcrumbs), and a one-month [Calendar](#/components/calendar). Three new groups: Layout and structure, Loading, and Overlays and layering. [Components](#/components)
+- **Dropdown menu:** Dropdown item gets Checkbox and Radio types, a Danger appearance and a Disabled state; menus get group labels, a search field and a Clear footer. The selector row is now the Code and name item. [Dropdown menu](#/components/dropdown-menu)
+- **Panel or dialog:** a Panel to view or edit one item, or for a short task, while the page stays in view; dialogs for adding, confirmations and anything that needs full attention. Today's Edit dialogs stay as they are. [Panel](#/components/panel)
+- **Flags** show at the bottom left and stack. Success and Information may close after 8 s; Warning and Error stay until closed. [Flag](#/components/flag)
+- **Tooltips** hold a short text label only, and never anything essential: touch screens don't show them. [Tooltip](#/components/tooltip)
+- **The Segment's count is a Neutral Badge.** [Badge](#/components/badge)
+- **Two new tokens:** `surface/skeleton` and `surface/skeleton-subtle`. [All tokens](#/foundations/tokens)
+
 ## 3 Dec 2026
 
 - **Components renamed,** with matching variant names and new groups: Status Tag is now [Lozenge](#/components/lozenge), Callout is [Section message](#/components/section-message), Switch is Toggle, Text Input is [Text field](#/components/text-field), Dropdown is Select, Context Menu is Dropdown menu, Navigation Button is Menu item and Stepper is Progress tracker. Button types are now appearances, and the two text-link types are now [Link](#/components/link). [Components](#/components)

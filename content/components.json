@@ -1,5 +1,5 @@
 {
-  "groups": ["Forms and input", "Images and icons", "Labels", "Messaging", "Navigation", "Status indicators", "Text and data display"],
+  "groups": ["Forms and input", "Images and icons", "Labels", "Layout and structure", "Loading", "Messaging", "Navigation", "Overlays and layering", "Status indicators", "Text and data display"],
   "components": [
     {
       "slug": "button", "name": "Button", "group": "Forms and input", "status": "draft", "doc": "components/button.md",
@@ -45,7 +45,7 @@
     },
     {
       "slug": "segment", "name": "Segment", "group": "Forms and input", "status": "draft",
-      "variants": "Selected. Properties: Label, Badge, Icon.",
+      "variants": "Selected. Properties: Label, Show Badge, Icon. The count is a Neutral [Badge](#/components/badge).",
       "use": "Only inside a Segmented control."
     },
     {
@@ -92,14 +92,32 @@
       "use": "Picks a date range."
     },
     {
-      "slug": "calendar", "name": "Calendar", "group": "Forms and input", "status": "draft",
-      "variants": "Its day: Default, Today, In Range, Range Start, Range End, Selected, Disabled, Empty; 39 × 39.",
-      "use": "The calendar the Date range picker opens. The component is its day."
+      "slug": "date-picker", "name": "Date picker", "group": "Forms and input", "status": "draft", "doc": "components/date-picker.md",
+      "variants": "States Placeholder, Filled, Focused, Disabled, Invalid × Spacing Default (39) / Compact (31). A Text field with `calendar_month` after the value; label, value, required mark and message as in Text field.",
+      "use": "One date: typed as MM/DD/YY or picked from a one-month Calendar.",
+      "thumb": "<span class=\"ds-input\" style=\"width:170px\"><span>12/18/26</span><i class=\"i ds-input__after\" data-i=\"calendar_month\"></i></span>"
     },
     {
-      "slug": "dropdown-menu", "name": "Dropdown menu", "group": "Forms and input", "status": "draft",
-      "variants": "Dropdown menu and Dropdown item. Item: Default, Hover, Selected (blue check). Properties: Code, Name.",
-      "use": "The menu under the Context selector; also the rows of the date presets menu."
+      "slug": "time-picker", "name": "Time picker", "group": "Forms and input", "status": "draft", "doc": "components/time-picker.md",
+      "variants": "States Placeholder, Filled, Focused, Disabled, Invalid × Spacing Default / Compact. A Text field with `schedule` after the value.",
+      "use": "One time: typed as 02:30PM or picked from a menu of times 15 minutes apart.",
+      "thumb": "<span class=\"ds-input\" style=\"width:130px\"><span>09:30AM</span><i class=\"i ds-input__after\" data-i=\"schedule\"></i></span>"
+    },
+    {
+      "slug": "date-time-picker", "name": "Date time picker", "group": "Forms and input", "status": "draft", "doc": "components/date-time-picker.md",
+      "variants": "States Placeholder, Filled, Disabled, Invalid × Spacing Default / Compact. A Date picker and a Time picker (120 wide) under one label, with one message. Properties: Label, Required, Message.",
+      "use": "A date and a time that belong together, such as when something starts."
+    },
+    {
+      "slug": "calendar", "name": "Calendar", "group": "Forms and input", "status": "draft",
+      "variants": "Two calendars: one month for a single date (no footer) and two months for a range (with a footer). Their day: Default, Today, In Range, Range Start, Range End, Selected, Disabled, Empty; 39 × 39.",
+      "use": "The calendars the Date picker and the Date range picker open."
+    },
+    {
+      "slug": "dropdown-menu", "name": "Dropdown menu", "group": "Forms and input", "status": "draft", "doc": "components/dropdown-menu.md",
+      "variants": "Dropdown menu, Dropdown item and Dropdown group label. Item: Type Default / Checkbox / Radio × State Default / Hover / Disabled × Selected; Appearance Default / Danger. Properties: Label, Show icon, Icon. Menu: Show search, Show group label, Show footer. Selector menus keep the Code and name item (Code, Name; Default, Hover, Selected).",
+      "use": "A floating list of actions or options under its trigger: row action menus, filter menus and selectors.",
+      "thumb": "<span class=\"ds-menu\" style=\"display:inline-block;width:150px\"><span class=\"ds-menu__row\" style=\"height:30px\">Edit</span><span class=\"ds-menu__row ds-menu__row--danger\" style=\"height:30px\">Delete</span></span>"
     },
     {
       "slug": "icon", "name": "Icon", "group": "Images and icons", "status": "draft",
@@ -134,16 +152,55 @@
       "thumb": "<span class=\"ds-lozenge ds-lozenge--success\">Complete</span><span class=\"ds-lozenge ds-lozenge--warning\">Warning</span>"
     },
     {
+      "slug": "panel", "name": "Panel", "group": "Layout and structure", "status": "draft", "doc": "components/panel.md",
+      "variants": "Layout Inline (beside the content) / Overlay (over it). Header: Show back, Title, Show action, close. Show footer. 400 wide, 320 at least.",
+      "use": "Shows one item, or a short task on it, beside the page while the page stays in view."
+    },
+    {
+      "slug": "spinner", "name": "Spinner", "group": "Loading", "status": "draft", "doc": "components/spinner.md",
+      "variants": "Size Extra small 8, Small 12, Medium 16, Large 24, Extra large 48.",
+      "use": "Something is loading or a process is running, and the wait is short.",
+      "thumb": "<span class=\"ds-spinner\"></span><span class=\"ds-spinner ds-spinner--md\"></span>"
+    },
+    {
+      "slug": "progress-bar", "name": "Progress bar", "group": "Loading", "status": "draft", "doc": "components/progress-bar.md",
+      "variants": "Appearance Default / Success / Inverse × Indeterminate. 4 high, fully round.",
+      "use": "How far a process has got, when the share done is known.",
+      "thumb": "<span class=\"ds-progress\" style=\"width:150px;display:block\"><span class=\"ds-progress__fill\" style=\"width:60%\"></span></span>"
+    },
+    {
+      "slug": "skeleton", "name": "Skeleton", "group": "Loading", "status": "draft", "doc": "components/skeleton.md",
+      "variants": "Shape Text line / Avatar / Block × Shimmering. Sized like the content it stands for.",
+      "use": "Holds the place of content while it loads, so the layout doesn't jump.",
+      "thumb": "<span class=\"ds-skeleton-row\"><span class=\"ds-skeleton ds-skeleton--avatar\" style=\"width:28px;height:28px\"></span><span class=\"ds-skeleton-stack\"><span class=\"ds-skeleton ds-skeleton--text\" style=\"width:110px\"></span><span class=\"ds-skeleton ds-skeleton--text\" style=\"width:70px\"></span></span></span>"
+    },
+    {
       "slug": "section-message", "name": "Section message", "group": "Messaging", "status": "draft", "doc": "components/section-message.md",
       "variants": "Appearance Information / Warning / Error / Success. Properties: Show Title, Show Close.",
       "use": "A message in context, inside a panel, form or dialog. It isn't a modal.",
       "thumb": "<span class=\"ds-section-message\" style=\"width:200px\"><span class=\"ds-section-message__label\">Information</span><span class=\"ds-section-message__title\">[Title]</span></span>"
     },
     {
+      "slug": "flag", "name": "Flag", "group": "Messaging", "status": "draft", "doc": "components/flag.md",
+      "variants": "Appearance Success / Information / Warning / Error × Bold. Properties: Title, Description, Action, Second action, Show close.",
+      "use": "A short message about an action or event, at the bottom left of the screen. Flags stack."
+    },
+    {
+      "slug": "empty-state", "name": "Empty state", "group": "Messaging", "status": "draft", "doc": "components/empty-state.md",
+      "variants": "Width Wide (464) / Narrow (304). Title; optional description, Primary and Default actions and an image.",
+      "use": "What a page, table, list or panel shows when it has nothing to show."
+    },
+    {
       "slug": "link", "name": "Link", "group": "Navigation", "status": "draft", "doc": "components/link.md",
       "variants": "Appearance Default (blue) / Subtle (grey); both underlined.",
       "use": "A text link: Forgot password, Back to sign in, Resend.",
       "thumb": "<span class=\"ds-btn ds-btn--link\">Forgot password</span>"
+    },
+    {
+      "slug": "breadcrumbs", "name": "Breadcrumbs", "group": "Navigation", "status": "draft", "doc": "components/breadcrumbs.md",
+      "variants": "Breadcrumbs (Collapsed) and Breadcrumbs item: Type Link / Current / Ellipsis × State Default / Hover. Properties: Label, Show separator.",
+      "use": "Where a page sits in the hierarchy, with links back up it, above the page title.",
+      "thumb": "<span class=\"ds-breadcrumbs\"><span class=\"ds-breadcrumbs__item\">Projects</span><span class=\"ds-breadcrumbs__sep\">/</span><span class=\"ds-breadcrumbs__item\">Tasks</span></span>"
     },
     {
       "slug": "menu-item", "name": "Menu item", "group": "Navigation", "status": "draft",
@@ -166,6 +223,18 @@
       "variants": "Pagination and Page button. Page button: Default / Selected.",
       "use": "Moves through the pages of a list table; 10 below the table.",
       "thumb": "<span class=\"ds-page-btn\">1</span><span class=\"ds-page-btn is-current\">2</span><span class=\"ds-page-btn\">3</span>"
+    },
+    {
+      "slug": "tooltip", "name": "Tooltip", "group": "Overlays and layering", "status": "draft", "doc": "components/tooltip.md",
+      "variants": "Default. Property: Label. Wraps at 240.",
+      "use": "A short text label that names or explains an element, shown on hover or keyboard focus.",
+      "thumb": "<span class=\"ds-tooltip\">Copy link</span>"
+    },
+    {
+      "slug": "badge", "name": "Badge", "group": "Status indicators", "status": "draft", "doc": "components/badge.md",
+      "variants": "Appearance Neutral / Information / Success / Warning / Danger, and bold Information / Success / Warning / Danger. Property: Value. 20 high, radius 5.",
+      "use": "A count or a short number, next to the thing it counts.",
+      "thumb": "<span class=\"ds-badge\">8</span> <span class=\"ds-badge ds-badge--information-bold\">12</span> <span class=\"ds-badge ds-badge--danger\">3</span>"
     },
     {
       "slug": "progress-tracker", "name": "Progress tracker", "group": "Status indicators", "status": "draft",
