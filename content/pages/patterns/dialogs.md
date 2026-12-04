@@ -1,0 +1,57 @@
+---
+title: Dialogs
+lead: Three types: Default for short forms and confirmations, Full-screen for long forms and reviews, Loading while the system works.
+---
+## Rules
+
+In all three: the close button at the far right of the header; Cancel at the left of the footer and the primary action at the right. {{decision:28 Oct 2026}}
+
+- **Default:** short forms and confirmations. A modal centred on the screen: a header band (title in heading 2, close), the form (padding 20, gap 20), a footer band (Cancel, primary). It hugs its height: as tall as its form. {{decision:3 Dec 2026}}
+- **Full-screen:** long forms and review screens. A container that keeps a 5 px margin on every side: a header laid out like the app bar (title; actions such as Delete on Edit; close), the body (sections 20 apart), the footer (Cancel at the left, a wide primary at the right). A read-only dialog has one Secondary “Close” instead.
+- **Loading:** blocks the screen while the system works. A centred modal with a spinner, a title, a message and context lines.
+- **Opening:** at once, with no transition, over a black background at 50 %. {{decision:3 Dec 2026}}
+
+```example Default dialog {block}
+<div class="ds-modal">
+  <div class="ds-modal__head"><span>Add User</span><button class="ds-btn ds-btn--icon ds-btn--compact" aria-label="Close"><i class="i" data-i="close"></i></button></div>
+  <div class="ds-modal__body">
+    <label class="ds-field" style="width:100%"><span class="ds-field__label">Email <b>*</b></span><span class="ds-input"><span class="ph">[Placeholder]</span></span></label>
+  </div>
+  <div class="ds-modal__foot"><button class="ds-btn">Cancel</button><button class="ds-btn ds-btn--primary">Save</button></div>
+</div>
+```
+
+## Tablet
+
+### Default
+
+```tree
+Scrim          1194 × 834, black 50 %, pad 5, centres the dialog
+Dialog         504 wide, V, surface/overlay-form, 1 px border/default, r5, elevation/dialog
+               hugs its height: as tall as its form
+├ Header       70 high, pad 20/20/10/20, surface/header, bottom 1 px border/default
+│              title heading/h2 · close (Secondary icon-only) at the right
+├ Body         pad 20, gap 20, hugs: the form
+└ Footer       70 high, pad 10/20/20/20, surface/footer, top 1 px border/default, space-between
+               Cancel (Secondary) · primary (hugs its label: "Save")
+```
+
+### Full-screen
+
+```tree
+Scrim          1194 × 834, pad 5 (keeps a 5 px margin on every side)
+Container      1184 × 824, surface/page, 1 px border/default, r15
+├ Header       the app-bar layout: 69 high, pad 20/0/10/0, inner pad 0/15
+│              title heading/h2 · actions at the right: [Destructive "Delete" with icon on Edit] · close
+├ Body         pad 10/20/20/20, sections 20 apart
+└ Footer       70 high, as in Default: Cancel at the left · Primary 250 wide ("Confirm") at the right
+               Read-only dialogs: one Secondary "Close" at the right
+```
+
+### Loading
+
+```tree
+Dialog  centred, hugs (≈264), V, pad 35/40, gap 15, surface/overlay, 1 px border/default, r5, elevation/dialog
+        spinner 61 (track 3 px border/default, arc 3 px accent/primary)
+        title heading/h2 · message body/default text/secondary · context lines body/default text/secondary
+```

@@ -1,0 +1,679 @@
+{
+  "platform": "Tablet",
+  "modes": [
+    "Light",
+    "Dark"
+  ],
+  "format": "Values are hex; \"#rrggbb a0.6\" means alpha 60 %; \"→ name\" points to another token.",
+  "groups": [
+    {
+      "name": "Surfaces",
+      "tokens": [
+        {
+          "name": "surface/page",
+          "light": "#ffffff",
+          "dark": "#191919",
+          "use": "Screen background behind cards, tables and panels"
+        },
+        {
+          "name": "surface/header",
+          "light": "#ffffff",
+          "dark": "#202020",
+          "use": "App bar; dialog header band"
+        },
+        {
+          "name": "surface/navigation",
+          "light": "#ffffff",
+          "dark": "#202020",
+          "use": "Navigation drawer; side navs"
+        },
+        {
+          "name": "surface/navigation-selected",
+          "light": "#e8f3ff",
+          "dark": "#38383a",
+          "use": "Selected nav item and selected list option"
+        },
+        {
+          "name": "surface/overlay",
+          "light": "#ffffff",
+          "dark": "#202020",
+          "use": "Dialogs, list and filter panels, side panels, Loading dialog"
+        },
+        {
+          "name": "surface/overlay-form",
+          "light": "#ffffff",
+          "dark": "#202020",
+          "use": "Form dialogs whose fields sit on the dialog; menus"
+        },
+        {
+          "name": "surface/footer",
+          "light": "#fafafa",
+          "dark": "#262626",
+          "use": "Dialog footer band"
+        },
+        {
+          "name": "surface/card",
+          "light": "#ffffff",
+          "dark": "#2a2a2a",
+          "use": "Cards, KPI tiles and graphs"
+        },
+        {
+          "name": "surface/card-nested",
+          "light": "#ffffff",
+          "dark": "#303030",
+          "use": "A card inside a filled container"
+        },
+        {
+          "name": "surface/card-unselected",
+          "light": "#fafafa",
+          "dark": "#202020",
+          "use": "Cards in a list other than the selected one"
+        },
+        {
+          "name": "surface/table-header",
+          "light": "#fafafa",
+          "dark": "#303030",
+          "use": "Table header band and table title rows"
+        },
+        {
+          "name": "surface/row",
+          "light": "#ffffff",
+          "dark": "#2a2a2a",
+          "use": "Table rows"
+        },
+        {
+          "name": "surface/toolbar",
+          "light": "#ffffff",
+          "dark": "#2a2a2a",
+          "use": "Panel toolbars and tab bars (Upper Bar)"
+        },
+        {
+          "name": "surface/input",
+          "light": "#ffffff",
+          "dark": "#282828",
+          "use": "Inputs, selects, search fields, idle filter chips, Context Selector"
+        },
+        {
+          "name": "surface/input-unit",
+          "light": "#f4f4f5",
+          "dark": "#3c3c3c",
+          "use": "Unit box at the end of an input; app-bar Chip; Context Selector code box"
+        },
+        {
+          "name": "surface/input-disabled",
+          "light": "#f4f4f5",
+          "dark": "#202020",
+          "use": "Disabled inputs, selects and buttons"
+        },
+        {
+          "name": "surface/button",
+          "light": "#ffffff",
+          "dark": "#2c2c2e",
+          "use": "Secondary and icon-only buttons (flat fill)"
+        },
+        {
+          "name": "surface/control",
+          "light": "#ffffff",
+          "dark": "#2c2c2e",
+          "use": "Radio and checkbox interiors, option rows"
+        },
+        {
+          "name": "surface/control-raised",
+          "light": "#ffffff",
+          "dark": "#3c3c3c",
+          "use": "Selected Radio Button row; Switch rows; controls on a dialog"
+        },
+        {
+          "name": "surface/control-selected",
+          "light": "#ffffff",
+          "dark": "#0091ff a0.18",
+          "use": "Selected option row in floating panels"
+        },
+        {
+          "name": "surface/menu-selected",
+          "light": "→ surface/navigation-selected",
+          "dark": "→ surface/control-raised",
+          "use": "Selected row in a single-select menu"
+        },
+        {
+          "name": "surface/hover",
+          "light": "#ffffff",
+          "dark": "#2c2c2e",
+          "use": "Hover rows in menus; floating action panel"
+        },
+        {
+          "name": "surface/tab-strip",
+          "light": "#f4f4f5",
+          "dark": "#303030",
+          "use": "Container of a Tab Switcher"
+        },
+        {
+          "name": "surface/tab-selected",
+          "light": "#ffffff",
+          "dark": "#3c3c3c",
+          "use": "Selected tab; current page in Pagination"
+        },
+        {
+          "name": "surface/stepper",
+          "light": "#f4f4f5",
+          "dark": "#2a2a2a",
+          "use": "Stepper container"
+        },
+        {
+          "name": "surface/stepper-nested",
+          "light": "#f4f4f5",
+          "dark": "#3c3c3c",
+          "use": "Stepper inside a dialog"
+        },
+        {
+          "name": "surface/tag",
+          "light": "#f4f4f5",
+          "dark": "#3c3c3c",
+          "use": "Tag background"
+        },
+        {
+          "name": "surface/badge",
+          "light": "#eff0f1",
+          "dark": "#38383a",
+          "use": "Count badges; neutral Status Tag"
+        },
+        {
+          "name": "surface/sunken",
+          "light": "#f4f4f5",
+          "dark": "#000000",
+          "use": "Recessed areas"
+        },
+        {
+          "name": "surface/rule",
+          "light": "#ecedef",
+          "dark": "#38383a",
+          "use": "1 px rule rectangles: panel section rules, column divider in full-screen forms"
+        },
+        {
+          "name": "surface/disabled",
+          "light": "#ecedef",
+          "dark": "#191919",
+          "use": "Header bands of inactive tables"
+        },
+        {
+          "name": "surface/disabled-row",
+          "light": "#f4f4f5",
+          "dark": "#191919",
+          "use": "Rows, tags and unit boxes in inactive tables"
+        },
+        {
+          "name": "surface/inverse",
+          "light": "#191b1f",
+          "dark": "#ffffff",
+          "use": "High-emphasis inverted surfaces"
+        },
+        {
+          "name": "surface/header-chip",
+          "light": "#191b1f",
+          "dark": "#000000",
+          "use": "Meant for a dark chip in the app bar; the Chip component uses `surface/input-unit`",
+          "status": "caution"
+        },
+        {
+          "name": "surface/avatar",
+          "light": "#6ab7d6",
+          "dark": "#5aa9c9",
+          "use": "Avatar with initials"
+        },
+        {
+          "name": "surface/avatar-overlay",
+          "light": "#000000 a0.4",
+          "dark": "#000000 a0.4",
+          "use": "Wash over an avatar in its Edit state"
+        },
+        {
+          "name": "surface/scrim",
+          "light": "#ffffff a0.6",
+          "dark": "#2a2a2a a0.6",
+          "use": "Light wash, such as the ring around a chart marker"
+        },
+        {
+          "name": "surface/veil",
+          "light": "#eff0f1 a0.6",
+          "dark": "#000000 a0",
+          "use": "No use defined yet",
+          "status": "caution"
+        },
+        {
+          "name": "selection",
+          "light": "#fdfdfe",
+          "dark": "#2c2c2e",
+          "use": "No use defined yet",
+          "status": "caution"
+        }
+      ]
+    },
+    {
+      "name": "Text and icons",
+      "tokens": [
+        {
+          "name": "text/primary",
+          "light": "#191b1f",
+          "dark": "#ffffff",
+          "use": "Body text, values, titles, field labels"
+        },
+        {
+          "name": "text/secondary",
+          "light": "#6d7278",
+          "dark": "#c0c0c0",
+          "use": "Table headers, descriptions, idle filter labels, KPI labels, secondary lines"
+        },
+        {
+          "name": "text/tertiary",
+          "light": "#b1b4b8",
+          "dark": "#636366",
+          "use": "Group labels in the drawer and menus; counts"
+        },
+        {
+          "name": "text/placeholder",
+          "light": "#878a90",
+          "dark": "#98989f",
+          "use": "Input placeholders"
+        },
+        {
+          "name": "text/disabled",
+          "light": "#6d7278",
+          "dark": "#636366",
+          "use": "Text in disabled controls and inactive tables"
+        },
+        {
+          "name": "text/on-color",
+          "light": "#ffffff",
+          "dark": "#ffffff",
+          "use": "On Primary buttons, avatars, switch knobs"
+        },
+        {
+          "name": "text/on-inverse",
+          "light": "#ffffff",
+          "dark": "#1c1c1e",
+          "use": "On `surface/inverse` and Inverse buttons"
+        },
+        {
+          "name": "text/on-header-chip",
+          "light": "#ffffff",
+          "dark": "#ffffff",
+          "use": "On `surface/header-chip`"
+        },
+        {
+          "name": "text/navigation-selected",
+          "light": "#005fb2",
+          "dark": "#ffffff",
+          "use": "Label and icon of the selected nav item"
+        },
+        {
+          "name": "text/control",
+          "light": "#6d7278",
+          "dark": "#ffffff",
+          "use": "Labels and icons on raised controls in floating panels"
+        },
+        {
+          "name": "text/destructive",
+          "light": "#c1031b",
+          "dark": "#ff6961",
+          "use": "Delete, Disable, Sign out"
+        },
+        {
+          "name": "text/divider",
+          "light": "#e7e7e8",
+          "dark": "#98989f",
+          "use": "“or” inside a divider"
+        },
+        {
+          "name": "icon/default",
+          "light": "#686c72",
+          "dark": "#98989f",
+          "use": "Every icon"
+        }
+      ]
+    },
+    {
+      "name": "Borders",
+      "tokens": [
+        {
+          "name": "border/default",
+          "light": "#e1e3e5",
+          "dark": "#38383a",
+          "use": "Cards, tables, table rows, inputs, buttons, dialogs, app-bar bottom edge, side panel edge"
+        },
+        {
+          "name": "border/subtle",
+          "light": "#e8e9ea",
+          "dark": "#2c2c2e",
+          "use": "Dividers between settings rows"
+        },
+        {
+          "name": "border/divider",
+          "light": "#e7e7e8",
+          "dark": "#38383a",
+          "use": "Edges of the drawer columns"
+        },
+        {
+          "name": "border/control",
+          "light": "#e1e3e5",
+          "dark": "#98989f",
+          "use": "Ring of an unselected radio"
+        },
+        {
+          "name": "border/tab-selected",
+          "light": "#e1e3e5",
+          "dark": "#4a4a4a",
+          "use": "Outline of the selected tab and current page"
+        },
+        {
+          "name": "border/focus",
+          "light": "#0088ff a0.5",
+          "dark": "#0091ff a0.5",
+          "use": "Focused input, 2 px"
+        },
+        {
+          "name": "border/error",
+          "light": "#ff383c a0.5",
+          "dark": "#ff4245 a0.55",
+          "use": "Input in error, 2 px"
+        },
+        {
+          "name": "border/input-disabled",
+          "light": "transparent",
+          "dark": "#38383a",
+          "use": "Disabled input outline"
+        }
+      ]
+    },
+    {
+      "name": "Accent",
+      "tokens": [
+        {
+          "name": "accent/primary",
+          "light": "#0088ff",
+          "dark": "#0091ff",
+          "use": "Primary actions, link buttons, progress, selected marks"
+        },
+        {
+          "name": "accent/primary-deep",
+          "light": "#005fb2",
+          "dark": "#64b4ff",
+          "use": "Text on accent tints: active filter label, active Tag, Information callout label"
+        },
+        {
+          "name": "accent/primary-surface",
+          "light": "#e8f3ff",
+          "dark": "#182f42",
+          "use": "Active filter chip"
+        },
+        {
+          "name": "accent/primary-soft",
+          "light": "#9aceff a0.71",
+          "dark": "#0091ff a0.3",
+          "use": "Tag Active=True (filter counts and values)"
+        },
+        {
+          "name": "accent/neutral",
+          "light": "#878a90",
+          "dark": "#98989f",
+          "use": "Target lines in charts and sparklines"
+        }
+      ]
+    },
+    {
+      "name": "Status",
+      "note": "Each status has four tones: a solid mark, a darker text tone, a translucent surface (15–25 %) and a 43 % border. Status Tags and callouts are built from them.",
+      "tokens": [
+        {
+          "name": "status/complete",
+          "light": "#34c759",
+          "dark": "#30d158",
+          "use": "Complete: mark"
+        },
+        {
+          "name": "status/complete-text",
+          "light": "#006e27",
+          "dark": "#30d158",
+          "use": "Complete: text tone"
+        },
+        {
+          "name": "status/complete-surface",
+          "light": "#34c759 a0.21",
+          "dark": "#30d158 a0.21",
+          "use": "Complete: surface"
+        },
+        {
+          "name": "status/complete-border",
+          "light": "#34c759 a0.43",
+          "dark": "#30d158 a0.43",
+          "use": "Complete: border"
+        },
+        {
+          "name": "status/warning",
+          "light": "#ffaa33",
+          "dark": "#ff9230",
+          "use": "Warning: mark"
+        },
+        {
+          "name": "status/warning-text",
+          "light": "#d47c00",
+          "dark": "#ffa040",
+          "use": "Warning: text tone"
+        },
+        {
+          "name": "status/warning-surface",
+          "light": "#ffaa33 a0.15",
+          "dark": "#ff9230 a0.15",
+          "use": "Warning: surface"
+        },
+        {
+          "name": "status/warning-border",
+          "light": "#ffaa33 a0.43",
+          "dark": "#ff9230 a0.43",
+          "use": "Warning: border"
+        },
+        {
+          "name": "status/error",
+          "light": "#ff383c",
+          "dark": "#ff4245",
+          "use": "Error: mark"
+        },
+        {
+          "name": "status/error-surface",
+          "light": "#ff383c a0.25",
+          "dark": "#ff4245 a0.25",
+          "use": "Error: surface"
+        },
+        {
+          "name": "status/error-border",
+          "light": "#ff383c a0.43",
+          "dark": "#ff4245 a0.43",
+          "use": "Error: border"
+        },
+        {
+          "name": "status/info-surface",
+          "light": "#0088ff a0.15",
+          "dark": "#0091ff a0.15",
+          "use": "Information: surface"
+        },
+        {
+          "name": "status/info-border",
+          "light": "#0088ff a0.43",
+          "dark": "#0091ff a0.43",
+          "use": "Information: border"
+        },
+        {
+          "name": "status/neutral-border",
+          "light": "#686c72 a0.43",
+          "dark": "#98989f a0.43",
+          "use": "Neutral: border"
+        }
+      ]
+    },
+    {
+      "name": "Data and charts",
+      "tokens": [
+        {
+          "name": "data/predicted",
+          "light": "#00bcff",
+          "dark": "#3cd3fe",
+          "use": "Predicted values, lines and tags"
+        },
+        {
+          "name": "data/optimized",
+          "light": "#6558f5",
+          "dark": "#7d6fff",
+          "use": "Optimized values, lines and tags"
+        },
+        {
+          "name": "data/out-of-spec",
+          "light": "#ff383c",
+          "dark": "#ff4245",
+          "use": "Out-of-spec values and marks"
+        },
+        {
+          "name": "data/out-of-spec-border",
+          "light": "#ff383c",
+          "dark": "#ff4245",
+          "use": "Outline of out-of-spec cards"
+        },
+        {
+          "name": "chart/category-1",
+          "light": "→ accent/primary",
+          "dark": "→ accent/primary",
+          "use": "Categorical slot 1 (blue); always use slots in order 1 → 4"
+        },
+        {
+          "name": "chart/category-2",
+          "light": "#c2185b",
+          "dark": "#d55181",
+          "use": "Slot 2 (magenta)"
+        },
+        {
+          "name": "chart/category-3",
+          "light": "#6558f5",
+          "dark": "#7d6fff",
+          "use": "Slot 3 (violet). Same value as `data/optimized`: never both in one chart"
+        },
+        {
+          "name": "chart/category-4",
+          "light": "#0d9488",
+          "dark": "#14a89e",
+          "use": "Slot 4 (teal)"
+        }
+      ]
+    },
+    {
+      "name": "Buttons, controls and shadows",
+      "tokens": [
+        {
+          "name": "button/primary-top",
+          "light": "#269aff",
+          "dark": "#26a1ff",
+          "use": "Primary button gradient, top"
+        },
+        {
+          "name": "button/primary-bottom",
+          "light": "#0080f0",
+          "dark": "#0088f0",
+          "use": "Primary button gradient, bottom"
+        },
+        {
+          "name": "button/secondary-top",
+          "light": "#ffffff",
+          "dark": "#333336",
+          "use": "Secondary and Destructive button gradient, top"
+        },
+        {
+          "name": "button/secondary-bottom",
+          "light": "#f4f4f5",
+          "dark": "#28282a",
+          "use": "Secondary and Destructive button gradient, bottom"
+        },
+        {
+          "name": "button/inverse-top",
+          "light": "#2c2e33",
+          "dark": "#ffffff",
+          "use": "Inverse button gradient, top"
+        },
+        {
+          "name": "button/inverse-bottom",
+          "light": "#131518",
+          "dark": "#efeff1",
+          "use": "Inverse button gradient, bottom"
+        },
+        {
+          "name": "switch/track-off",
+          "light": "#e1e3e5",
+          "dark": "#636366",
+          "use": "Switch track when off"
+        },
+        {
+          "name": "radio/dot",
+          "light": "#0088ff",
+          "dark": "#ffffff",
+          "use": "Centre dot of a selected radio"
+        },
+        {
+          "name": "radio/dot-ring",
+          "light": "#ffffff",
+          "dark": "#0091ff",
+          "use": "Ring around that dot"
+        },
+        {
+          "name": "scrollbar/thumb",
+          "light": "#878a90",
+          "dark": "#98989f",
+          "use": "Scrollbars in lists and dropdowns"
+        },
+        {
+          "name": "shadow/card",
+          "light": "#000000 a0.05",
+          "dark": "#000000 a0.3",
+          "use": "Effect colour: elevation/card, sticky-edge"
+        },
+        {
+          "name": "shadow/raised",
+          "light": "#191b1f a0.1",
+          "dark": "#000000 a0.4",
+          "use": "Effect colour: elevation/raised"
+        },
+        {
+          "name": "shadow/overlay",
+          "light": "#000000 a0.1",
+          "dark": "#000000 a0.5",
+          "use": "Effect colour: elevation/floating, dialog"
+        }
+      ]
+    },
+    {
+      "name": "Logo",
+      "note": "Brand artwork keeps the same value in both modes on purpose, except `logo/text`.",
+      "tokens": [
+        {
+          "name": "logo/text",
+          "light": "#111111",
+          "dark": "#ffffff",
+          "use": "The one logo colour that follows the mode"
+        },
+        {
+          "name": "logo/primary",
+          "light": "#0070c0",
+          "dark": "#0070c0",
+          "use": "Logo"
+        },
+        {
+          "name": "logo/arrow",
+          "light": "#6ab7d6",
+          "dark": "#6ab7d6",
+          "use": "Logo"
+        },
+        {
+          "name": "logo/arrow-light",
+          "light": "#9ccfe3",
+          "dark": "#9ccfe3",
+          "use": "Logo"
+        }
+      ]
+    }
+  ]
+}

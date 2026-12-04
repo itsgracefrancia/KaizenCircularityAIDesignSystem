@@ -1,0 +1,25 @@
+{
+  "platform": "Tablet",
+  "radii": [
+    {
+      "value": "5",
+      "where": "Default: cards, tables, inputs, buttons, tags, Chip, menus, dialogs, nav items, avatar, filter chips"
+    },
+    {
+      "value": "999",
+      "where": "Status Tag pills; progress tracks"
+    },
+    {
+      "value": "8",
+      "where": "Stepper container; Tab Switcher strip"
+    },
+    {
+      "value": "15",
+      "where": "Container of a Full-screen dialog"
+    },
+    {
+      "value": "2",
+      "where": "Stepper progress bars; flags"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "platform": "Tablet",
+  "styles": [
+    {
+      "name": "elevation/card",
+      "shadow": "0 2, blur 4",
+      "x": 0,
+      "y": 2,
+      "blur": 4,
+      "colour": "shadow/card",
+      "where": "Cards, tables, KPI tiles and graphs, Radio Button rows, stepper, list panel"
+    },
+    {
+      "name": "elevation/floating",
+      "shadow": "0 4, blur 12",
+      "x": 0,
+      "y": 4,
+      "blur": 12,
+      "colour": "shadow/overlay",
+      "where": "Menus and dropdowns; the floating action panel in task flows"
+    },
+    {
+      "name": "elevation/dialog",
+      "shadow": "0 2, blur 4",
+      "x": 0,
+      "y": 2,
+      "blur": 4,
+      "colour": "shadow/overlay",
+      "where": "Dialogs"
+    },
+    {
+      "name": "elevation/sticky-edge",
+      "shadow": "x 2, 0, blur 4",
+      "x": 2,
+      "y": 0,
+      "blur": 4,
+      "colour": "shadow/card",
+      "where": "Sticky first column of a wide table; first drawer column"
+    },
+    {
+      "name": "elevation/raised",
+      "shadow": "0 1, blur 2",
+      "x": 0,
+      "y": 1,
+      "blur": 2,
+      "colour": "shadow/raised",
+      "where": "No use yet",
+      "status": "caution"
+    },
+    {
+      "name": "blur/background",
+      "shadow": "background blur 20",
+      "colour": null,
+      "where": "Banned {{decision:9 Oct 2026}}",
+      "status": "deprecated"
+    }
+  ]
+}

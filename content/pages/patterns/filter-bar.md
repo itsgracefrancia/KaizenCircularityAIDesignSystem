@@ -1,0 +1,37 @@
+---
+title: Filter bar and search
+lead: One row of filter chips and the add action, with the search field on its own row below.
+---
+## Rules
+
+- One row: filter chips and “Clear all” (Tertiary) at the left, the add action (Primary with `add`) at the right. The search field on its own row, 10 below, full width.
+- **Idle chip:** input surface, 1 px border, label in secondary text, `expand_more`.
+- **Active chip:** accent surface, no border, label in body strong and accent-deep text, the value as an active Tag (a count or the value), `expand_more`, and `close_small` to clear it.
+- A chip opens its option menu as an overlay ([Menus](#/patterns/menus)).
+
+```example Filter bar and search {block}
+<div class="stack">
+  <div class="ds-filterbar">
+    <div class="ds-filterbar__chips">
+      <span class="ds-chip">Role<i class="i" data-i="expand_more"></i></span>
+      <span class="ds-chip is-active">Status <span class="ds-tag ds-tag--active">2</span><i class="i" data-i="expand_more"></i><i class="i" data-i="close_small"></i></span>
+      <button class="ds-btn ds-btn--tertiary">Clear all</button>
+    </div>
+    <button class="ds-btn ds-btn--primary"><i class="i" data-i="add"></i>Add user</button>
+  </div>
+  <div class="ds-input"><i class="i" data-i="search"></i><span class="ph">Search</span></div>
+</div>
+```
+
+## Tablet
+
+```tree
+Filter Bar   H, space-between, full width
+├ Filters    H, gap 10: filter chips · Clear all (Tertiary)
+└ Action     Primary with icon add; Default size, Compact in settings
+Search       Search, Default, full width, on its own row 10 below
+```
+
+- A filter chip: horizontal, padding 6/9, gap 5, radius 5, about 33 high.
+- Idle chip: `surface/input`, 1 px `border/default`; label `body/default` `text/secondary`.
+- Active chip: `accent/primary-surface`, no border; label `body/strong` `accent/primary-deep`; the value as an active Tag.

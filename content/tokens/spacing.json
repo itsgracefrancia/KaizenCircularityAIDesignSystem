@@ -1,0 +1,56 @@
+{
+  "platform": "Tablet",
+  "rhythm": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "tokens": [
+    {
+      "name": "space/page-margin",
+      "value": "15",
+      "where": "Screen edge to content: app bar sides, full-width bodies, side columns, floating panels"
+    },
+    {
+      "name": "space/content-gutter",
+      "value": "20",
+      "where": "Sides and bottom of a content column beside a side panel"
+    },
+    {
+      "name": "space/section-gap",
+      "value": "20",
+      "where": "Between stacked sections; between dialog columns"
+    },
+    {
+      "name": "space/modal-gutter",
+      "value": "→ space/content-gutter",
+      "where": "Sides of a dialog's header, body and footer"
+    },
+    {
+      "name": "space/column-gap",
+      "value": "20",
+      "where": "Between side-by-side columns and form fields"
+    },
+    {
+      "name": "space/control-gap",
+      "value": "10",
+      "where": "Between controls in a row: buttons, filter chips, app-bar items, a title and its inline action"
+    },
+    {
+      "name": "space/card-gap",
+      "value": "10",
+      "where": "Between cards and tiles, both ways; chart legend items"
+    },
+    {
+      "name": "space/inline-gap",
+      "value": "5",
+      "where": "Inside inline pairs: icon + text, tag + tag, swatch + label"
+    },
+    {
+      "name": "space/table-column-gap",
+      "value": "15",
+      "where": "Between table columns"
+    }
+  ]
+}

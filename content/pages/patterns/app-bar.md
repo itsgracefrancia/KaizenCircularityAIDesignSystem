@@ -1,0 +1,29 @@
+---
+title: App bar
+lead: The bar above the main area on every app screen: the page title and its context at the left, page and user controls at the right.
+---
+## Rules
+
+On every app screen, above the main area. Header surface ({{token:surface/header}}), bottom 1 px {{token:border/default}}.
+
+- **Left,** 10 apart: menu button (opens the [navigation drawer](#/patterns/navigation-drawer)) · page title (a [Chip](#/components/chip) with the page name) · [Context Selector](#/components/context-selector) (the location or unit the page is about) · a grouping control, when the page has one.
+- **Right,** 10 apart: page controls (a date range, a page action) · clock · notifications · avatar.
+
+## Tablet
+
+```tree
+App Bar      1194 × 69   V, pad 20/0/10/0, fill surface/header, bottom 1 px border/default
+└ Header     1194 × 39   H, space-between, pad 0/15 (space/page-margin), gap 10 (space/control-gap)
+  ├ Left     H, gap 10   Menu button · Title chip · [Context Selector] · [grouping control]
+  └ Controls H, gap 10   [page controls] · Clock · Notifications · Avatar
+```
+
+| Slot | Part | Size | When |
+|---|---|---|---|
+| Menu | Button, Secondary, Icon Only, icon `dehaze` | 46 × 39 | Every app screen. Opens the navigation drawer |
+| Title | Chip: `surface/input-unit`, 1 px `border/default`, radius 5, `heading/h2` | 39 high, padding 0/15 | Every app screen |
+| Context | Context Selector: a code box and a name, both `heading/h2`, then `expand_more` | 39 high | A page about one location or unit |
+| Page controls | Dropdown or Date Range; a Secondary button with an icon | 39 high | Dashboards, lists and flows |
+| Clock | Clock: outline only, two lines in `body/default` | 86 × 39 | Always |
+| Notifications | Button, Secondary, Icon Only, icon `notifications` | 46 × 39 | Always |
+| Avatar | PFP Default: `surface/avatar`, radius 5, initials | 39 × 39 | Always |

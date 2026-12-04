@@ -1,0 +1,133 @@
+{
+  "set": "Material Symbols (Outlined)",
+  "platform": "Tablet",
+  "fill": "icon/default",
+  "sizes": [
+    {
+      "name": "Small",
+      "px": 16,
+      "use": "Icon-only buttons and callout close buttons"
+    },
+    {
+      "name": "Default",
+      "px": 19,
+      "use": "Rows, nav items, filter chips and inputs"
+    },
+    {
+      "name": "Large",
+      "px": 24,
+      "use": "Not set yet"
+    }
+  ],
+  "meanings": [
+    {
+      "icon": "more_horiz",
+      "meaning": "A row menu"
+    },
+    {
+      "icon": "expand_more",
+      "meaning": "A select"
+    },
+    {
+      "icon": "arrow_drop_down",
+      "meaning": "Collapses or expands a group"
+    },
+    {
+      "icon": "close_small",
+      "meaning": "Clears a filter"
+    },
+    {
+      "icon": "open_in_new",
+      "meaning": "Opens a dialog (“View”)"
+    },
+    {
+      "icon": "drag_handle",
+      "meaning": "Reorders a list row (with `do_not_disturb_on` to remove it)"
+    },
+    {
+      "icon": "do_not_disturb_on",
+      "meaning": "Removes a list row"
+    },
+    {
+      "icon": "add",
+      "meaning": "Adds (Tertiary “+ Add” and Primary add buttons)"
+    }
+  ],
+  "icons": [
+    "dehaze",
+    "notifications",
+    "more_vert",
+    "more_horiz",
+    "autorenew",
+    "restart_alt",
+    "refresh",
+    "replay",
+    "arrow_left_alt",
+    "arrow_forward",
+    "keyboard_backspace",
+    "north",
+    "chevron_left",
+    "chevron_right",
+    "keyboard_double_arrow_left",
+    "keyboard_double_arrow_right",
+    "expand_more",
+    "arrow_drop_down",
+    "list_arrow",
+    "close",
+    "close_small",
+    "cancel",
+    "add",
+    "remove",
+    "do_not_disturb_on",
+    "check",
+    "edit",
+    "delete_forever",
+    "content_copy",
+    "download",
+    "open_in_new",
+    "drag_handle",
+    "search",
+    "tune",
+    "discover_tune",
+    "visibility",
+    "key_vertical",
+    "password",
+    "lock",
+    "encrypted",
+    "shield",
+    "shield_locked",
+    "login",
+    "logout",
+    "mail",
+    "call",
+    "chat_bubble",
+    "today",
+    "schedule",
+    "calendar_month",
+    "account_box",
+    "groups",
+    "house",
+    "settings",
+    "square_foot",
+    "computer",
+    "light_mode",
+    "dark_mode",
+    "question_mark",
+    "error",
+    "change_history",
+    "experiment",
+    "lab_profile",
+    "description",
+    "dock_to_right",
+    "bid_landscape",
+    "trending_up",
+    "trending_down",
+    "trending_flat",
+    "warehouse",
+    "deployed_code",
+    "view_in_ar",
+    "play_arrow",
+    "pause",
+    "fast_forward"
+  ]
+}

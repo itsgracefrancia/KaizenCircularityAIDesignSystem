@@ -1,0 +1,183 @@
+{
+  "font": "Source Sans 3",
+  "weights": [
+    "Regular",
+    "Medium",
+    "SemiBold",
+    "Bold"
+  ],
+  "lineHeight": "The font's default",
+  "platform": "Tablet",
+  "styles": [
+    {
+      "name": "display",
+      "weight": "Medium",
+      "size": 40,
+      "use": "No use yet",
+      "sample": "Display",
+      "status": "caution"
+    },
+    {
+      "name": "heading/h1",
+      "weight": "Bold",
+      "size": 20,
+      "use": "KPI value on a KPI Graph card",
+      "sample": "XX.X"
+    },
+    {
+      "name": "heading/h2",
+      "weight": "SemiBold",
+      "size": 16,
+      "use": "App-bar Chip and Context Selector; dialog titles; KPI Tile value; Loading title",
+      "sample": "Add User"
+    },
+    {
+      "name": "heading/h3",
+      "weight": "SemiBold",
+      "size": 13,
+      "use": "Panel titles, list-group titles, callout titles",
+      "sample": "Panel title"
+    },
+    {
+      "name": "body/default",
+      "weight": "Regular",
+      "size": 12,
+      "use": "Body text, table cells, row labels, menu rows, nav items, input values, descriptions",
+      "sample": "Body text in a table cell"
+    },
+    {
+      "name": "body/strong",
+      "weight": "SemiBold",
+      "size": 12,
+      "use": "Buttons; selected nav item; active filter label; switch-row labels; emphasised values",
+      "sample": "Save changes"
+    },
+    {
+      "name": "body/large",
+      "weight": "Regular",
+      "size": 13,
+      "use": "KPI unit next to the value; older inline actions and search fields",
+      "sample": "kWh"
+    },
+    {
+      "name": "body/small",
+      "weight": "Regular",
+      "size": 11,
+      "use": "Counts next to list-group titles",
+      "sample": "12"
+    },
+    {
+      "name": "body/strikethrough",
+      "weight": "Regular",
+      "size": 12,
+      "decoration": "line-through",
+      "use": "A previous value replaced by a new one",
+      "sample": "6.00 %"
+    },
+    {
+      "name": "body/underline",
+      "weight": "Regular",
+      "size": 12,
+      "decoration": "underline",
+      "use": "Quaternary link button",
+      "sample": "Back to sign in"
+    },
+    {
+      "name": "label/header",
+      "weight": "Medium",
+      "size": 13,
+      "case": "upper",
+      "tracking": 6,
+      "use": "Section titles (`text/primary`); KPI labels (`text/secondary`)",
+      "sample": "Section title"
+    },
+    {
+      "name": "label/default",
+      "weight": "Regular",
+      "size": 13,
+      "case": "upper",
+      "tracking": 6,
+      "use": "Field label above an input (`text/primary`)",
+      "sample": "Field label"
+    },
+    {
+      "name": "label/subtle",
+      "weight": "Regular",
+      "size": 13,
+      "case": "upper",
+      "tracking": 0,
+      "use": "Summary header labels",
+      "sample": "Summary"
+    },
+    {
+      "name": "label/tab",
+      "weight": "Regular",
+      "size": 12,
+      "use": "“or” in an Or Divider",
+      "sample": "or"
+    },
+    {
+      "name": "overline/default",
+      "weight": "Regular",
+      "size": 10,
+      "case": "upper",
+      "tracking": 6,
+      "use": "Table column headers (`text/secondary`); group labels in nav and menus",
+      "sample": "Column header"
+    },
+    {
+      "name": "overline/subtle",
+      "weight": "Regular",
+      "size": 10,
+      "case": "upper",
+      "tracking": 6,
+      "use": "Same spec as overline/default; no use yet",
+      "sample": "Overline",
+      "status": "caution"
+    },
+    {
+      "name": "overline/strong",
+      "weight": "SemiBold",
+      "size": 10,
+      "case": "upper",
+      "tracking": 6,
+      "use": "Recap label (“You're adding”)",
+      "sample": "You're adding"
+    },
+    {
+      "name": "overline/element",
+      "weight": "Medium",
+      "size": 10,
+      "case": "title",
+      "tracking": 6,
+      "use": "Column headers that must keep their own case, such as symbols and codes",
+      "sample": "pH kWh ID"
+    },
+    {
+      "name": "tag/default",
+      "weight": "Regular",
+      "size": 11,
+      "case": "upper",
+      "tracking": 4,
+      "use": "Tag labels",
+      "sample": "Admin"
+    },
+    {
+      "name": "tag/active",
+      "weight": "SemiBold",
+      "size": 11,
+      "case": "upper",
+      "tracking": 4,
+      "use": "No use yet",
+      "sample": "Active",
+      "status": "caution"
+    },
+    {
+      "name": "avatar",
+      "weight": "Regular",
+      "size": 16,
+      "use": "Avatar initials",
+      "sample": "AB"
+    }
+  ]
+}
