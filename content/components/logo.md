@@ -41,7 +41,7 @@ The mark at 39 and the wordmark without AI, 15 apart.
 |---|---|---|
 | Mark | 48 × 48 (39 in the drawer) | Arrows `logo/arrow-light` and `logo/arrow`; the K and the AI `logo/primary` |
 | Wordmark | 219 × 24 | `logo/text` |
-| Wordmark without AI | 195 × 24 | `logo/text` |
+| Wordmark without AI | 194 × 24 | `logo/text` |
 
 `logo/text` is near-black in light mode and white in dark mode; the other logo colours stay the same in both.
 

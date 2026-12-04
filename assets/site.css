@@ -793,7 +793,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-logo-mark { flex: none; width: 48px; height: 48px; }
 .ds-logo-mark--39 { width: 39px; height: 39px; }
 .ds-logo-wordmark { flex: none; width: 219px; height: 24px; }
-.ds-logo-wordmark--plain { width: 195px; }
+.ds-logo-wordmark--plain { width: 194px; }
 .ds-avatar--default { width: 39px; height: 39px; font-size: 16px; }
 .ds-avatar--edit { position: relative; width: 34px; height: 34px; font-size: 16px; overflow: hidden; }
 .ds-avatar--edit::after { content: ""; position: absolute; inset: 0; background: var(--surface-avatar-overlay); }
@@ -839,6 +839,42 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-tracker__label :is(svg.i, .msym) { font-size: 13px; color: inherit; }
 .ds-tracker__over { font: 400 10px/14px var(--font); text-transform: uppercase; letter-spacing: .06em; }
 .ds-tracker__step.is-current .ds-tracker__over { color: var(--accent-primary-deep); }
+
+
+/* Sparkline, KPI tile, KPI graph, Clock */
+.ds-spark { flex: none; display: block; overflow: visible; }
+.ds-spark-cell { display: inline-flex; align-items: center; gap: 15px; font: 400 12px/1 var(--font); color: var(--text-primary); }
+.ds-kpi-tiles { display: flex; gap: 10px; width: 100%; }
+.ds-kpi-tile { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 5px; height: 69px; padding: 10px 15px; background: var(--surface-card); border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-card); }
+.ds-kpi-tile--fixed { flex: none; width: 221px; }
+.ds-kpi-tile__label, .ds-kpi-card__label { font: 500 13px/1.2 var(--font); text-transform: uppercase; letter-spacing: .06em; color: var(--text-secondary); }
+.ds-kpi-tile__value { font: 600 16px/1.2 var(--font); color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ds-kpi-card { display: flex; flex-direction: column; gap: 10px; width: 388px; max-width: 100%; min-height: 297px; padding: 10px 15px; background: var(--surface-card); border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-card); }
+.ds-kpi-card__head { display: flex; flex-direction: column; gap: 5px; }
+.ds-kpi-card__row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ds-kpi-card__value { display: inline-flex; align-items: baseline; gap: 6px; font: 700 20px/1.2 var(--font); color: var(--text-primary); }
+.ds-kpi-card__value small { font: 400 13px/1 var(--font); }
+.ds-kpi-legend { display: flex; flex-wrap: wrap; gap: 10px; font: 400 12px/1.4 var(--font); color: var(--text-secondary); }
+.ds-kpi-legend > span, .ds-kpi-name { display: inline-flex; align-items: center; gap: 5px; }
+.ds-kpi-legend i, .ds-kpi-name i { flex: none; width: 8px; height: 8px; border-radius: 2px; }
+.ds-kpi-legend i.is-line { width: 12px; height: 2px; border-radius: 1px; }
+.ds-kpi-legend i.is-target { width: 14px; height: 0; border-radius: 0; border-top: 1.5px dashed var(--accent-neutral); }
+.ds-kpi-legend i.is-tick { width: 2px; height: 8px; border-radius: 0; }
+.ds-kpi-chart { display: block; width: 100%; height: auto; }
+.ds-kpi-card--hug { min-height: 0; }
+.ds-kpi-card > :last-child { margin-top: auto; margin-bottom: auto; }
+.ds-kpi-donut { display: flex; align-items: center; justify-content: center; gap: 32px; min-height: 188px; }
+.ds-kpi-donut > svg { flex: none; }
+.ds-kpi-break { display: flex; flex-direction: column; gap: 12px; width: 150px; font: 400 12px/1.4 var(--font); color: var(--text-primary); }
+.ds-kpi-break > span, .ds-kpi-stack__break > span { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ds-kpi-gauge { display: flex; justify-content: center; align-items: center; min-height: 188px; }
+.ds-kpi-stack { display: flex; flex-direction: column; gap: 15px; }
+.ds-kpi-stack__bar { display: flex; height: 12px; border-radius: 4px; overflow: hidden; }
+.ds-kpi-stack__break { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; font: 400 12px/1.4 var(--font); color: var(--text-primary); }
+.ds-kpi-vals { display: inline-flex; gap: 10px; color: var(--text-secondary); }
+.ds-kpi-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+.ds-clock { flex: none; display: inline-flex; flex-direction: column; justify-content: center; align-items: center; width: 86px; height: 39px; padding: 0 15px; background: var(--surface-header); border: 1px solid var(--border-default); border-radius: 5px; font: 400 12px/1.25 var(--font); color: var(--text-primary); white-space: nowrap; }
+.ds-clock__date { color: var(--text-secondary); }
 
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }

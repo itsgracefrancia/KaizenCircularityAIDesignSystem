@@ -242,22 +242,22 @@
       "use": "Shows the steps of a flow."
     },
     {
-      "slug": "sparkline", "name": "Sparkline", "group": "Text and data display", "status": "draft",
+      "slug": "sparkline", "name": "Sparkline", "group": "Text and data display", "status": "draft", "doc": "components/sparkline.md",
       "variants": "Trend Up / Down / Flat / Volatile.",
       "use": "A trend in a table row or tile; 60 × 24."
     },
     {
-      "slug": "kpi-tile", "name": "KPI tile", "group": "Text and data display", "status": "draft",
+      "slug": "kpi-tile", "name": "KPI tile", "group": "Text and data display", "status": "draft", "doc": "components/kpi-tile.md",
       "variants": "",
       "use": "A `label/header` label over a `heading/h2` value; tiles share a row equally. See [KPI tiles and graphs](#/patterns/kpi)."
     },
     {
-      "slug": "kpi-graph", "name": "KPI graph", "group": "Text and data display", "status": "draft",
+      "slug": "kpi-graph", "name": "KPI graph", "group": "Text and data display", "status": "draft", "doc": "components/kpi-graph.md",
       "variants": "Bar, Line, Doughnut, Gauge, Sankey, Stacked Bar.",
       "use": "Dashboard graph cards. See [KPI tiles and graphs](#/patterns/kpi)."
     },
     {
-      "slug": "clock", "name": "Clock", "group": "Text and data display", "status": "draft",
+      "slug": "clock", "name": "Clock", "group": "Text and data display", "status": "draft", "doc": "components/clock.md",
       "variants": "",
       "use": "The clock in the app bar: two lines, outline only."
     }
