@@ -3,11 +3,25 @@ lead: Grey shapes that hold the place of content while it loads, so the layout d
 ---
 # Examples
 
-## Shapes
+## Text line
 
-```example Text line, Avatar, Block
+12 high, as wide as the text it stands for.
+
+```example Text line
 <span class="ds-skeleton ds-skeleton--text"></span>
+```
+
+## Avatar
+
+```example Avatar
 <span class="ds-skeleton ds-skeleton--avatar"></span>
+```
+
+## Block
+
+An image, a card or a graph.
+
+```example Block
 <span class="ds-skeleton ds-skeleton--block"></span>
 ```
 
@@ -42,7 +56,13 @@ Shaped like the rows that will arrive.
 | Avatar | 39 × 39, or the avatar's size |
 | Block | Any size: an image, a card, a graph |
 | Shimmer | A `surface/skeleton-subtle` highlight that crosses the shape every 1.5 s; still when motion is reduced |
-| Properties | Shape Text line, Avatar or Block; Shimmering |
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Shape | Text line (default), Avatar, Block |
+| Shimmering | False (default), True |
 
 # Usage
 
@@ -68,6 +88,12 @@ Shape the skeleton like the content that will arrive.
 Don't stand a skeleton in for a button or other control.
 :::
 
+## Accessibility
+
+- **Screen reader:** hide the shapes (`aria-hidden="true"`) and mark the area busy (`aria-busy="true"`) until the content arrives. For a long load, announce "Loading" once.
+- **Motion:** the shimmer stops when reduced motion is on.
+- **Contrast:** no minimum: the shapes stand in for content and carry no information.
+
 ## Related
 
 - [Spinner](#/components/spinner)
@@ -78,4 +104,5 @@ Don't stand a skeleton in for a button or other control.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: each shape as its own example, Properties and Accessibility |
 | 4 Dec 2026 | First version, with `surface/skeleton` and `surface/skeleton-subtle` |

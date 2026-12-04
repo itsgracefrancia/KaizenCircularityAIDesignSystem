@@ -462,11 +462,15 @@ body.no-symbols .font-warning { display: flex; }
 .ds-avatar { width: 20px; height: 20px; border-radius: 5px; background: var(--surface-avatar); color: var(--text-on-color); display: inline-flex; align-items: center; justify-content: center; font: 400 10px/1 var(--font); flex: none; }
 
 /* Pagination */
-.ds-pagination { display: flex; justify-content: space-between; align-items: center; height: 31px; margin-top: 10px; font: 400 12px/1 var(--font); color: var(--text-secondary); gap: 10px; }
+/* In a narrow container the page controls wrap under the range rather than overflow. */
+.ds-pagination { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; min-height: 31px; margin-top: 10px; font: 400 12px/1 var(--font); color: var(--text-secondary); gap: 10px; }
 .ds-pagination__left, .ds-pagination__right { display: flex; align-items: center; gap: 5px; }
+.ds-pagination__right { gap: 10px; }
+.ds-pagination__left { white-space: nowrap; }
+.ds-pagination__group { display: flex; align-items: center; gap: 5px; }
 .ds-pagination__left { gap: 10px; }
-.ds-page-btn { min-width: 31px; height: 31px; padding: 0 6px; border-radius: 5px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid transparent; color: var(--text-primary); }
-.ds-page-btn.is-current { background: var(--surface-tab-selected); border-color: var(--border-tab-selected); font-weight: 600; }
+.ds-page-btn { min-width: 31px; height: 31px; padding: 0 6px; border-radius: 5px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid transparent; color: var(--text-secondary); font-size: 12px; }
+.ds-page-btn.is-current { background: var(--surface-tab-selected); border-color: var(--border-tab-selected); color: var(--text-primary); font-weight: 600; }
 .ds-select { height: 31px; display: inline-flex; align-items: center; gap: 6px; padding: 0 8px 0 10px; border-radius: 5px; background: var(--surface-input); border: 1px solid var(--border-default); color: var(--text-primary); }
 .ds-select svg.i { font-size: 19px; color: var(--icon-default); }
 

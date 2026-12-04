@@ -3,13 +3,43 @@ lead: Shows that something is loading or running, when the wait is short.
 ---
 # Examples
 
-## Sizes
+## Extra small
 
-```example Sizes
+8, in a line of small text.
+
+```example Extra small
 <span class="ds-spinner ds-spinner--xs"></span>
+```
+
+## Small
+
+12, in a line of text.
+
+```example Small
 <span class="ds-spinner ds-spinner--sm"></span>
+```
+
+## Medium
+
+16, in a field or a button.
+
+```example Medium
 <span class="ds-spinner ds-spinner--md"></span>
+```
+
+## Large
+
+24, in a panel or a card.
+
+```example Large
 <span class="ds-spinner"></span>
+```
+
+## Extra large
+
+48, for a page area.
+
+```example Extra large
 <span class="ds-spinner ds-spinner--xl"></span>
 ```
 
@@ -36,6 +66,12 @@ lead: Shows that something is loading or running, when the wait is short.
 | Motion | Turns until the content arrives; still when motion is reduced |
 | Place | Centred in the area that's loading |
 
+## Properties
+
+| Property | Values |
+|---|---|
+| Size | Extra small (default), Small, Medium, Large, Extra large |
+
 # Usage
 
 :::decision 4 Dec 2026
@@ -45,7 +81,7 @@ Spinner has five sizes: 8, 12, 16, 24 and 48. The Loading dialog keeps its own 6
 ## Usage
 
 - Use a Spinner when the wait is short and its length unknown. Show it only if the wait lasts more than about a second.
-- One spinner per area; never two for the same wait.
+- One spinner per screen; never two for the same wait.
 - When a page or list loads and its layout is known, use a [Skeleton](#/components/skeleton). When the share done is known, use a [Progress bar](#/components/progress-bar).
 - A task that blocks the whole screen uses the Loading [dialog](#/patterns/dialogs).
 
@@ -60,6 +96,12 @@ Pair a spinner with a word that says what's happening when there's room.
 Don't show several spinners for one wait.
 :::
 
+## Accessibility
+
+- **Screen reader:** say what's loading in words: give the spinner `role="status"` and a name such as "Loading tasks", or show the words beside it. Mark the area that's loading with `aria-busy="true"`.
+- **Motion:** it stops turning when reduced motion is on.
+- **Contrast:** the arc is 3.5:1 against the page in light mode and 5.4:1 in dark, over the 3:1 graphics need. The grey track is decorative.
+
 ## Related
 
 - [Skeleton](#/components/skeleton)
@@ -71,4 +113,5 @@ Don't show several spinners for one wait.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: each size as its own example, Properties and Accessibility. One spinner per screen, as in the library (it said per area) |
 | 4 Dec 2026 | First version |
