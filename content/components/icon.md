@@ -53,6 +53,10 @@ For Flag icons and the Empty state.
 | Default | 19 | Rows, nav items, filter chips and inputs |
 | Large | 24 | Flag icons and the Empty state image |
 
+## Style
+
+Google's Material Symbols, Outlined, weight 400. Icons are unfilled, except the status icons `check_circle`, `info`, `warning` and `cancel`, which are filled.
+
 ## Colour
 
 - `icon/default` by default.
@@ -70,7 +74,7 @@ Each icon is its own component; see [Icons](#/foundations/icons) for the set.
 
 ## Usage
 
-- Use only icons from the set: Google's Material Symbols, Outlined, weight 400. Don't mix in icons from other sets or other Material Symbols styles.
+- Use only icons from the set. Don't mix in icons from other sets or styles.
 - Use the icon that already has the meaning you need: see the meanings in [Icons](#/foundations/icons). Don't give one icon two meanings.
 - Pair an icon with a label wherever there's room. An icon on its own needs a name for screen readers.
 - Use the size of the part it sits in; don't scale icons between sizes.
@@ -89,6 +93,7 @@ Each icon is its own component; see [Icons](#/foundations/icons) for the set.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | The site draws every icon as the library does: unfilled, except the filled status icons |
 | 4 Dec 2026 | Names the source: Google's Material icons (Material Symbols, Outlined, weight 400) |
 | 4 Dec 2026 | Full page: sizes, where each size goes, icons in buttons; specs, usage and accessibility |
 | 4 Dec 2026 | New icons: check_circle, info and warning, for the Flag |

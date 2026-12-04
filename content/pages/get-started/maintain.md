@@ -74,7 +74,7 @@ Edit its entry in `content/tokens/colour.json` (or `spacing.json`, `type.json`, 
 
 ## Add an icon
 
-Icons are Google's Material Symbols, Outlined, weight 400. Add the icon to `content/tokens/icons.json` once the library has it. To draw it without the icon font, copy the path from Google's 24 px SVG for that icon into `ICONS` in `assets/site.js`, with the viewBox `0 -960 960 960`.
+Icons are Google's Material Symbols, Outlined, weight 400. Add the icon to `content/tokens/icons.json` once the library has it. To draw it without the icon font, copy the path from Google's 24 px SVG for that icon (the filled version if the library's glyph is filled) into `ICONS` in `assets/site.js`, which uses Google's viewBox, `0 -960 960 960`. Check the drawing against the library's glyph.
 
 ## Markdown you can use
 
