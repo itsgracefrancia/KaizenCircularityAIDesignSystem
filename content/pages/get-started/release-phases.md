@@ -3,7 +3,7 @@ title: Release phases
 lead: Every page, component and token has a phase. The phase says whether it's ready to use.
 ---
 :::caution Proposal
-These phases follow the Atlassian Design System's [release phases](https://atlassian.design/release-phases), adapted to how work is reviewed here. They aren't agreed yet.
+These phases are a proposal, set to how work is reviewed here. They aren't agreed yet.
 :::
 
 ## Release phases
@@ -21,10 +21,6 @@ These phases follow the Atlassian Design System's [release phases](https://atlas
 |---|---|---|---|
 | Caution | {{status:warning|Caution}} | Has a known issue or is being reconsidered. In new work, use the alternative if there is one. | Lozenge |
 | Deprecated | {{status:error|Deprecated}} | Don't use it. The page names the replacement. | Lozenge |
-
-## How Atlassian does it
-
-Atlassian has three release phases (Early Access at versions 0.x, Beta from 1.0, General Availability) and two deprecation phases (Intent to deprecate, shown as Caution, and Deprecated). No General Availability feature is removed without an announced deprecation period. [Release phases on atlassian.design](https://atlassian.design/release-phases)
 
 ## Where the phase is set
 

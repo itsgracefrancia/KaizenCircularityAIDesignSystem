@@ -15,7 +15,7 @@
         { "path": "get-started/build-a-screen", "label": "Build a screen", "group": "Build", "file": "pages/get-started/build-a-screen.md", "blurb": "The steps from an empty screen to a checked one." },
         { "path": "get-started/checklist", "label": "Check before showing", "group": "Build", "file": "pages/get-started/checklist.md", "blurb": "The checks every screen passes before anyone sees it." },
         { "path": "get-started/release-phases", "label": "Release phases", "group": "About this site", "file": "pages/get-started/release-phases.md", "blurb": "What Planned, Draft, In review, Ready, Caution and Deprecated mean." },
-        { "path": "get-started/framework", "label": "Site framework", "group": "About this site", "file": "pages/get-started/framework.md", "blurb": "How this site maps to the Atlassian Design System's documentation, and what's next." },
+        { "path": "get-started/framework", "label": "Site framework", "group": "About this site", "file": "pages/get-started/framework.md", "blurb": "What this site is made of, and what's next." },
         { "path": "get-started/maintain", "label": "Maintain this site", "group": "About this site", "file": "pages/get-started/maintain.md", "blurb": "Where the content lives and how to add a page, component or token." }
       ]
     },
