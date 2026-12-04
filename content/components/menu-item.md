@@ -6,7 +6,7 @@ lead: An item in the navigation drawer or a side nav. The current page's item is
 ## Selected
 
 ```example Selected
-<span class="ds-nav-item is-selected" aria-current="page"><i class="i" data-i="home"></i>Home</span>
+<span class="ds-nav-item is-selected" aria-current="page"><i class="i" data-i="house"></i>Home</span>
 ```
 
 ## Unselected
@@ -29,7 +29,7 @@ A short code instead of an icon, such as a location's code. The item is 43 high.
 31 high, for dense lists.
 
 ```example Compact
-<span class="ds-nav-item ds-nav-item--compact is-selected" aria-current="page"><i class="i" data-i="home"></i>Home</span>
+<span class="ds-nav-item ds-nav-item--compact is-selected" aria-current="page"><i class="i" data-i="house"></i>Home</span>
 <span class="ds-nav-item ds-nav-item--compact"><i class="i" data-i="description"></i>Reports</span>
 <span class="ds-nav-item ds-nav-item--compact"><span class="ds-nav-item__text-icon">WH2</span>Warehouse 2</span>
 ```
@@ -41,7 +41,7 @@ Groups of items under overline labels, 10 apart. Sign out is in destructive text
 ```example In the navigation drawer
 <nav class="ds-nav-col" aria-label="Main">
 <div class="ds-nav-group"><span class="ds-nav-group__label">Overview</span>
-<a class="ds-nav-item is-selected" aria-current="page"><i class="i" data-i="home"></i>Home</a>
+<a class="ds-nav-item is-selected" aria-current="page"><i class="i" data-i="house"></i>Home</a>
 <a class="ds-nav-item"><i class="i" data-i="description"></i>Reports</a></div>
 <div class="ds-nav-group"><span class="ds-nav-group__label">Locations</span>
 <a class="ds-nav-item"><span class="ds-nav-item__text-icon">WH1</span>Warehouse 1</a>
