@@ -432,8 +432,10 @@ body.no-symbols .font-warning { display: flex; }
 .ds-input.is-focused { border: 2px solid var(--border-focus); padding: 0 14px; }
 .ds-input.is-invalid { border: 2px solid var(--border-error); padding: 0 14px; }
 .ds-input.is-disabled { background: var(--surface-input-disabled); color: var(--text-disabled); border-color: var(--border-input-disabled); }
-.ds-input__unit { margin-left: auto; margin-right: -15px; align-self: stretch; display: flex; align-items: center; padding: 0 12px; background: var(--surface-input-unit); border-left: 1px solid var(--border-default); border-radius: 0 5px 5px 0; color: var(--text-secondary); }
+.ds-input__unit { margin-left: auto; margin-right: -15px; align-self: stretch; display: flex; align-items: center; padding: 0 15px; background: var(--surface-input-unit); border-left: 1px solid var(--border-default); border-radius: 0 4px 4px 0; color: var(--text-primary); }
 .ds-input .num { margin-left: auto; }
+.ds-input .num + .ds-input__unit { margin-left: 5px; }
+.ds-input.is-focused .ds-input__unit, .ds-input.is-invalid .ds-input__unit { margin-right: -14px; }
 .ds-field__msg { font: 400 12px/1.3 var(--font); color: var(--text-secondary); }
 .ds-field__msg.is-invalid { color: var(--text-destructive); }
 .ds-search { width: 100%; }
@@ -645,6 +647,73 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-breadcrumbs__item { color: var(--text-secondary); }
 .ds-breadcrumbs__item.is-hover { text-decoration: underline; }
 .ds-breadcrumbs__sep { color: var(--text-tertiary); }
+
+
+/* =====================================================================
+   Component pages, 4 Dec 2026, second batch. Tokens only; light and dark.
+   ===================================================================== */
+.ds .msym { font-size: 16px; color: var(--icon-default); }
+
+/* Checkbox */
+.ds-checkbox { display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; font: 400 12px/1.4 var(--font); color: var(--text-primary); }
+.ds-checkbox--fill { display: flex; width: 240px; max-width: 100%; }
+.ds-checkbox__choice { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.ds-checkbox.is-checked .ds-checkbox__label { font-weight: 600; }
+.ds-checkbox__count { font-size: 11px; color: var(--text-tertiary); }
+.ds-checkbox .ds-cb svg.i { font-size: 16px; color: var(--text-on-color); }
+.ds-cb.is-mixed { background: var(--accent-primary); border-color: var(--accent-primary); }
+.ds-cb.is-mixed svg.i { font-size: 16px; color: var(--text-on-color); }
+.ds-checkbox.is-disabled { color: var(--text-disabled); }
+.ds-checkbox.is-disabled .ds-cb { opacity: 1; background: none; border-color: var(--border-input-disabled); }
+.ds-checkbox.is-disabled .ds-cb.is-on, .ds-checkbox.is-disabled .ds-cb.is-mixed { background: var(--surface-disabled); border-color: var(--surface-disabled); }
+.ds-checkbox.is-disabled .ds-cb svg.i { color: var(--text-disabled); }
+.ds-checkbox.is-disabled .ds-tag { opacity: .5; }
+.ds-checkbox.is-disabled .ds-checkbox__count { color: var(--text-disabled); }
+.ds-checklist { display: flex; flex-direction: column; gap: 10px; width: 240px; max-width: 100%; }
+
+/* Radio: a 2 px accent ring, a 3 px dot ring and the dot */
+.ds-radio.is-on { border: 2px solid var(--accent-primary); }
+.ds-radio.is-on::after { width: 6px; height: 6px; }
+
+/* Radio card */
+.ds-radio-card { display: flex; align-items: flex-start; gap: 15px; width: 248px; max-width: 100%; padding: 10px 15px; border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-card); font: 600 12px/1.4 var(--font); color: var(--text-secondary); }
+.ds-radio-card.is-checked { background: var(--surface-control-raised); color: var(--text-primary); }
+.ds-radio-card > .ds-radio { margin-top: 1px; }
+.ds-radio-card__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ds-radio-card__desc { font-weight: 400; color: var(--text-secondary); }
+.ds-radio-card :is(svg.i, .msym) { font-size: 19px; color: var(--icon-default); }
+.ds-radio-cards { display: flex; flex-direction: column; gap: 10px; width: 248px; max-width: 100%; }
+.ds-radio-cards .ds-radio-card { width: 100%; }
+
+/* Toggle */
+.ds-toggle { flex: none; display: inline-flex; align-items: center; width: 40px; height: 20px; padding: 2px; border-radius: 999px; background: var(--switch-track-off); }
+.ds-toggle::after { content: ""; width: 16px; height: 16px; border-radius: 50%; background: var(--text-on-color); }
+.ds-toggle.is-on { justify-content: flex-end; background: var(--accent-primary); }
+.ds-toggle.is-disabled { opacity: .4; }
+
+/* Toggle field */
+.ds-toggle-field { display: flex; flex-direction: column; justify-content: center; gap: 15px; width: 380px; max-width: 100%; min-height: 39px; padding: 0 15px; border: 1px solid var(--border-default); border-radius: 5px; font: 400 12px/1.4 var(--font); color: var(--text-secondary); }
+.ds-toggle-field__head { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.ds-toggle-field.is-on { padding: 10px 15px; background: var(--surface-control-raised); color: var(--text-primary); }
+.ds-toggle-field .ds-field, .example__preview .ds-toggle-field .ds-field { width: 100%; }
+
+/* Segmented control and Segment */
+.ds-segmented { display: inline-flex; align-items: center; gap: 2px; padding: 1px; border-radius: 8px; background: var(--surface-tab-strip); }
+.ds-segment { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 30px; padding: 4px 10px; border: 1px solid transparent; border-radius: 7px; font: 400 12px/1 var(--font); color: var(--text-secondary); white-space: nowrap; }
+.ds-segment.is-selected { background: var(--surface-tab-selected); border-color: var(--border-tab-selected); color: var(--text-primary); font-weight: 600; }
+.ds-segment :is(svg.i, .msym) { font-size: 16px; color: var(--icon-default); }
+.ds-segment .ds-badge { font-weight: 400; }
+.ds-segmented--fill { display: flex; width: 340px; max-width: 100%; }
+.ds-segmented--fill .ds-segment { flex: 1; }
+
+/* Sign-in button */
+.ds-btn--signin { width: 293px; max-width: 100%; justify-content: space-between; gap: 5px; }
+.ds-btn--signin > span { flex: 1; text-align: center; }
+.ds-btn--signin :is(svg.i, .msym) { font-size: 16px; color: var(--icon-default); }
+.ds-provider-mark { flex: none; width: 16px; height: 16px; border-radius: 3px; border: 1px dashed var(--border-control); background: var(--surface-tag); }
+.ds-signin-stack { display: flex; flex-direction: column; gap: 5px; width: 293px; max-width: 100%; }
+.ds-or { display: flex; align-items: center; gap: 10px; width: 293px; max-width: 100%; font: 400 12px/1 var(--font); color: var(--text-secondary); }
+.ds-or::before, .ds-or::after { content: ""; flex: 1; height: 1px; background: var(--border-default); }
 
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }

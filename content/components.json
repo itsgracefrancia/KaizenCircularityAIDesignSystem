@@ -8,43 +8,43 @@
       "thumb": "<span class=\"ds-btn ds-btn--primary\">Save</span><span class=\"ds-btn\">Cancel</span>"
     },
     {
-      "slug": "sign-in-button", "name": "Sign-in button", "group": "Forms and input", "status": "draft",
+      "slug": "sign-in-button", "name": "Sign-in button", "group": "Forms and input", "status": "draft", "doc": "components/sign-in-button.md",
       "variants": "Provider: one variant per sign-in provider, plus Passkey.",
       "use": "Sign-in options, on sign-in screens only; 293 wide."
     },
     {
-      "slug": "checkbox", "name": "Checkbox", "group": "Forms and input", "status": "draft",
+      "slug": "checkbox", "name": "Checkbox", "group": "Forms and input", "status": "draft", "doc": "components/checkbox.md",
       "variants": "Unchecked, Checked or Indeterminate × State Default / Disabled. Properties: Label, Show Tag, Show Count, Count.",
       "use": "Multi-select options and facet filters (a Tag before the label, a count at the right); Remember me."
     },
     {
-      "slug": "radio", "name": "Radio", "group": "Forms and input", "status": "draft",
+      "slug": "radio", "name": "Radio", "group": "Forms and input", "status": "draft", "doc": "components/radio.md",
       "variants": "Checked.",
-      "use": "The indicator only; use it inside a Radio card."
+      "use": "The indicator only; use it inside a Radio card or a menu row."
     },
     {
-      "slug": "radio-card", "name": "Radio card", "group": "Forms and input", "status": "draft",
+      "slug": "radio-card", "name": "Radio card", "group": "Forms and input", "status": "draft", "doc": "components/radio-card.md",
       "variants": "Checked. Properties: Label, Icon, Description, Show Radio.",
       "use": "Option rows. The checked card is raised (`surface/control-raised`); the others are outlined."
     },
     {
-      "slug": "toggle", "name": "Toggle", "group": "Forms and input", "status": "draft",
+      "slug": "toggle", "name": "Toggle", "group": "Forms and input", "status": "draft", "doc": "components/toggle.md",
       "variants": "Checked × State.",
       "use": "The control only; use Toggle field for a labelled row."
     },
     {
-      "slug": "toggle-field", "name": "Toggle field", "group": "Forms and input", "status": "draft",
-      "variants": "Checked.",
-      "use": "A label and a toggle in one row."
+      "slug": "toggle-field", "name": "Toggle field", "group": "Forms and input", "status": "draft", "doc": "components/toggle-field.md",
+      "variants": "Checked. When checked, the row is raised and shows the field it unlocks.",
+      "use": "A label and a toggle in one outlined row, for an option that unlocks a value."
     },
     {
-      "slug": "segmented-control", "name": "Segmented control", "group": "Forms and input", "status": "draft",
+      "slug": "segmented-control", "name": "Segmented control", "group": "Forms and input", "status": "draft", "doc": "components/segmented-control.md",
       "variants": "Segments 1 / 2 / 3.",
       "use": "A segmented choice of two or three options, such as Theme: System, Light, Dark.",
       "thumb": "<span class=\"tabsw\"><span class=\"ds-btn ds-btn--compact\" style=\"background:var(--surface-tab-selected);border-color:var(--border-tab-selected)\">System</span><span class=\"ds-btn ds-btn--compact ds-btn--subtle\" style=\"color:var(--text-secondary);padding:0 10px\">Light</span><span class=\"ds-btn ds-btn--compact ds-btn--subtle\" style=\"color:var(--text-secondary);padding:0 10px\">Dark</span></span>"
     },
     {
-      "slug": "segment", "name": "Segment", "group": "Forms and input", "status": "draft",
+      "slug": "segment", "name": "Segment", "group": "Forms and input", "status": "draft", "doc": "components/segment.md",
       "variants": "Selected. Properties: Label, Show Badge, Icon. The count is a Neutral [Badge](#/components/badge).",
       "use": "Only inside a Segmented control."
     },
