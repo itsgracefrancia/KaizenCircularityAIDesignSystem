@@ -523,7 +523,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
    ===================================================================== */
 
 /* Dropdown item types and states; menu search and footer */
-.ds-menu__row.is-hover { background: var(--surface-hover); }
+.ds-menu__row.is-hover { background: var(--surface-menu-hover); }
 .ds-menu__row.is-disabled, .ds-menu__row.is-disabled svg.i { color: var(--text-disabled); }
 .ds-menu__row--danger, .ds-menu__row--danger svg.i { color: var(--text-destructive); }
 .ds-menu__row--control { gap: 10px; }

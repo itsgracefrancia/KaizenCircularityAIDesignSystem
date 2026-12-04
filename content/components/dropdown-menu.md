@@ -91,7 +91,7 @@ A filter menu with a long list adds a search field at the top and a Clear footer
 | Gap | 15 after an icon; 10 after a checkbox or radio |
 | Text | `body/default`, `text/primary` |
 | Icon before | Default 19, `icon/default` |
-| Hover | `surface/hover` |
+| Hover | `surface/menu-hover` |
 | Selected (Default type) | `surface/menu-selected`, `body/strong`, a Small `check` in `accent/primary` at the right |
 | Danger | Text and icon `text/destructive` |
 | Disabled | Text and icon `text/disabled`; a checkbox or radio at 40 % |
@@ -140,5 +140,6 @@ Don't put a destructive action first, or in the default colour.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Hover uses the new `surface/menu-hover`, so it shows in light mode too. It applies to every menu row: Dropdown item, Code and name item and Country menu item |
 | 4 Dec 2026 | Dropdown item gets Checkbox and Radio types, a Danger appearance, Hover and Disabled states and an icon before. New Dropdown group label; optional search and Clear footer. The selector row is now the Code and name item |
 | 3 Dec 2026 | Renamed from Context Menu |

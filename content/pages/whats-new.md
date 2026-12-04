@@ -10,7 +10,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **Flags** show at the bottom left and stack. Success and Information may close after 8 s; Warning and Error stay until closed. [Flag](#/components/flag)
 - **Tooltips** hold a short text label only, and never anything essential: touch screens don't show them. [Tooltip](#/components/tooltip)
 - **The Segment's count is a Neutral Badge.** [Badge](#/components/badge)
-- **Two new tokens:** `surface/skeleton` and `surface/skeleton-subtle`. [All tokens](#/foundations/tokens)
+- **Three new tokens:** `surface/skeleton` and `surface/skeleton-subtle` for the Skeleton, and `surface/menu-hover` for hover on menu rows, which now shows in light mode too. `surface/hover` stays for the floating action panel. [All tokens](#/foundations/tokens)
 
 ## 3 Dec 2026
 

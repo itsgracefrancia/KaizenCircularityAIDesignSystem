@@ -136,10 +136,16 @@
           "use": "Selected row in a single-select menu"
         },
         {
+          "name": "surface/menu-hover",
+          "light": "#f4f4f5",
+          "dark": "#2c2c2e",
+          "use": "Hover on menu rows: Dropdown item, Code and name item, Country menu item"
+        },
+        {
           "name": "surface/hover",
           "light": "#ffffff",
           "dark": "#2c2c2e",
-          "use": "Hover rows in menus; floating action panel"
+          "use": "Floating action panel"
         },
         {
           "name": "surface/tab-strip",
