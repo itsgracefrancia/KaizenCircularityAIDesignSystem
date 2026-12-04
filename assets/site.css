@@ -885,3 +885,10 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }
 }
+
+/* Dropdown item: selected and disabled has no fill and a grey check; a disabled checkbox row uses the Checkbox's Disabled state (a radio stays at 40 %) */
+.ds-menu__row.is-selected.is-disabled { background: none; }
+.ds-menu__row.is-disabled .ds-menu__check { color: var(--text-disabled) !important; }
+.ds-menu__row.is-disabled .ds-cb { opacity: 1; background: none; border-color: var(--border-input-disabled); }
+.ds-menu__row.is-disabled .ds-cb.is-on { background: var(--surface-disabled); border-color: var(--surface-disabled); }
+.ds-menu__row.is-disabled .ds-cb.is-on svg.i { color: var(--text-disabled); }

@@ -116,7 +116,7 @@ Every day is 39 × 39 with radius 5, so each is a full touch target.
 ## Accessibility
 
 - **Keyboard:** the arrow keys move by day, Page Up and Page Down by month, Home and End to the start and end of the week. Enter picks the day; Escape closes the calendar and returns focus to its field.
-- **Screen reader:** use a grid of day buttons named by their full date, such as "Wednesday, December 18, 2026". Mark today with `aria-current="date"` and the chosen days with `aria-selected`. Name the previous and next buttons "Previous month" and "Next month".
+- **Screen reader:** use a grid of day buttons named by their full date, such as "Friday, December 18, 2026". Mark today with `aria-current="date"` and the chosen days with `aria-selected`. Name the previous and next buttons "Previous month" and "Next month".
 - **Contrast:** day numbers meet 4.5:1. Known issues: weekday labels are 2.1:1 in light mode and 2.7:1 in dark; the selected day's number is 3.5:1 on its fill.
 
 ## Related

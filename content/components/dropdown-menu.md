@@ -16,31 +16,108 @@ Opens from `more_horiz` at the end of a row. Delete goes last, as a Danger item.
 </div>
 ```
 
-## Item types
+## Default item
 
-```example Default: states and selected
+An action or option, with an optional icon before. From the top: default, hover and disabled.
+
+```example Default item
+<div class="ds-menu" style="width:238px">
+  <div class="ds-menu__row"><i class="i" data-i="edit"></i>Edit</div>
+  <div class="ds-menu__row is-hover"><i class="i" data-i="content_copy"></i>Duplicate</div>
+  <div class="ds-menu__row is-disabled"><i class="i" data-i="download"></i>Export</div>
+</div>
+```
+
+## Selected
+
+One choice from a list: the selected row gets a fill, strong text and a check.
+
+```example Selected
 <div class="ds-menu" style="width:238px">
   <div class="ds-menu__row">Newest first</div>
   <div class="ds-menu__row is-selected">Oldest first<i class="i ds-menu__check" data-i="check"></i></div>
-  <div class="ds-menu__row is-hover">Recently viewed</div>
-  <div class="ds-menu__row is-disabled">Most shared</div>
+  <div class="ds-menu__row">Recently viewed</div>
 </div>
 ```
 
-```example Checkbox
+## Selected and hover
+
+The hover fill replaces the selected fill.
+
+```example Selected and hover
 <div class="ds-menu" style="width:238px">
-  <div class="ds-menu__row ds-menu__row--control"><span class="ds-cb is-on"><i class="i" data-i="check"></i></span>Ana Lima</div>
-  <div class="ds-menu__row ds-menu__row--control is-hover"><span class="ds-cb"></span>Ben Ortiz</div>
-  <div class="ds-menu__row ds-menu__row--control is-disabled"><span class="ds-cb"></span>Chloe Park</div>
+  <div class="ds-menu__row">Newest first</div>
+  <div class="ds-menu__row is-selected is-hover">Oldest first<i class="i ds-menu__check" data-i="check"></i></div>
+  <div class="ds-menu__row">Recently viewed</div>
 </div>
 ```
 
-```example Radio
+## Selected and disabled
+
+No fill; the text and the check are grey.
+
+```example Selected and disabled
 <div class="ds-menu" style="width:238px">
+  <div class="ds-menu__row">Newest first</div>
+  <div class="ds-menu__row is-selected is-disabled">Oldest first<i class="i ds-menu__check" data-i="check"></i></div>
+  <div class="ds-menu__row">Recently viewed</div>
+</div>
+```
+
+## Danger
+
+Delete and other destructive actions, in red. From the top: default, hover and disabled.
+
+```example Danger
+<div class="ds-menu" style="width:238px">
+  <div class="ds-menu__row ds-menu__row--danger"><i class="i" data-i="delete_forever"></i>Delete</div>
+  <div class="ds-menu__row ds-menu__row--danger is-hover"><i class="i" data-i="delete_forever"></i>Delete</div>
+  <div class="ds-menu__row ds-menu__row--danger is-disabled"><i class="i" data-i="delete_forever"></i>Delete</div>
+</div>
+```
+
+## Checkbox item
+
+Several options at once. From the top: unchecked, checked, unchecked and hover, checked and hover, disabled, checked and disabled.
+
+```example Checkbox item
+<div class="ds-menu" style="width:238px">
+  <div class="ds-menu__row ds-menu__row--control"><span class="ds-cb"></span>Ana Lima</div>
+  <div class="ds-menu__row ds-menu__row--control"><span class="ds-cb is-on"><i class="i" data-i="check"></i></span>Ben Ortiz</div>
+  <div class="ds-menu__row ds-menu__row--control is-hover"><span class="ds-cb"></span>Chloe Park</div>
+  <div class="ds-menu__row ds-menu__row--control is-hover"><span class="ds-cb is-on"><i class="i" data-i="check"></i></span>Dev Shah</div>
+  <div class="ds-menu__row ds-menu__row--control is-disabled"><span class="ds-cb"></span>Eli Brown</div>
+  <div class="ds-menu__row ds-menu__row--control is-disabled"><span class="ds-cb is-on"><i class="i" data-i="check"></i></span>Fay Wong</div>
+</div>
+```
+
+## Radio item
+
+One option of a group. From the top: unselected, selected, unselected and hover, selected and hover, disabled, selected and disabled.
+
+```example Radio item
+<div class="ds-menu" style="width:238px">
+  <div class="ds-menu__row ds-menu__row--control"><span class="ds-radio"></span>Due date</div>
+  <div class="ds-menu__row ds-menu__row--control"><span class="ds-radio is-on"></span>Owner</div>
+  <div class="ds-menu__row ds-menu__row--control is-hover"><span class="ds-radio"></span>Status</div>
+  <div class="ds-menu__row ds-menu__row--control is-hover"><span class="ds-radio is-on"></span>Priority</div>
+  <div class="ds-menu__row ds-menu__row--control is-disabled"><span class="ds-radio"></span>Created</div>
+  <div class="ds-menu__row ds-menu__row--control is-disabled"><span class="ds-radio is-on"></span>Updated</div>
+</div>
+```
+
+## Group labels
+
+Short titles over groups of items; they can't be picked.
+
+```example Group labels
+<div class="ds-menu" style="width:238px">
+  <div class="ds-menu__group">View</div>
+  <div class="ds-menu__row is-selected">List<i class="i ds-menu__check" data-i="check"></i></div>
+  <div class="ds-menu__row">Board</div>
   <div class="ds-menu__group">Sort by</div>
   <div class="ds-menu__row ds-menu__row--control"><span class="ds-radio is-on"></span>Due date</div>
   <div class="ds-menu__row ds-menu__row--control"><span class="ds-radio"></span>Owner</div>
-  <div class="ds-menu__row ds-menu__row--control is-disabled"><span class="ds-radio"></span>Status</div>
 </div>
 ```
 
@@ -93,9 +170,26 @@ A filter menu with a long list adds a search field at the top and a Clear footer
 | Icon before | Default 19, `icon/default` |
 | Hover | `surface/menu-hover` |
 | Selected (Default type) | `surface/menu-selected`, `body/strong`, a Small `check` in `accent/primary` at the right |
+| Selected and hover | `surface/menu-hover` |
+| Selected and disabled | No fill; text and check `text/disabled` |
 | Danger | Text and icon `text/destructive` |
-| Disabled | Text and icon `text/disabled`; a checkbox or radio at 40 % |
+| Disabled | Text and icon `text/disabled`; a checkbox takes its Disabled state and a radio is at 40 % |
 | Group label | `overline/default`, `text/tertiary`, padding 0/15 |
+
+## Properties
+
+| Part | Property | Values |
+|---|---|---|
+| Dropdown menu | Show search | False (default), True |
+| | Show group label | True (default), False |
+| | Show footer | False (default), True |
+| Dropdown item | Type | Default (default), Checkbox, Radio |
+| | Appearance | Default (default), Danger; Danger is for Default items |
+| | State | Default (default), Hover, Disabled |
+| | Selected | False (default), True |
+| | Label | "Edit" by default |
+| | Show icon, Icon | Off by default |
+| Dropdown group label | Label | "Actions" by default |
 
 # Usage
 
@@ -123,6 +217,12 @@ Put Delete last, as a Danger item.
 Don't put a destructive action first, or in the default colour.
 :::
 
+## Accessibility
+
+- **Keyboard:** Enter, Space or Down on the trigger opens the menu on its first item. Up and Down move, Home and End jump to the ends, Enter or Space picks, and Escape closes it and returns focus to the trigger. Typing a letter moves to the next item that starts with it.
+- **Screen reader:** an action menu is `role="menu"` with `menuitem` rows; Checkbox items are `menuitemcheckbox` and Radio items `menuitemradio`, with `aria-checked`. A menu that picks a value is a `listbox` with `aria-selected`. The trigger has `aria-haspopup` and `aria-expanded`; a group label names its `group`. A disabled item is `aria-disabled`.
+- **Contrast:** item text, Danger text and icons meet 4.5:1. Known issues: group labels are 2.1:1 in light mode and 2.7:1 in dark; the unchecked checkbox's border is 1.3:1 in light mode, and a disabled unchecked checkbox doesn't show, as on [Checkbox](#/components/checkbox).
+
 ## Content guidelines
 
 - Sentence case, one line, no end punctuation.
@@ -140,6 +240,7 @@ Don't put a destructive action first, or in the default colour.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: every item type and state as an example, group labels, Properties and Accessibility. A disabled checkbox row takes the Checkbox's Disabled state, not 40 %; selected and hover uses the hover fill; selected and disabled has no fill |
 | 4 Dec 2026 | Hover uses the new `surface/menu-hover`, so it shows in light mode too. It applies to every menu row: Dropdown item, Code and name item and Country menu item |
 | 4 Dec 2026 | Dropdown item gets Checkbox and Radio types, a Danger appearance, Hover and Disabled states and an icon before. New Dropdown group label; optional search and Clear footer. The selector row is now the Code and name item |
 | 3 Dec 2026 | Renamed from Context Menu |

@@ -3,14 +3,49 @@ lead: A date and a time under one label, for the moment something happens.
 ---
 # Examples
 
-## States
+## Placeholder
 
-```example States
+```example Placeholder
 <span class="ds-field ds-field--wide"><span class="ds-field__label">Starts</span><span class="ds-field__row"><span class="ds-input"><span class="ph">01/01/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--time"><span class="ph">12:00PM</span><i class="i ds-input__after" data-i="schedule"></i></span></span></span>
+```
+
+## Filled
+
+```example Filled
 <span class="ds-field ds-field--wide"><span class="ds-field__label">Starts</span><span class="ds-field__row"><span class="ds-input"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--time"><span>09:30AM</span><i class="i ds-input__after" data-i="schedule"></i></span></span></span>
+```
+
+## One field focused
+
+Each field keeps its own states, so only the one being edited shows focus.
+
+```example One field focused
 <span class="ds-field ds-field--wide"><span class="ds-field__label">Starts</span><span class="ds-field__row"><span class="ds-input"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--time is-focused"><span>09:30AM</span><i class="i ds-input__after" data-i="schedule"></i></span></span></span>
+```
+
+## Disabled
+
+```example Disabled
 <span class="ds-field ds-field--wide"><span class="ds-field__label">Starts</span><span class="ds-field__row"><span class="ds-input is-disabled"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--time is-disabled"><span>09:30AM</span><i class="i ds-input__after" data-i="schedule"></i></span></span></span>
+```
+
+## Invalid
+
+Both fields turn red, with one message under them that names what's missing.
+
+```example Invalid
 <span class="ds-field ds-field--wide"><span class="ds-field__label">Starts <b>*</b></span><span class="ds-field__row"><span class="ds-input is-invalid"><span class="ph">01/01/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--time is-invalid"><span class="ph">12:00PM</span><i class="i ds-input__after" data-i="schedule"></i></span></span><span class="ds-field__msg is-invalid">Enter a date and a time</span></span>
+```
+
+## Compact
+
+31 high, for tables. Every state works at this size.
+
+```example Compact
+<span class="ds-field ds-field--wide"><span class="ds-field__label">Starts</span><span class="ds-field__row"><span class="ds-input ds-input--compact"><span class="ph">01/01/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--compact ds-input--time"><span class="ph">12:00PM</span><i class="i ds-input__after" data-i="schedule"></i></span></span></span>
+<span class="ds-field ds-field--wide"><span class="ds-field__label">Starts</span><span class="ds-field__row"><span class="ds-input ds-input--compact"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--compact ds-input--time"><span>09:30AM</span><i class="i ds-input__after" data-i="schedule"></i></span></span></span>
+<span class="ds-field ds-field--wide"><span class="ds-field__label">Starts</span><span class="ds-field__row"><span class="ds-input ds-input--compact is-disabled"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--compact ds-input--time is-disabled"><span>09:30AM</span><i class="i ds-input__after" data-i="schedule"></i></span></span></span>
+<span class="ds-field ds-field--wide"><span class="ds-field__label">Starts <b>*</b></span><span class="ds-field__row"><span class="ds-input ds-input--compact is-invalid"><span class="ph">01/01/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-input ds-input--compact ds-input--time is-invalid"><span class="ph">12:00PM</span><i class="i ds-input__after" data-i="schedule"></i></span></span><span class="ds-field__msg is-invalid">Enter a date and a time</span></span>
 ```
 
 # Specs
@@ -22,7 +57,16 @@ lead: A date and a time under one label, for the moment something happens.
 | Width | 280 by default |
 | Message | One, under both fields, as in Text field |
 | States | Placeholder, Filled, Disabled, Invalid; Spacing Default or Compact. Each field also has its own states, such as Focused on the one being edited |
-| Properties | Label, Required, Message |
+
+## Properties
+
+| Property | Values |
+|---|---|
+| State | Placeholder (default), Filled, Disabled, Invalid |
+| Spacing | Default (default), Compact |
+| Label | "Starts" by default |
+| Required | False (default), True |
+| Message | "Enter a date and a time" by default; shown when Invalid |
 
 # Usage
 
@@ -47,6 +91,12 @@ Put the date and the time under one label.
 Don't label the two halves of one moment separately.
 :::
 
+## Accessibility
+
+- **Keyboard:** Tab moves to the date, then to the time; each works as its own picker.
+- **Screen reader:** group the two fields (`role="group"`) under the label, and name each one, such as "Starts, date" and "Starts, time". Link the one message to both fields.
+- **Contrast:** values, the label and the icons meet the minimum. Known issues, as in [Text field](#/components/text-field): the placeholder is 3.5:1 in light mode; the border is 1.3:1 and the focus and error borders about 2:1 in both modes, under the 3:1 controls need.
+
 ## Content guidelines
 
 - The label names the moment: Starts, Due, Ends.
@@ -62,4 +112,5 @@ Don't label the two halves of one moment separately.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: each state as its own example, Compact, Properties and Accessibility |
 | 4 Dec 2026 | First version |

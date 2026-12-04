@@ -3,13 +3,37 @@ lead: A field for one date. Type it, or pick it from a one-month calendar.
 ---
 # Examples
 
-## States
+## Placeholder
 
-```example States
+A sample date in the placeholder colour.
+
+```example Placeholder
 <span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input"><span class="ph">01/01/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+```
+
+## Filled
+
+```example Filled
 <span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+```
+
+## Focused
+
+```example Focused
 <span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input is-focused"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+```
+
+## Disabled
+
+```example Disabled
 <span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input is-disabled"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+```
+
+## Invalid
+
+A 2 px red border and a message that says how to fix it.
+
+```example Invalid
 <span class="ds-field"><span class="ds-field__label">Due date <b>*</b></span><span class="ds-input is-invalid"><span>12/38/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-field__msg is-invalid">Enter a date as MM/DD/YY</span></span>
 ```
 
@@ -36,8 +60,14 @@ The calendar opens 5 below the field on the chosen date's month, or on today's. 
 
 ## Compact
 
+31 high, for tables. Every state works at this size.
+
 ```example Compact
+<span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input ds-input--compact"><span class="ph">01/01/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
 <span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input ds-input--compact"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+<span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input ds-input--compact is-focused"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+<span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input ds-input--compact is-disabled"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+<span class="ds-field"><span class="ds-field__label">Due date <b>*</b></span><span class="ds-input ds-input--compact is-invalid"><span>12/38/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span><span class="ds-field__msg is-invalid">Enter a date as MM/DD/YY</span></span>
 ```
 
 # Specs
@@ -68,6 +98,14 @@ A [Text field](#/components/text-field) with an icon after the value; its label,
 | Selected | `accent/primary` fill, `body/strong`, `text/on-color` |
 | Disabled | `text/disabled`; can't be picked |
 
+## Properties
+
+| Property | Values |
+|---|---|
+| State | Placeholder (default), Filled, Focused, Disabled, Invalid |
+| Spacing | Default (default), Compact |
+| Label, Value, Required, Message | From the [Text field](#/components/text-field) it's built on |
+
 # Usage
 
 :::decision 4 Dec 2026
@@ -92,6 +130,12 @@ Show dates as MM/DD/YY.
 Don't spell a date out in a field.
 :::
 
+## Accessibility
+
+- **Keyboard:** Tab moves to the field, where the date can be typed. Down opens the calendar; the arrow keys move by day, Enter picks the day and Escape closes the calendar, returning focus to the field. See [Calendar](#/components/calendar).
+- **Screen reader:** the label names the field. Give the format as a description, such as "MM/DD/YY", since the placeholder goes once a date is typed. Link the message with `aria-describedby`, and set `aria-invalid` when it's Invalid.
+- **Contrast:** the value, label and calendar icon meet the minimum. Known issues, as in [Text field](#/components/text-field): the placeholder is 3.5:1 in light mode; the border is 1.3:1 and the focus and error borders about 2:1 in both modes, under the 3:1 controls need. The calendar's issues are on its page.
+
 ## Content guidelines
 
 - The label names the date: Due date, Starts, Ends.
@@ -110,4 +154,5 @@ Don't spell a date out in a field.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: each state as its own example, every state at Compact, Properties and Accessibility |
 | 4 Dec 2026 | First version, with the one-month Calendar |
