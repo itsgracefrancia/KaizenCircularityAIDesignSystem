@@ -1,0 +1,101 @@
+---
+lead: Picks a value, or a range with two thumbs, on a scale.
+---
+# Examples
+
+## Thumbs
+
+### One
+
+```example One thumb
+<div class="ds-slider"><div class="ds-slider__head"><span class="ds-field__label">Opacity</span><span class="ds-slider__value">40 %</span></div><div class="ds-slider__control"><span class="ds-slider__track"></span><span class="ds-slider__range" style="left:0;width:40%"></span><span class="ds-slider__thumb" style="left:40%" role="slider" aria-label="Opacity" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40" aria-valuetext="40 %" tabindex="0"></span></div></div>
+```
+
+### Two
+
+A range: the part between the thumbs is filled.
+
+```example Two thumbs
+<div class="ds-slider"><div class="ds-slider__head"><span class="ds-field__label">Weight</span><span class="ds-slider__value">200–800 lb</span></div><div class="ds-slider__control"><span class="ds-slider__track"></span><span class="ds-slider__range" style="left:20%;width:60%"></span><span class="ds-slider__thumb" style="left:20%" role="slider" aria-label="Minimum weight" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="200" aria-valuetext="200 lb" tabindex="0"></span><span class="ds-slider__thumb" style="left:80%" role="slider" aria-label="Maximum weight" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="800" aria-valuetext="800 lb" tabindex="0"></span></div></div>
+```
+
+## Disabled
+
+At 40 % opacity.
+
+```example Disabled, one thumb
+<div class="ds-slider is-disabled"><div class="ds-slider__head"><span class="ds-field__label">Opacity</span><span class="ds-slider__value">40 %</span></div><div class="ds-slider__control"><span class="ds-slider__track"></span><span class="ds-slider__range" style="left:0;width:40%"></span><span class="ds-slider__thumb" style="left:40%" role="slider" aria-label="Opacity" aria-disabled="true" aria-valuenow="40"></span></div></div>
+```
+
+```example Disabled, two thumbs
+<div class="ds-slider is-disabled"><div class="ds-slider__head"><span class="ds-field__label">Weight</span><span class="ds-slider__value">200–800 lb</span></div><div class="ds-slider__control"><span class="ds-slider__track"></span><span class="ds-slider__range" style="left:20%;width:60%"></span><span class="ds-slider__thumb" style="left:20%" role="slider" aria-label="Minimum weight" aria-disabled="true" aria-valuenow="200"></span><span class="ds-slider__thumb" style="left:80%" role="slider" aria-label="Maximum weight" aria-disabled="true" aria-valuenow="800"></span></div></div>
+```
+
+## Without a label
+
+Show label off leaves the control only.
+
+```example Without a label
+<div class="ds-slider"><div class="ds-slider__control"><span class="ds-slider__track"></span><span class="ds-slider__range" style="left:0;width:65%"></span><span class="ds-slider__thumb" style="left:65%" role="slider" aria-label="Opacity" aria-valuenow="65" tabindex="0"></span></div></div>
+```
+
+## In a form
+
+With the other fields of a dialog.
+
+```example In a form {block}
+<div class="ds-modal ds-modal--md">
+<div class="ds-modal__head"><span>Edit Item A</span><button class="ds-btn ds-btn--icon" aria-label="Close"><i class="i" data-i="close"></i></button></div>
+<div class="ds-modal__body">
+<label class="ds-field"><span class="ds-field__label">Name <b>*</b></span><span class="ds-input"><span>Item A</span></span></label>
+<div class="ds-slider"><div class="ds-slider__head"><span class="ds-field__label">Weight</span><span class="ds-slider__value">200–800 lb</span></div><div class="ds-slider__control"><span class="ds-slider__track"></span><span class="ds-slider__range" style="left:20%;width:60%"></span><span class="ds-slider__thumb" style="left:20%" role="slider" aria-label="Minimum weight" aria-valuenow="200" tabindex="0"></span><span class="ds-slider__thumb" style="left:80%" role="slider" aria-label="Maximum weight" aria-valuenow="800" tabindex="0"></span></div></div>
+</div>
+<div class="ds-modal__foot"><button class="ds-btn">Cancel</button><button class="ds-btn ds-btn--primary">Save</button></div>
+</div>
+```
+
+# Specs
+
+```tree
+Range slider   280 wide in the library; V, gap 5
+├ Label row    the label (label/default, text/primary) · the current value at the right (body/default, text/secondary)
+└ Control      39 high, for touch
+   ├ Track     4 high, fully round, border/default
+   ├ Range     the chosen part, accent/primary
+   └ Thumb     20; text/on-color, 1 px border/control, elevation/card; one or two
+```
+
+The track is drawn like the [Progress bar](#/components/progress-bar), and the thumbs like the [Toggle](#/components/toggle)'s knob.
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Thumbs | One (default), Two |
+| State | Default (default), Disabled: 40 % opacity, as on the Toggle |
+| Label, Value, Show label | Shown by default |
+
+# Usage
+
+## Usage
+
+- Use a Range slider to pick a value, or a range with two thumbs, on a scale.
+- The label and the current value sit above the control, as on other fields.
+
+## Accessibility
+
+- **Keyboard:** each thumb takes focus. The arrow keys move it by one step, Page Up and Page Down by a larger step, and Home and End to the ends of the scale.
+- **Screen reader:** each thumb is a `role="slider"` with its minimum, maximum and current value, and a text value with the unit, such as “200 lb”. With two thumbs, name them after what they set, such as “Minimum weight” and “Maximum weight”.
+- **Contrast:** the label is 17.2:1 in light mode and 17.6:1 in dark; the value 4.9:1 and 9.7:1; the chosen part of the track 3.5:1 and 5.4:1. Known issues: the track is 1.3:1 in light mode and 1.5:1 in dark, and the thumb's border is 1.3:1 against the page in light mode, under the 3:1 controls need.
+
+## Related
+
+- [Progress bar](#/components/progress-bar)
+- [Toggle](#/components/toggle)
+- [Number field](#/components/number-field)
+
+# Changelog
+
+| Date | Change |
+|---|---|
+| 4 Dec 2026 | First version: one or two thumbs, Default and Disabled |

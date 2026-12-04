@@ -1,5 +1,5 @@
 ---
-lead: A month of days to pick from. The Date picker opens one month; the Date range picker opens two.
+lead: Picks a date, a week or a month. The Date picker opens one month; the Date range picker opens two.
 ---
 # Examples
 
@@ -18,6 +18,35 @@ For a single date. Today is outlined and the chosen day is filled. Picking a day
 <span class="ds-calendar__day">20</span><span class="ds-calendar__day">21</span><span class="ds-calendar__day">22</span><span class="ds-calendar__day">23</span><span class="ds-calendar__day">24</span><span class="ds-calendar__day">25</span><span class="ds-calendar__day">26</span>
 <span class="ds-calendar__day">27</span><span class="ds-calendar__day">28</span><span class="ds-calendar__day">29</span><span class="ds-calendar__day">30</span><span class="ds-calendar__day">31</span><span></span><span></span>
 </div>
+</div>
+```
+
+## Week
+
+For a week: Monday first, with the ISO week number at the left. Picking a row selects the whole week.
+
+```example Week
+<div class="ds-calendar">
+<div class="ds-calendar__head"><i class="i" data-i="chevron_left"></i><span>December 2026</span><i class="i" data-i="chevron_right"></i></div>
+<div class="ds-calendar__grid ds-calendar__grid--week">
+<span class="ds-calendar__wd">Wk</span><span class="ds-calendar__wd">Mo</span><span class="ds-calendar__wd">Tu</span><span class="ds-calendar__wd">We</span><span class="ds-calendar__wd">Th</span><span class="ds-calendar__wd">Fr</span><span class="ds-calendar__wd">Sa</span><span class="ds-calendar__wd">Su</span>
+<span class="ds-calendar__wk">49</span><span></span><span class="ds-calendar__day">1</span><span class="ds-calendar__day">2</span><span class="ds-calendar__day">3</span><span class="ds-calendar__day is-today">4</span><span class="ds-calendar__day">5</span><span class="ds-calendar__day">6</span>
+<span class="ds-calendar__wk">50</span><span class="ds-calendar__day">7</span><span class="ds-calendar__day">8</span><span class="ds-calendar__day">9</span><span class="ds-calendar__day">10</span><span class="ds-calendar__day">11</span><span class="ds-calendar__day">12</span><span class="ds-calendar__day">13</span>
+<span class="ds-calendar__wk">51</span><span class="ds-calendar__day is-range-start">14</span><span class="ds-calendar__day is-in-range">15</span><span class="ds-calendar__day is-in-range">16</span><span class="ds-calendar__day is-in-range">17</span><span class="ds-calendar__day is-in-range">18</span><span class="ds-calendar__day is-in-range">19</span><span class="ds-calendar__day is-range-end">20</span>
+<span class="ds-calendar__wk">52</span><span class="ds-calendar__day">21</span><span class="ds-calendar__day">22</span><span class="ds-calendar__day">23</span><span class="ds-calendar__day">24</span><span class="ds-calendar__day">25</span><span class="ds-calendar__day">26</span><span class="ds-calendar__day">27</span>
+<span class="ds-calendar__wk">53</span><span class="ds-calendar__day">28</span><span class="ds-calendar__day">29</span><span class="ds-calendar__day">30</span><span class="ds-calendar__day">31</span><span></span><span></span><span></span>
+</div>
+</div>
+```
+
+## Month
+
+For a month: the year in the header and its twelve months. The current month is outlined and the chosen one is filled.
+
+```example Month
+<div class="ds-calendar">
+<div class="ds-calendar__head"><i class="i" data-i="chevron_left"></i><span>2026</span><i class="i" data-i="chevron_right"></i></div>
+<div class="ds-calendar__year"><span class="ds-calendar__mo">Jan</span><span class="ds-calendar__mo">Feb</span><span class="ds-calendar__mo">Mar</span><span class="ds-calendar__mo">Apr</span><span class="ds-calendar__mo">May</span><span class="ds-calendar__mo">Jun</span><span class="ds-calendar__mo">Jul</span><span class="ds-calendar__mo">Aug</span><span class="ds-calendar__mo">Sep</span><span class="ds-calendar__mo">Oct</span><span class="ds-calendar__mo is-selected">Nov</span><span class="ds-calendar__mo is-current">Dec</span></div>
 </div>
 ```
 
@@ -57,6 +86,12 @@ For a range, with a footer that shows the range and its length.
 <div class="ds-day-states"><span><span class="ds-calendar__day">15</span>Default</span><span><span class="ds-calendar__day is-today">15</span>Today</span><span><span class="ds-calendar__day is-selected">15</span>Selected</span><span><span class="ds-calendar__day is-range-start">15</span>Range start</span><span><span class="ds-calendar__day is-in-range">15</span>In range</span><span><span class="ds-calendar__day is-range-end">15</span>Range end</span><span><span class="ds-calendar__day is-disabled">15</span>Disabled</span><span><span class="ds-calendar__day"></span>Empty</span></div>
 ```
 
+## Month states
+
+```example Month states
+<div class="ds-day-states"><span><span class="ds-calendar__mo">Jan</span>Default</span><span><span class="ds-calendar__mo is-current">Jan</span>Current</span><span><span class="ds-calendar__mo is-selected">Jan</span>Selected</span><span><span class="ds-calendar__mo is-disabled">Jan</span>Disabled</span></div>
+```
+
 ## Days that can't be picked
 
 Days after today are disabled when the data stops at today. In the two-month example, December 5 onward can't be picked.
@@ -82,6 +117,8 @@ Days after today are disabled when the data stops at today. In the two-month exa
 ```tree
 Calendar        surface/overlay-form, 1 px border/default, radius 5, elevation/floating
   One month     305 wide, padding 15; no footer
+  Week          336 wide: a 31-wide week-number column (body/small, text/tertiary), then Monday to Sunday
+  Month         305 wide: the year in the header, then 12 months in a 3 × 4 grid of 91 × 39 cells
   Two months    608 wide; months padding 15, gap 30; then the footer
   Header        31 high: previous and next (31 × 31, radius 5), the month in heading/h3
      10
@@ -105,19 +142,42 @@ Calendar        surface/overlay-form, 1 px border/default, radius 5, elevation/f
 
 Every day is 39 × 39 with radius 5, so each is a full touch target.
 
+## Month states
+
+| State | Look |
+|---|---|
+| Default | `body/default`, `text/primary` |
+| Current | 1 px `accent/primary` outline, `body/strong` |
+| Selected | `accent/primary` fill, `text/on-color`, `body/strong` |
+| Disabled | `text/disabled` |
+
+Every month is 91 × 39 with radius 5.
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Select | Day (default), Week, Month: what the one-month calendar picks |
+
 # Usage
 
 ## Usage
 
+:::decision 4 Dec 2026
+The Calendar picks a week or a month as well as a day. The Date picker opens it, so there's no separate field for a period.
+:::
+
 - The Calendar opens from a field. Don't put it on a page on its own.
+- Week: picking a row selects the whole week, Monday to Sunday. Month: picking a month selects it.
 - One month for a single date: picking a day sets it and closes the calendar. Two months for a range: Apply sets the range, Cancel leaves it as it was.
 - Disable days that can't be picked rather than hiding them.
 
 ## Accessibility
 
 - **Keyboard:** the arrow keys move by day, Page Up and Page Down by month, Home and End to the start and end of the week. Enter picks the day; Escape closes the calendar and returns focus to its field.
-- **Screen reader:** use a grid of day buttons named by their full date, such as "Friday, December 18, 2026". Mark today with `aria-current="date"` and the chosen days with `aria-selected`. Name the previous and next buttons "Previous month" and "Next month".
-- **Contrast:** day numbers meet 4.5:1. Known issues: weekday labels are 2.1:1 in light mode and 2.7:1 in dark; the selected day's number is 3.5:1 on its fill.
+- **Week and Month:** in Week, Up and Down move by week and Enter picks the week; in Month, the arrow keys move by month and Page Up and Page Down by year.
+- **Screen reader:** use a grid of day buttons named by their full date, such as "Friday, December 18, 2026". Name a week by its number and dates, such as "Week 51, December 14 to 20, 2026", and a month by its name and year. Mark today with `aria-current="date"` and the chosen days with `aria-selected`. Name the previous and next buttons "Previous month" and "Next month".
+- **Contrast:** day numbers and months meet 4.5:1. Known issues: weekday labels and week numbers are 2.1:1 in light mode and 2.7:1 in dark; the selected day's or month's text is 3.5:1 on its fill in light mode and 3.2:1 in dark.
 
 ## Related
 
@@ -127,6 +187,7 @@ Every day is 39 × 39 with radius 5, so each is a full touch target.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Week and Month: the Select property picks a day, a week (Monday first, ISO week numbers) or a month (a year of 12) |
 | 4 Dec 2026 | Full page: one month, two months, the day states and disabled days; specs, usage and accessibility. The month's title is now heading/h3 (13) |
 | 4 Dec 2026 | New one-month Calendar for the Date picker, built from the Calendar day |
 | 3 Dec 2026 | Renamed from Calendar Day |

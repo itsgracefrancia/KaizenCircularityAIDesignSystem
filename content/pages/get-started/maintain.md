@@ -95,7 +95,7 @@ Lozenge appearances: `success`, `information`, `warning`, `danger`, `neutral`; a
 
 ## Component renditions
 
-Examples use the `.ds-` classes in `assets/site.css`: `ds-btn` (with `--primary`, `--danger`, `--inverse`, `--subtle`, `--link`, `--link-subtle`, `--compact`, `--icon`), `ds-tag`, `ds-lozenge`, `ds-section-message`, `ds-field` and `ds-input`, `ds-table` with `ds-row` and `ds-cell`, `ds-pagination`, `ds-chip`, `ds-setting`, `ds-menu` (with `ds-cb` and `ds-radio`), `ds-modal`, `ds-calendar`, `ds-badge`, `ds-spinner`, `ds-progress`, `ds-skeleton`, `ds-tooltip`, `ds-flag`, `ds-panel`, `ds-empty`, `ds-breadcrumbs`, `ds-popup`, `ds-bulkbar`. Icons: `<i class="i" data-i="add"></i>`. They're built only from tokens, at the tablet's sizes.
+Examples use the `.ds-` classes in `assets/site.css`: `ds-btn` (with `--primary`, `--danger`, `--inverse`, `--subtle`, `--link`, `--link-subtle`, `--compact`, `--icon`), `ds-tag`, `ds-lozenge`, `ds-section-message`, `ds-field` and `ds-input`, `ds-table` with `ds-row` and `ds-cell`, `ds-pagination`, `ds-chip`, `ds-setting`, `ds-menu` (with `ds-cb` and `ds-radio`), `ds-modal`, `ds-calendar`, `ds-badge`, `ds-spinner`, `ds-progress`, `ds-skeleton`, `ds-tooltip`, `ds-flag`, `ds-panel`, `ds-empty`, `ds-breadcrumbs`, `ds-popup`, `ds-bulkbar`, `ds-slider`, `ds-metric`, `ds-legend`, `ds-timeline`, `ds-ai`. Icons: `<i class="i" data-i="add"></i>`. They're built only from tokens, at the tablet's sizes.
 
 ## Rules for content
 

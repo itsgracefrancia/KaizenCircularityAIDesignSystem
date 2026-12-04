@@ -4,6 +4,8 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 4 Dec 2026
 
+- **Five data and input components:** [Range slider](#/components/range-slider), [Metric value](#/components/metric-value), [Legend item](#/components/legend-item), [Timeline](#/components/timeline) and [AI suggestion](#/components/ai-suggestion), with the `auto_awesome` icon for a value the AI suggests. [Components](#/components)
+- **The Calendar picks a week or a month** as well as a day. The Date picker opens it, so there's no separate field for a period. [Calendar](#/components/calendar)
 - **Five more components:** [Modal dialog](#/components/modal-dialog), [Popup](#/components/popup), [Table](#/components/table) (its rows and cells), [Filter chip](#/components/filter-chip) and [Bulk action bar](#/components/bulk-action-bar). [Components](#/components)
 - **Dialog widths:** Small 400, Medium 600, Large 800 and X-large 968. Today's 504-wide tablet dialogs move to Medium 600 when those screens are next changed. [Dialogs](#/patterns/dialogs)
 - **Twelve new components:** [Date picker](#/components/date-picker), [Time picker](#/components/time-picker), [Date time picker](#/components/date-time-picker), [Panel](#/components/panel), [Badge](#/components/badge), [Spinner](#/components/spinner), [Progress bar](#/components/progress-bar), [Skeleton](#/components/skeleton), [Tooltip](#/components/tooltip), [Flag](#/components/flag), [Empty state](#/components/empty-state) and [Breadcrumbs](#/components/breadcrumbs), and a one-month [Calendar](#/components/calendar). Three new groups: Layout and structure, Loading, and Overlays and layering. [Components](#/components)

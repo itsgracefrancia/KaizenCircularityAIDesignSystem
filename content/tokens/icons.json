@@ -51,6 +51,10 @@
     {
       "icon": "add",
       "meaning": "Adds (Subtle “+ Add” and Primary add buttons)"
+    },
+    {
+      "icon": "auto_awesome",
+      "meaning": "A value the AI suggests"
     }
   ],
   "icons": [
@@ -131,6 +135,7 @@
     "view_in_ar",
     "play_arrow",
     "pause",
-    "fast_forward"
+    "fast_forward",
+    "auto_awesome"
   ]
 }

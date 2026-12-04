@@ -123,8 +123,8 @@
     },
     {
       "slug": "calendar", "name": "Calendar", "group": "Forms and input", "status": "draft", "doc": "components/calendar.md",
-      "variants": "Two calendars: one month for a single date (no footer) and two months for a range (with a footer). Their day: Default, Today, In Range, Range Start, Range End, Selected, Disabled, Empty; 39 × 39.",
-      "use": "The calendars the Date picker and the Date range picker open.",
+      "variants": "Two calendars: one month (Select Day, Week or Month; no footer) and two months for a range (with a footer). Their day: Default, Today, In Range, Range Start, Range End, Selected, Disabled, Empty; 39 × 39.",
+      "use": "The calendars the Date picker and the Date range picker open: a date, a week or a month, or a range.",
       "thumb": "<div class=\"ds-calendar\" style=\"zoom:.62\"><div class=\"ds-calendar__head\"><i class=\"i\" data-i=\"chevron_left\"></i><span>December 2026</span><i class=\"i\" data-i=\"chevron_right\"></i></div><div class=\"ds-calendar__grid\"><span class=\"ds-calendar__wd\">Su</span><span class=\"ds-calendar__wd\">Mo</span><span class=\"ds-calendar__wd\">Tu</span><span class=\"ds-calendar__wd\">We</span><span class=\"ds-calendar__wd\">Th</span><span class=\"ds-calendar__wd\">Fr</span><span class=\"ds-calendar__wd\">Sa</span><span class=\"ds-calendar__day\">13</span><span class=\"ds-calendar__day\">14</span><span class=\"ds-calendar__day\">15</span><span class=\"ds-calendar__day\">16</span><span class=\"ds-calendar__day\">17</span><span class=\"ds-calendar__day is-selected\">18</span><span class=\"ds-calendar__day\">19</span></div></div>"
     },
     {
@@ -138,6 +138,12 @@
       "variants": "State Idle / Active. Property: Label. 33 high.",
       "use": "A filter above a table: idle, or active with its value and a button to clear it.",
       "thumb": "<span style=\"display:flex;gap:8px;align-items:center\"><span class=\"ds-chip\">Role<i class=\"i\" data-i=\"expand_more\"></i></span><span class=\"ds-chip is-active\">Status <span class=\"ds-tag ds-tag--active\">2</span><i class=\"i\" data-i=\"expand_more\"></i></span></span>"
+    },
+    {
+      "slug": "range-slider", "name": "Range slider", "group": "Forms and input", "status": "draft", "doc": "components/range-slider.md",
+      "variants": "Thumbs One / Two \u00d7 State Default / Disabled. Properties: Label, Value, Show label. Track 4, thumbs 20, control 39 high.",
+      "use": "Picks a value, or a range with two thumbs, on a scale.",
+      "thumb": "<div class=\"ds-slider\" style=\"width:200px\"><div class=\"ds-slider__head\"><span class=\"ds-field__label\">Weight</span><span class=\"ds-slider__value\">200\u2013800 lb</span></div><div class=\"ds-slider__control\"><span class=\"ds-slider__track\"></span><span class=\"ds-slider__range\" style=\"left:20%;width:60%\"></span><span class=\"ds-slider__thumb\" style=\"left:20%\"></span><span class=\"ds-slider__thumb\" style=\"left:80%\"></span></div></div>"
     },
     {
       "slug": "icon", "name": "Icon", "group": "Images and icons", "status": "draft", "doc": "components/icon.md",
@@ -318,6 +324,30 @@
       "variants": "Table row: Header / Default / Selected, 39 high. Table cell: Header, Number header, Text, Number, Tag, Lozenge, Avatar, Link, Row menu, Checkbox. Properties: Label, Value, Detail, Show detail.",
       "use": "The card table's rows and cells.",
       "thumb": "<div class=\"ds-table\" style=\"width:206px\"><div class=\"ds-row ds-row--head\" style=\"height:30px\"><div class=\"ds-cell\" style=\"flex:1\">Name</div><div class=\"ds-cell\" style=\"width:72px\">Status</div></div><div class=\"ds-row\" style=\"height:34px\"><div class=\"ds-cell\" style=\"flex:1\">Item A</div><div class=\"ds-cell\" style=\"width:72px\"><span class=\"ds-lozenge ds-lozenge--success\">Enabled</span></div></div></div>"
+    },
+    {
+      "slug": "metric-value", "name": "Metric value", "group": "Text and data display", "status": "draft", "doc": "components/metric-value.md",
+      "variants": "Appearance Neutral / Information / Success / Warning / Danger \u00d7 Boxed. Properties: Value, Unit, Show unit.",
+      "use": "A measured or calculated value with its unit, in the tone of its state.",
+      "thumb": "<span style=\"display:flex;gap:12px;align-items:center\"><span class=\"ds-metric\"><span class=\"ds-metric__value\">1,250</span>lb</span><span class=\"ds-metric ds-metric--boxed ds-metric--warning\"><span class=\"ds-metric__value\">92</span>%</span></span>"
+    },
+    {
+      "slug": "legend-item", "name": "Legend item", "group": "Text and data display", "status": "draft", "doc": "components/legend-item.md",
+      "variants": "Marker Square / Dot / Line / Dashed line. Property: Label.",
+      "use": "One entry of a graph legend: a marker in the series colour and its name.",
+      "thumb": "<div class=\"ds-legend\" style=\"width:200px\"><span class=\"ds-legend__item\"><span class=\"ds-legend__mark\"></span>On target</span><span class=\"ds-legend__item\"><span class=\"ds-legend__mark\" style=\"background:var(--status-warning)\"></span>Below</span><span class=\"ds-legend__item\"><span class=\"ds-legend__mark ds-legend__mark--dashed\"></span>Target</span></div>"
+    },
+    {
+      "slug": "timeline", "name": "Timeline", "group": "Text and data display", "status": "draft", "doc": "components/timeline.md",
+      "variants": "Timeline axis, Timeline lane, Timeline bar (Appearance Neutral / Information / Warning / Danger \u00d7 Outlined), Timeline marker and Timeline now line.",
+      "use": "What ran, runs and is planned over time: lanes under an hour axis.",
+      "thumb": "<div class=\"ds-timeline\" style=\"width:206px;zoom:.9\"><div class=\"ds-timeline__row ds-timeline__row--axis\" style=\"padding:0 8px;gap:8px\"><span class=\"ds-timeline__label\" style=\"width:36px\">Unit</span><span class=\"ds-timeline__hours\"><span>8AM</span><span>10AM</span></span></div><div class=\"ds-timeline__row\" style=\"padding:0 8px;gap:8px\"><span class=\"ds-timeline__label\" style=\"width:36px\">A</span><span class=\"ds-timeline__track\"><span class=\"ds-tl ds-tl-bar\" style=\"left:0;width:40%\"></span><span class=\"ds-tl ds-tl-bar ds-tl--information ds-tl-bar--outlined\" style=\"left:55%;width:40%\"></span></span></div></div>"
+    },
+    {
+      "slug": "ai-suggestion", "name": "AI suggestion", "group": "Text and data display", "status": "draft", "doc": "components/ai-suggestion.md",
+      "variants": "One component. Properties: Value, Show actions, Show reject. The auto_awesome mark, the value, then Approve, Modify and Reject.",
+      "use": "A value the AI suggests, shown where it applies, with Approve, Modify and Reject.",
+      "thumb": "<span class=\"ds-ai\"><span class=\"ds-ai__value\"><i class=\"i\" data-i=\"auto_awesome\"></i>400 lb</span><span class=\"ds-ai__actions\"><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"check\"></i></span><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"edit\"></i></span><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"close\"></i></span></span></span>"
     }
   ]
 }

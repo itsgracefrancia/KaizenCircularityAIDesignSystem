@@ -945,6 +945,79 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-bulk-demo { position: relative; width: 100%; }
 .ds-bulk-demo > .ds-bulkbar { position: absolute; left: 50%; bottom: 15px; transform: translateX(-50%); }
 
+/* Calendar: Week (a week-number column, Monday first) and Month (a year of months) */
+.ds-calendar__grid--week { grid-template-columns: 31px repeat(7, 39px); }
+.ds-calendar__wk { height: 39px; display: flex; align-items: center; justify-content: center; color: var(--text-tertiary); font-size: 11px; }
+.ds-calendar__year { display: grid; grid-template-columns: repeat(3, 91px); }
+.ds-calendar__mo { height: 39px; display: flex; align-items: center; justify-content: center; border-radius: 5px; }
+.ds-calendar__mo.is-current { border: 1px solid var(--accent-primary); font-weight: 600; }
+.ds-calendar__mo.is-selected { background: var(--accent-primary); color: var(--text-on-color); font-weight: 600; }
+.ds-calendar__mo.is-disabled { color: var(--text-disabled); }
+.ds-day-states .ds-calendar__mo { width: 91px; color: var(--text-primary); font-size: 12px; }
+.ds-day-states .ds-calendar__mo.is-selected { color: var(--text-on-color); }
+.ds-day-states .ds-calendar__mo.is-disabled { color: var(--text-disabled); }
+
+/* Range slider */
+.ds-slider { display: inline-flex; flex-direction: column; gap: 5px; width: 280px; max-width: 100%; vertical-align: top; }
+.ds-slider__head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ds-slider__value { font: 400 12px/1.4 var(--font); color: var(--text-secondary); white-space: nowrap; }
+.ds-slider__control { position: relative; height: 39px; }
+.ds-slider__track, .ds-slider__range { position: absolute; top: 17.5px; height: 4px; border-radius: 2px; }
+.ds-slider__track { left: 0; right: 0; background: var(--border-default); }
+.ds-slider__range { background: var(--accent-primary); }
+.ds-slider__thumb { position: absolute; top: 9.5px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: var(--text-on-color); border: 1px solid var(--border-control); box-shadow: var(--elev-card); }
+.ds-slider.is-disabled { opacity: .4; }
+.ds-modal__body .ds-slider { width: 100%; }
+
+/* Metric value */
+.ds-metric { --mv-text: var(--text-primary); --mv-fill: var(--surface-badge); --mv-border: var(--status-neutral-border); display: inline-flex; align-items: baseline; gap: 5px; padding: 4px 0; font: 400 12px/17px var(--font); color: var(--text-secondary); white-space: nowrap; vertical-align: middle; }
+.ds-metric__value { font: 600 16px/23px var(--font); color: var(--mv-text); }
+/* Boxed: the border is drawn inside, so a boxed value is as tall as a plain one */
+.ds-metric--boxed { padding: 3px 7px; border: 1px solid var(--mv-border); border-radius: 5px; background: var(--mv-fill); }
+.ds-metric--information { --mv-text: var(--accent-primary-deep); --mv-fill: var(--accent-primary-soft); --mv-border: var(--status-info-border); }
+.ds-metric--success { --mv-text: var(--status-complete-text); --mv-fill: var(--status-complete-surface); --mv-border: var(--status-complete-border); }
+.ds-metric--warning { --mv-text: var(--status-warning-text); --mv-fill: var(--status-warning-surface); --mv-border: var(--status-warning-border); }
+.ds-metric--danger { --mv-text: var(--text-destructive); --mv-fill: var(--status-error-surface); --mv-border: var(--status-error-border); }
+.ds-metric-row { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+.ds-kpi-tile .ds-metric { padding: 0; }
+
+/* Legend item */
+.ds-legend { display: flex; flex-wrap: wrap; gap: 10px; font: 400 12px/1.4 var(--font); color: var(--text-secondary); }
+.ds-legend__item { display: inline-flex; align-items: center; gap: 5px; }
+.ds-legend__mark { flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--accent-primary); }
+.ds-legend__mark--dot { border-radius: 50%; box-shadow: 0 0 0 1.5px var(--surface-scrim); }
+.ds-legend__mark--line { width: 12px; height: 2px; border-radius: 1px; }
+.ds-legend__mark--dashed { width: 14px; height: 1.5px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--accent-neutral) 0 3px, transparent 3px 5px); }
+
+/* Timeline: axis and lanes built like table rows; bars, markers and the now line over the track */
+.ds-timeline { position: relative; width: 100%; overflow: hidden; border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-card); background: var(--surface-row); font: 400 12px/1.4 var(--font); color: var(--text-primary); }
+.ds-timeline__row { display: flex; align-items: center; gap: 15px; height: 39px; padding: 0 15px; background: var(--surface-row); border-bottom: 1px solid var(--border-default); }
+.ds-timeline__row:last-child { border-bottom: 0; }
+.ds-timeline__row--axis { background: var(--surface-table-header); color: var(--text-secondary); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; }
+.ds-timeline__label { flex: none; width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ds-timeline__hours { flex: 1; min-width: 0; display: flex; }
+.ds-timeline__hours > span { flex: 1; min-width: 0; }
+.ds-timeline__track { flex: 1; min-width: 0; align-self: stretch; position: relative; }
+.ds-tl { --tl-solid: var(--accent-neutral); --tl-tint: var(--surface-badge); }
+.ds-tl--information { --tl-solid: var(--accent-primary); --tl-tint: var(--accent-primary-soft); }
+.ds-tl--warning { --tl-solid: var(--status-warning); --tl-tint: var(--status-warning-surface); }
+.ds-tl--danger { --tl-solid: var(--status-error); --tl-tint: var(--status-error-surface); }
+.ds-tl-bar { position: absolute; top: 15.5px; height: 8px; border-radius: 2px; background: var(--tl-solid); }
+.ds-tl-bar--outlined { background: var(--tl-tint); border: 1px solid var(--tl-solid); }
+.ds-tl-marker { position: absolute; top: 11px; width: 10px; height: 8px; margin-left: -5px; background: var(--tl-solid); clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.ds-tl-now { position: absolute; top: 0; bottom: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; transform: translateX(-50%); pointer-events: none; }
+.ds-tl-now__tag { padding: 2px 6px; border-radius: 5px; background: var(--surface-inverse); color: var(--text-on-inverse); font: 600 11px/16px var(--font); text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+.ds-tl-now__line { flex: 1; width: 2px; background: var(--surface-inverse); }
+.ds-timeline--parts { overflow: visible; }
+
+/* AI suggestion */
+.ds-ai { display: inline-flex; align-items: center; gap: 10px; font: 400 12px/1.4 var(--font); color: var(--text-primary); white-space: nowrap; }
+.ds-ai__value { display: inline-flex; align-items: center; gap: 5px; }
+.ds-ai__value svg.i { flex: none; font-size: 16px; color: var(--data-optimized); }
+.ds-ai__actions { display: inline-flex; gap: 5px; }
+.ds-cell .ds-ai__value svg.i { font-size: 16px; color: var(--data-optimized); }
+.ds-cell .ds-ai .ds-btn svg.i { font-size: 16px; color: var(--text-primary); }
+
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }
 }
