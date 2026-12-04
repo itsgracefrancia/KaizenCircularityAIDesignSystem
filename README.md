@@ -4,10 +4,6 @@ The source of truth for Kaizen Global's Circularity AI design system: foundation
 
 **Site:** https://itsgracefrancia.github.io/KaizenCircularityAIDesignSystem/
 
-The structure follows the [Atlassian Design System](https://atlassian.design/components) documentation: Get started, Foundations, Components (each with Examples, Specs, Usage and Changelog tabs), Patterns and What's new.
-
-> **This repository is public.** No client names, client screens or client data, and no links to design files or their ids.
-
 ## How it works
 
 Plain HTML, CSS and JavaScript. No build step and no dependencies. GitHub Pages serves the files as they are.
