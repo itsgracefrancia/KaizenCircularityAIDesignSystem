@@ -19,8 +19,10 @@
   const S = { site: null, comps: null, tok: {}, tmap: new Map(), cache: new Map(), index: [], open: new Set(), io: null, renderId: 0, sel: 0 };
 
   /* ------------------------------------------------------------------ icons
-     Material Symbols shapes as inline SVG (24-unit grid), so the chrome works
-     offline. Names not listed here fall back to the Material Symbols font. */
+     Google's Material icons as inline SVG, so the chrome and the examples work
+     offline. Entries on the 24-unit grid are Material Icons shapes; entries on
+     the 960-unit grid are Material Symbols (Outlined), the set the library uses.
+     Names not listed here fall back to the Material Symbols font. */
   const ICONS = {
     dehaze: 'M2 15.5v2h20v-2H2zm0-5v2h20v-2H2zm0-5v2h20v-2H2z',
     search: 'M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z',
@@ -53,15 +55,31 @@
     schedule: 'M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z',
     error: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z',
     description: 'M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z',
+    /* Material Symbols (Outlined, weight 400), from Google's 24 px SVG files: the set the library uses. */
+    arrow_left_alt: ['M400-240 160-480l240-240 56 58-142 142h486v80H314l142 142-56 58Z', '0 -960 960 960'],
+    chat_bubble: ['M80-80v-720q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H240L80-80Zm126-240h594v-480H160v525l46-45Zm-46 0v-480 480Z', '0 -960 960 960'],
+    computer: ['M40-120v-80h880v80H40Zm120-120q-33 0-56.5-23.5T80-320v-440q0-33 23.5-56.5T160-840h640q33 0 56.5 23.5T880-760v440q0 33-23.5 56.5T800-240H160Zm0-80h640v-440H160v440Zm0 0v-440 440Z', '0 -960 960 960'],
+    dark_mode: ['M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Zm0-80q88 0 158-48.5T740-375q-20 5-40 8t-40 3q-123 0-209.5-86.5T364-660q0-20 3-40t8-40q-78 32-126.5 102T200-480q0 116 82 198t198 82Zm-10-270Z', '0 -960 960 960'],
+    encrypted: ['M420-360h120l-23-129q20-10 31.5-29t11.5-42q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 23 11.5 42t31.5 29l-23 129Zm60 280q-139-35-229.5-159.5T160-516v-244l320-120 320 120v244q0 152-90.5 276.5T480-80Zm0-84q104-33 172-132t68-220v-189l-240-90-240 90v189q0 121 68 220t172 132Zm0-316Z', '0 -960 960 960'],
+    house: ['M200-160v-366L88-440l-48-64 440-336 160 122v-82h120v174l160 122-48 64-112-86v366H520v-240h-80v240H200Zm80-80h80v-240h240v240h80v-347L480-739 280-587v347Zm120-319h160q0-32-24-52.5T480-632q-32 0-56 20.5T400-559Zm-40 319v-240h240v240-240H360v240Z', '0 -960 960 960'],
+    key_vertical: ['M443.5-736.5Q467-760 500-760t56.5 23.5Q580-713 580-680t-23.5 56.5Q533-600 500-600t-56.5-23.5Q420-647 420-680t23.5-56.5ZM500 0 320-180l60-80-60-80 60-85v-47q-54-32-87-86.5T260-680q0-100 70-170t170-70q100 0 170 70t70 170q0 67-33 121.5T620-472v352L500 0ZM340-680q0 56 34 98.5t86 56.5v125l-41 58 61 82-55 71 75 75 40-40v-371q52-14 86-56.5t34-98.5q0-66-47-113t-113-47q-66 0-113 47t-47 113Z', '0 -960 960 960'],
+    light_mode: ['M565-395q35-35 35-85t-35-85q-35-35-85-35t-85 35q-35 35-35 85t35 85q35 35 85 35t85-35Zm-226.5 56.5Q280-397 280-480t58.5-141.5Q397-680 480-680t141.5 58.5Q680-563 680-480t-58.5 141.5Q563-280 480-280t-141.5-58.5ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Zm326-268Z', '0 -960 960 960'],
+    lock: ['M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm0-80h480v-400H240v400Zm296.5-143.5Q560-327 560-360t-23.5-56.5Q513-440 480-440t-56.5 23.5Q400-393 400-360t23.5 56.5Q447-280 480-280t56.5-23.5ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80ZM240-160v-400 400Z', '0 -960 960 960'],
+    logout: ['M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h280v80H200v560h280v80H200Zm440-160-55-58 102-102H360v-80h327L585-622l55-58 200 200-200 200Z', '0 -960 960 960'],
+    mail: ['M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z', '0 -960 960 960'],
+    settings: ['m370-80-16-128q-13-5-24.5-12T307-235l-119 50L78-375l103-78q-1-7-1-13.5v-27q0-6.5 1-13.5L78-585l110-190 119 50q11-8 23-15t24-12l16-128h220l16 128q13 5 24.5 12t22.5 15l119-50 110 190-103 78q1 7 1 13.5v27q0 6.5-2 13.5l103 78-110 190-118-50q-11 8-23 15t-24 12L590-80H370Zm70-80h79l14-106q31-8 57.5-23.5T639-327l99 41 39-68-86-65q5-14 7-29.5t2-31.5q0-16-2-31.5t-7-29.5l86-65-39-68-99 42q-22-23-48.5-38.5T533-694l-13-106h-79l-14 106q-31 8-57.5 23.5T321-633l-99-41-39 68 86 64q-5 15-7 30t-2 32q0 16 2 31t7 30l-86 65 39 68 99-42q22 23 48.5 38.5T427-266l13 106Zm42-180q58 0 99-41t41-99q0-58-41-99t-99-41q-59 0-99.5 41T342-480q0 58 40.5 99t99.5 41Zm-2-140Z', '0 -960 960 960'],
+    today: ['M289-329q-29-29-29-71t29-71q29-29 71-29t71 29q29 29 29 71t-29 71q-29 29-71 29t-71-29ZM200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Z', '0 -960 960 960'],
   };
-  const icon = (name, cls = '') => {
+  const icon = (name, cls = '', style = '') => {
     const def = ICONS[name];
-    if (!def) return `<span class="msym ${esc(cls)}" aria-hidden="true">${esc(name)}</span>`;
+    const st = style ? ` style="${esc(style)}"` : '';
+    if (!def) return `<span class="msym ${esc(cls)}"${st} aria-hidden="true">${esc(name)}</span>`;
     const [d, vb] = Array.isArray(def) ? def : [def, '0 0 24 24'];
-    return `<svg class="i ${esc(cls)}" viewBox="${vb}" aria-hidden="true" focusable="false"><path d="${d}"/></svg>`;
+    return `<svg class="i ${esc(cls)}"${st} viewBox="${vb}" aria-hidden="true" focusable="false"><path d="${d}"/></svg>`;
   };
+  // An <i data-i> keeps its style (a size or colour) when it becomes the drawn icon.
   const hydrateIcons = (root) => $$('i[data-i]', root).forEach((el) => {
-    el.outerHTML = icon(el.getAttribute('data-i'), el.className.replace(/(^|\s)i(\s|$)/, ' ').trim());
+    el.outerHTML = icon(el.getAttribute('data-i'), el.className.replace(/(^|\s)i(\s|$)/, ' ').trim(), el.getAttribute('style') || '');
   });
 
   /* ------------------------------------------------------------------ loading */
@@ -473,7 +491,7 @@
     const planned = c.status === 'planned';
     const tag = planned ? 'div' : 'a';
     return `<${tag} class="card${planned ? ' is-planned' : ''}"${planned ? '' : ` href="#/components/${esc(c.slug)}"`}>`
-      + (c.thumb ? `<div class="card__thumb ds">${c.thumb}</div>` : '')
+      + (c.thumb ? `<div class="card__thumb ds" aria-hidden="true">${c.thumb}</div>` : '')
       + `<div class="card__body"><div class="card__title">${esc(c.name)}${statusPill(c.status, true)}</div><div class="card__text">${inline(stripLinks(c.use))}</div></div></${tag}>`;
   }
   function componentGrid() {
@@ -616,7 +634,7 @@
     S.tok.colour.groups.forEach((g) => g.tokens.forEach((t) => idx.push({ title: t.name, sub: `${g.name} · ${t.use || ''} · ${t.light} / ${t.dark}`, kind: 'Colour', href: `#/foundations/tokens?s=${slugify(g.name)}` })));
     S.tok.spacing.tokens.forEach((t) => idx.push({ title: t.name, sub: `Spacing · ${t.value} · ${t.where}`, kind: 'Spacing', href: '#/foundations/spacing' }));
     S.tok.type.styles.forEach((t) => idx.push({ title: t.name, sub: `Text style · ${typeSpec(t)} · ${t.use}`, kind: 'Type', href: '#/foundations/typography' }));
-    S.tok.icons.icons.forEach((n) => idx.push({ title: n, sub: 'Icon · Material Symbols', kind: 'Icon', href: '#/foundations/icons' }));
+    S.tok.icons.icons.forEach((n) => idx.push({ title: n, sub: 'Icon · Google Material Symbols', kind: 'Icon', href: '#/foundations/icons' }));
     S.index = idx;
   }
   function search(q) {

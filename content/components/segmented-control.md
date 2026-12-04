@@ -34,7 +34,7 @@ Each segment can show a Neutral [Badge](#/components/badge).
 ## With icons
 
 ```example With icons
-<span class="ds-segmented" role="radiogroup" aria-label="Theme"><span class="ds-segment is-selected" role="radio" aria-checked="true"><i class="i" data-i="devices"></i>System</span><span class="ds-segment" role="radio" aria-checked="false"><i class="i" data-i="light_mode"></i>Light</span><span class="ds-segment" role="radio" aria-checked="false"><i class="i" data-i="dark_mode"></i>Dark</span></span>
+<span class="ds-segmented" role="radiogroup" aria-label="Theme"><span class="ds-segment is-selected" role="radio" aria-checked="true"><i class="i" data-i="computer"></i>System</span><span class="ds-segment" role="radio" aria-checked="false"><i class="i" data-i="light_mode"></i>Light</span><span class="ds-segment" role="radio" aria-checked="false"><i class="i" data-i="dark_mode"></i>Dark</span></span>
 ```
 
 ## Filling the width
@@ -86,6 +86,7 @@ See [Segment](#/components/segment) for the segment's states.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | System uses `computer`, from the icon set (was `devices`) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 4 Dec 2026 | The count is a Neutral Badge |
 | 3 Dec 2026 | Renamed from Tab Switcher |

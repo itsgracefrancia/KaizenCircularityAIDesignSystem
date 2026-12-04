@@ -31,7 +31,7 @@
         { "path": "foundations/spacing", "label": "Spacing", "group": "Styles", "file": "pages/foundations/spacing.md", "blurb": "The 5 · 10 · 15 · 20 rhythm and the nine spacing tokens." },
         { "path": "foundations/shape", "label": "Shape and borders", "group": "Styles", "file": "pages/foundations/shape.md", "blurb": "Corner radii, borders and rules." },
         { "path": "foundations/elevation", "label": "Elevation", "group": "Styles", "file": "pages/foundations/elevation.md", "blurb": "The four effect styles and where each goes." },
-        { "path": "foundations/icons", "label": "Icons", "group": "Styles", "file": "pages/foundations/icons.md", "blurb": "Material Symbols in three sizes, with fixed meanings." },
+        { "path": "foundations/icons", "label": "Icons", "group": "Styles", "file": "pages/foundations/icons.md", "blurb": "Google's Material Symbols in three sizes, with fixed meanings." },
         { "path": "foundations/motion", "label": "Motion and interaction", "group": "Styles", "file": "pages/foundations/motion.md", "blurb": "What moves, how fast, and how overlays open and close." },
         { "path": "foundations/content", "label": "Copy and content", "group": "Guidelines", "file": "pages/foundations/content.md", "blurb": "Case, unwritten copy, placeholders, units, dates and sample data." },
         { "path": "foundations/accessibility", "label": "Accessibility", "group": "Guidelines", "status": "planned", "blurb": "Contrast, focus, touch targets and text alternatives." },

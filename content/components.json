@@ -10,32 +10,38 @@
     {
       "slug": "sign-in-button", "name": "Sign-in button", "group": "Forms and input", "status": "draft", "doc": "components/sign-in-button.md",
       "variants": "Provider: one variant per sign-in provider, plus Passkey.",
-      "use": "Sign-in options, on sign-in screens only; 293 wide."
+      "use": "Sign-in options, on sign-in screens only; 293 wide.",
+      "thumb": "<span class=\"ds-btn ds-btn--signin\" style=\"width:206px\"><i class=\"i\" data-i=\"key_vertical\"></i><span>Sign in with Passkey</span></span>"
     },
     {
       "slug": "checkbox", "name": "Checkbox", "group": "Forms and input", "status": "draft", "doc": "components/checkbox.md",
       "variants": "Unchecked, Checked or Indeterminate × State Default / Disabled. Properties: Label, Show Tag, Show Count, Count.",
-      "use": "Multi-select options and facet filters (a Tag before the label, a count at the right); Remember me."
+      "use": "Multi-select options and facet filters (a Tag before the label, a count at the right); Remember me.",
+      "thumb": "<span style=\"display:flex;flex-direction:column;gap:10px\"><span class=\"ds-checkbox is-checked\"><span class=\"ds-checkbox__choice\"><span class=\"ds-cb is-on\"><i class=\"i\" data-i=\"check\"></i></span><span class=\"ds-checkbox__label\">Remember me</span></span></span><span class=\"ds-checkbox\"><span class=\"ds-checkbox__choice\"><span class=\"ds-cb\"></span><span class=\"ds-checkbox__label\">Email alerts</span></span></span></span>"
     },
     {
       "slug": "radio", "name": "Radio", "group": "Forms and input", "status": "draft", "doc": "components/radio.md",
       "variants": "Checked.",
-      "use": "The indicator only; use it inside a Radio card or a menu row."
+      "use": "The indicator only; use it inside a Radio card or a menu row.",
+      "thumb": "<span style=\"display:flex;flex-direction:column;gap:10px\"><span style=\"display:inline-flex;align-items:center;gap:8px;font:400 12px/1 var(--font);color:var(--text-primary)\"><span class=\"ds-radio is-on\"></span>Daily</span><span style=\"display:inline-flex;align-items:center;gap:8px;font:400 12px/1 var(--font);color:var(--text-primary)\"><span class=\"ds-radio\"></span>Weekly</span></span>"
     },
     {
       "slug": "radio-card", "name": "Radio card", "group": "Forms and input", "status": "draft", "doc": "components/radio-card.md",
       "variants": "Checked. Properties: Label, Icon, Description, Show Radio.",
-      "use": "Option rows. The checked card is raised (`surface/control-raised`); the others are outlined."
+      "use": "Option rows. The checked card is raised (`surface/control-raised`); the others are outlined.",
+      "thumb": "<span style=\"display:flex;flex-direction:column;gap:5px\"><span class=\"ds-radio-card is-checked\" style=\"width:206px\"><span class=\"ds-radio is-on\"></span><i class=\"i\" data-i=\"encrypted\"></i><span class=\"ds-radio-card__text\">Authenticator app</span></span><span class=\"ds-radio-card\" style=\"width:206px\"><span class=\"ds-radio\"></span><i class=\"i\" data-i=\"chat_bubble\"></i><span class=\"ds-radio-card__text\">Text message</span></span></span>"
     },
     {
       "slug": "toggle", "name": "Toggle", "group": "Forms and input", "status": "draft", "doc": "components/toggle.md",
       "variants": "Checked × State.",
-      "use": "The control only; use Toggle field for a labelled row."
+      "use": "The control only; use Toggle field for a labelled row.",
+      "thumb": "<span class=\"ds-toggle is-on\"></span><span class=\"ds-toggle\"></span>"
     },
     {
       "slug": "toggle-field", "name": "Toggle field", "group": "Forms and input", "status": "draft", "doc": "components/toggle-field.md",
       "variants": "Checked. When checked, the row is raised and shows the field it unlocks.",
-      "use": "A label and a toggle in one outlined row, for an option that unlocks a value."
+      "use": "A label and a toggle in one outlined row, for an option that unlocks a value.",
+      "thumb": "<div class=\"ds-toggle-field\" style=\"width:206px\"><div class=\"ds-toggle-field__head\"><span>Custom threshold</span><span class=\"ds-toggle\"></span></div></div>"
     },
     {
       "slug": "segmented-control", "name": "Segmented control", "group": "Forms and input", "status": "draft", "doc": "components/segmented-control.md",
@@ -46,7 +52,8 @@
     {
       "slug": "segment", "name": "Segment", "group": "Forms and input", "status": "draft", "doc": "components/segment.md",
       "variants": "Selected. Properties: Label, Show Badge, Icon. The count is a Neutral [Badge](#/components/badge).",
-      "use": "Only inside a Segmented control."
+      "use": "Only inside a Segmented control.",
+      "thumb": "<span class=\"ds-segmented\"><span class=\"ds-segment is-selected\"><i class=\"i\" data-i=\"light_mode\"></i>Light</span><span class=\"ds-segment\"><i class=\"i\" data-i=\"dark_mode\"></i>Dark</span></span>"
     },
     {
       "slug": "text-field", "name": "Text field", "group": "Forms and input", "status": "draft", "doc": "components/text-field.md",
@@ -69,27 +76,32 @@
     {
       "slug": "phone-field", "name": "Phone field", "group": "Forms and input", "status": "draft", "doc": "components/phone-field.md",
       "variants": "A country prefix (flag and dial code) at the start; it opens the country menu. Parts: Country prefix, Country flag, Country menu item.",
-      "use": "Phone numbers."
+      "use": "Phone numbers.",
+      "thumb": "<span class=\"ds-input ds-input--phone\" style=\"width:206px\"><span class=\"ds-input__prefix\"><span class=\"ds-country-flag ds-country-flag--us\"></span>+1<i class=\"i\" data-i=\"expand_more\"></i></span>(404) 555-0134</span>"
     },
     {
       "slug": "code-field", "name": "Code field", "group": "Forms and input", "status": "draft", "doc": "components/code-field.md",
       "variants": "Code field and Code digit; 4 or 6 digits.",
-      "use": "Two-factor codes."
+      "use": "Two-factor codes.",
+      "thumb": "<span class=\"ds-code\" style=\"width:190px\"><span class=\"ds-code__digit\">2</span><span class=\"ds-code__digit\">4</span><span class=\"ds-code__digit is-focused\"></span><span class=\"ds-code__digit\"></span></span>"
     },
     {
       "slug": "text-area", "name": "Text area", "group": "Forms and input", "status": "draft", "doc": "components/text-area.md",
       "variants": "Field 69 high.",
-      "use": "Multi-line text."
+      "use": "Multi-line text.",
+      "thumb": "<span class=\"ds-input ds-input--area\" style=\"width:206px\">Moved to the new schedule from Monday.</span>"
     },
     {
       "slug": "select", "name": "Select", "group": "Forms and input", "status": "draft", "doc": "components/select.md",
       "variants": "Shows a value or a Tag (Show Value off, Show Tag on); `expand_more` at the end.",
-      "use": "A choice in a form or settings row."
+      "use": "A choice in a form or settings row.",
+      "thumb": "<span class=\"ds-input\" style=\"width:170px\">Weekly<i class=\"i ds-input__after\" data-i=\"expand_more\"></i></span>"
     },
     {
       "slug": "date-range-picker", "name": "Date range picker", "group": "Forms and input", "status": "draft", "doc": "components/date-range-picker.md",
       "variants": "A preset and start → end in one field. Opens a dropdown menu of presets and the Calendar.",
-      "use": "Picks a date range."
+      "use": "Picks a date range.",
+      "thumb": "<span class=\"ds-input ds-input--range\" style=\"width:206px\"><i class=\"i\" data-i=\"calendar_month\"></i><span>11/05/26</span><span>→</span><span>12/04/26</span><i class=\"i ds-input__after\" data-i=\"expand_more\"></i></span>"
     },
     {
       "slug": "date-picker", "name": "Date picker", "group": "Forms and input", "status": "draft", "doc": "components/date-picker.md",
@@ -106,12 +118,14 @@
     {
       "slug": "date-time-picker", "name": "Date time picker", "group": "Forms and input", "status": "draft", "doc": "components/date-time-picker.md",
       "variants": "States Placeholder, Filled, Disabled, Invalid × Spacing Default / Compact. A Date picker and a Time picker (120 wide) under one label, with one message. Properties: Label, Required, Message.",
-      "use": "A date and a time that belong together, such as when something starts."
+      "use": "A date and a time that belong together, such as when something starts.",
+      "thumb": "<span class=\"ds-field__row\" style=\"width:206px\"><span class=\"ds-input\"><span>12/18/26</span><i class=\"i ds-input__after\" data-i=\"calendar_month\"></i></span><span class=\"ds-input ds-input--time\" style=\"width:92px\"><span>09:30AM</span><i class=\"i ds-input__after\" data-i=\"schedule\"></i></span></span>"
     },
     {
       "slug": "calendar", "name": "Calendar", "group": "Forms and input", "status": "draft", "doc": "components/calendar.md",
       "variants": "Two calendars: one month for a single date (no footer) and two months for a range (with a footer). Their day: Default, Today, In Range, Range Start, Range End, Selected, Disabled, Empty; 39 × 39.",
-      "use": "The calendars the Date picker and the Date range picker open."
+      "use": "The calendars the Date picker and the Date range picker open.",
+      "thumb": "<div class=\"ds-calendar\" style=\"zoom:.62\"><div class=\"ds-calendar__head\"><i class=\"i\" data-i=\"chevron_left\"></i><span>December 2026</span><i class=\"i\" data-i=\"chevron_right\"></i></div><div class=\"ds-calendar__grid\"><span class=\"ds-calendar__wd\">Su</span><span class=\"ds-calendar__wd\">Mo</span><span class=\"ds-calendar__wd\">Tu</span><span class=\"ds-calendar__wd\">We</span><span class=\"ds-calendar__wd\">Th</span><span class=\"ds-calendar__wd\">Fr</span><span class=\"ds-calendar__wd\">Sa</span><span class=\"ds-calendar__day\">13</span><span class=\"ds-calendar__day\">14</span><span class=\"ds-calendar__day\">15</span><span class=\"ds-calendar__day\">16</span><span class=\"ds-calendar__day\">17</span><span class=\"ds-calendar__day is-selected\">18</span><span class=\"ds-calendar__day\">19</span></div></div>"
     },
     {
       "slug": "dropdown-menu", "name": "Dropdown menu", "group": "Forms and input", "status": "draft", "doc": "components/dropdown-menu.md",
@@ -122,22 +136,26 @@
     {
       "slug": "icon", "name": "Icon", "group": "Images and icons", "status": "draft", "doc": "components/icon.md",
       "variants": "Each icon in three sizes: Small 16, Default 19, Large 24.",
-      "use": "Material Symbols, filled `icon/default`. See [Icons](#/foundations/icons)."
+      "use": "Google's Material Symbols (Outlined), filled `icon/default`. See [Icons](#/foundations/icons).",
+      "thumb": "<i class=\"i\" data-i=\"settings\" style=\"font-size:16px;color:var(--icon-default)\"></i><i class=\"i\" data-i=\"settings\" style=\"font-size:19px;color:var(--icon-default)\"></i><i class=\"i\" data-i=\"settings\" style=\"font-size:24px;color:var(--icon-default)\"></i>"
     },
     {
       "slug": "logo", "name": "Logo", "group": "Images and icons", "status": "draft", "doc": "components/logo.md",
       "variants": "Two parts: the mark (AI=On) and the wordmark (AI=On / Off).",
-      "use": "The mark and the wordmark, “kaizen circularity AI”, in the drawer header and on the sign-in screen. In the drawer, the AI=Off wordmark sits beside the mark."
+      "use": "The mark and the wordmark, “kaizen circularity AI”, in the drawer header and on the sign-in screen. In the drawer, the AI=Off wordmark sits beside the mark.",
+      "thumb": "<span class=\"ds-logo\" style=\"gap:10px\"><svg class=\"ds-logo-mark\" style=\"width:36px;height:36px\"><use href=\"assets/logo.svg#logo-mark\"/></svg><svg class=\"ds-logo-wordmark ds-logo-wordmark--plain\" style=\"width:140px;height:17.3px\"><use href=\"assets/logo.svg#logo-wordmark-plain\"/></svg></span>"
     },
     {
       "slug": "avatar", "name": "Avatar", "group": "Images and icons", "status": "draft", "doc": "components/avatar.md",
       "variants": "Default 39 · Edit 34 (a wash and an edit icon) · Row 20.",
-      "use": "The app-bar avatar, the profile picture and the avatar in table rows."
+      "use": "The app-bar avatar, the profile picture and the avatar in table rows.",
+      "thumb": "<span class=\"ds-avatar ds-avatar--default\">FL</span><span class=\"ds-avatar ds-avatar--edit\">FL<i class=\"i\" data-i=\"edit\"></i></span><span class=\"ds-avatar\">AN</span>"
     },
     {
       "slug": "app-icon", "name": "App icon", "group": "Images and icons", "status": "draft", "doc": "components/app-icon.md",
       "variants": "Default, 46 × 46: the logo mark (36) on a white tile.",
-      "use": "The app icon."
+      "use": "The app icon.",
+      "thumb": "<span class=\"ds-app-icon\"><svg><use href=\"assets/logo.svg#logo-mark\"/></svg></span>"
     },
     {
       "slug": "tag", "name": "Tag", "group": "Labels", "status": "draft", "doc": "components/tag.md",
@@ -154,7 +172,8 @@
     {
       "slug": "panel", "name": "Panel", "group": "Layout and structure", "status": "draft", "doc": "components/panel.md",
       "variants": "Layout Inline (beside the content) / Overlay (over it). Header: Show back, Title, Show action, close. Show footer. 400 wide, 320 at least.",
-      "use": "Shows one item, or a short task on it, beside the page while the page stays in view."
+      "use": "Shows one item, or a short task on it, beside the page while the page stays in view.",
+      "thumb": "<div class=\"ds-panel ds-panel--overlay\" style=\"zoom:.5\"><div class=\"ds-panel__head\"><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"arrow_left_alt\"></i></span><span class=\"ds-panel__title\">F. Lastname</span><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"more_horiz\"></i></span></div><div class=\"ds-panel__body\"><span class=\"ds-field\"><span class=\"ds-field__label\">Role</span><span class=\"ds-input\"><span>Editor</span></span></span></div></div>"
     },
     {
       "slug": "spinner", "name": "Spinner", "group": "Loading", "status": "draft", "doc": "components/spinner.md",
@@ -183,12 +202,14 @@
     {
       "slug": "flag", "name": "Flag", "group": "Messaging", "status": "draft", "doc": "components/flag.md",
       "variants": "Appearance Success / Information / Warning / Error × Bold. Properties: Title, Description, Action, Second action, Show close.",
-      "use": "A short message about an action or event, at the bottom left of the screen. Flags stack."
+      "use": "A short message about an action or event, at the bottom left of the screen. Flags stack.",
+      "thumb": "<div class=\"ds-flag\" style=\"width:206px\"><i class=\"i\" data-i=\"check_circle\"></i><div class=\"ds-flag__content\"><div class=\"ds-flag__title\">Task saved</div></div><i class=\"i ds-flag__close\" data-i=\"close\"></i></div>"
     },
     {
       "slug": "empty-state", "name": "Empty state", "group": "Messaging", "status": "draft", "doc": "components/empty-state.md",
       "variants": "Width Wide (464) / Narrow (304). Title; optional description, Primary and Default actions and an image.",
-      "use": "What a page, table, list or panel shows when it has nothing to show."
+      "use": "What a page, table, list or panel shows when it has nothing to show.",
+      "thumb": "<div class=\"ds-empty ds-empty--narrow\" style=\"zoom:.65;padding:0\"><i class=\"i\" data-i=\"description\"></i><div class=\"ds-empty__text\"><div class=\"ds-empty__title\">No tasks yet</div><div class=\"ds-empty__desc\">Tasks you create show here.</div></div></div>"
     },
     {
       "slug": "link", "name": "Link", "group": "Navigation", "status": "draft", "doc": "components/link.md",
@@ -205,7 +226,8 @@
     {
       "slug": "menu-item", "name": "Menu item", "group": "Navigation", "status": "draft", "doc": "components/menu-item.md",
       "variants": "Selected × Spacing (Default: 39 with an icon, 43 with a Text Icon; Compact 31). Properties: Icon, Label, Text Icon.",
-      "use": "Items in the drawer and side navs. Selected: `surface/navigation-selected`, `body/strong`, `text/navigation-selected`."
+      "use": "Items in the drawer and side navs. Selected: `surface/navigation-selected`, `body/strong`, `text/navigation-selected`.",
+      "thumb": "<span style=\"width:190px;display:flex;flex-direction:column;gap:0px\"><span class=\"ds-nav-item is-selected\"><i class=\"i\" data-i=\"house\"></i>Home</span><span class=\"ds-nav-item\"><i class=\"i\" data-i=\"settings\"></i>Settings</span></span>"
     },
     {
       "slug": "chip", "name": "Chip", "group": "Navigation", "status": "draft", "doc": "components/chip.md",
@@ -216,7 +238,8 @@
     {
       "slug": "context-selector", "name": "Context selector", "group": "Navigation", "status": "draft", "doc": "components/context-selector.md",
       "variants": "State Default / Open. Properties: Code, Show Code, Name.",
-      "use": "Switches the location or unit a whole page is about, in the app bar."
+      "use": "Switches the location or unit a whole page is about, in the app bar.",
+      "thumb": "<span class=\"ds-context\" style=\"width:206px\"><span class=\"ds-context__code\">WH-01</span><span class=\"ds-context__name\">North</span><i class=\"i\" data-i=\"expand_more\"></i></span>"
     },
     {
       "slug": "pagination", "name": "Pagination", "group": "Navigation", "status": "draft", "doc": "components/pagination.md",
@@ -239,27 +262,32 @@
     {
       "slug": "progress-tracker", "name": "Progress tracker", "group": "Status indicators", "status": "draft", "doc": "components/progress-tracker.md",
       "variants": "Progress tracker: Steps 3 / 4 / 5. Step: Current, Visited, Unvisited.",
-      "use": "Shows the steps of a flow."
+      "use": "Shows the steps of a flow.",
+      "thumb": "<ol class=\"ds-tracker\" style=\"width:206px\"><li class=\"ds-tracker__step is-visited\"><span class=\"ds-tracker__label\">Items</span></li><li class=\"ds-tracker__step is-current\"><span class=\"ds-tracker__label\">Review</span></li><li class=\"ds-tracker__step\"><span class=\"ds-tracker__label\">Confirm</span></li></ol>"
     },
     {
       "slug": "sparkline", "name": "Sparkline", "group": "Text and data display", "status": "draft", "doc": "components/sparkline.md",
       "variants": "Trend Up / Down / Flat / Volatile.",
-      "use": "A trend in a table row or tile; 60 × 24."
+      "use": "A trend in a table row or tile; 60 × 24.",
+      "thumb": "<span style=\"display:flex;flex-direction:column;gap:12px\"><span class=\"ds-spark-cell\"><span style=\"width:44px\">Item A</span><svg class=\"ds-spark\" width=\"60\" height=\"24\" viewBox=\"0 0 60 24\" role=\"img\" aria-label=\"Trend: up\"><defs><clipPath id=\"sa901\"><rect x=\"37.73\" y=\"0\" width=\"22.27\" height=\"24\"/></clipPath><clipPath id=\"sb902\"><rect x=\"0\" y=\"0\" width=\"37.73\" height=\"24\"/></clipPath><linearGradient id=\"ga903\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"24\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" style=\"stop-color:var(--accent-primary);stop-opacity:.5\"/><stop offset=\"1\" style=\"stop-color:var(--accent-primary);stop-opacity:0\"/></linearGradient><linearGradient id=\"gb904\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"24\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" style=\"stop-color:var(--status-warning);stop-opacity:.5\"/><stop offset=\"1\" style=\"stop-color:var(--status-warning);stop-opacity:0\"/></linearGradient></defs><path d=\"M1.0,24 L1.0,16.4 L5.83,16.0 L10.67,16.6 L15.5,15.4 L20.33,14.8 L25.17,15.2 L30.0,13.8 L34.83,12.6 L39.67,11.6 L44.5,11.0 L49.33,9.8 L54.17,8.8 L59.0,7.6 L59.0,24 Z\" clip-path=\"url(#sa901)\" style=\"opacity:.5;fill:url(#ga903)\"/><path d=\"M1.0,24 L1.0,16.4 L5.83,16.0 L10.67,16.6 L15.5,15.4 L20.33,14.8 L25.17,15.2 L30.0,13.8 L34.83,12.6 L39.67,11.6 L44.5,11.0 L49.33,9.8 L54.17,8.8 L59.0,7.6 L59.0,24 Z\" clip-path=\"url(#sb902)\" style=\"opacity:.5;fill:url(#gb904)\"/><line x1=\"0\" y1=\"12.0\" x2=\"60\" y2=\"12.0\" style=\"stroke:var(--accent-neutral);stroke-width:1;stroke-dasharray:2 2\"/><polyline points=\"1.0,16.4 5.83,16.0 10.67,16.6 15.5,15.4 20.33,14.8 25.17,15.2 30.0,13.8 34.83,12.6 39.67,11.6 44.5,11.0 49.33,9.8 54.17,8.8 59.0,7.6\" clip-path=\"url(#sa901)\" style=\"fill:none;stroke:var(--accent-primary);stroke-width:2;stroke-linejoin:round;stroke-linecap:round\"/><polyline points=\"1.0,16.4 5.83,16.0 10.67,16.6 15.5,15.4 20.33,14.8 25.17,15.2 30.0,13.8 34.83,12.6 39.67,11.6 44.5,11.0 49.33,9.8 54.17,8.8 59.0,7.6\" clip-path=\"url(#sb902)\" style=\"fill:none;stroke:var(--status-warning);stroke-width:2;stroke-linejoin:round;stroke-linecap:round\"/></svg></span><span class=\"ds-spark-cell\"><span style=\"width:44px\">Item B</span><svg class=\"ds-spark\" width=\"60\" height=\"24\" viewBox=\"0 0 60 24\" role=\"img\" aria-label=\"Trend: down\"><defs><clipPath id=\"sa905\"><rect x=\"0\" y=\"0\" width=\"38.86\" height=\"24\"/></clipPath><clipPath id=\"sb906\"><rect x=\"38.86\" y=\"0\" width=\"21.14\" height=\"24\"/></clipPath><linearGradient id=\"ga907\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"24\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" style=\"stop-color:var(--accent-primary);stop-opacity:.5\"/><stop offset=\"1\" style=\"stop-color:var(--accent-primary);stop-opacity:0\"/></linearGradient><linearGradient id=\"gb908\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"24\" gradientUnits=\"userSpaceOnUse\"><stop offset=\"0\" style=\"stop-color:var(--status-warning);stop-opacity:.5\"/><stop offset=\"1\" style=\"stop-color:var(--status-warning);stop-opacity:0\"/></linearGradient></defs><path d=\"M1.0,24 L1.0,7.2 L5.83,7.8 L10.67,7.6 L15.5,8.8 L20.33,9.4 L25.17,9.2 L30.0,10.4 L34.83,11.0 L39.67,12.2 L44.5,12.8 L49.33,13.2 L54.17,14.0 L59.0,14.8 L59.0,24 Z\" clip-path=\"url(#sa905)\" style=\"opacity:.5;fill:url(#ga907)\"/><path d=\"M1.0,24 L1.0,7.2 L5.83,7.8 L10.67,7.6 L15.5,8.8 L20.33,9.4 L25.17,9.2 L30.0,10.4 L34.83,11.0 L39.67,12.2 L44.5,12.8 L49.33,13.2 L54.17,14.0 L59.0,14.8 L59.0,24 Z\" clip-path=\"url(#sb906)\" style=\"opacity:.5;fill:url(#gb908)\"/><line x1=\"0\" y1=\"12.0\" x2=\"60\" y2=\"12.0\" style=\"stroke:var(--accent-neutral);stroke-width:1;stroke-dasharray:2 2\"/><polyline points=\"1.0,7.2 5.83,7.8 10.67,7.6 15.5,8.8 20.33,9.4 25.17,9.2 30.0,10.4 34.83,11.0 39.67,12.2 44.5,12.8 49.33,13.2 54.17,14.0 59.0,14.8\" clip-path=\"url(#sa905)\" style=\"fill:none;stroke:var(--accent-primary);stroke-width:2;stroke-linejoin:round;stroke-linecap:round\"/><polyline points=\"1.0,7.2 5.83,7.8 10.67,7.6 15.5,8.8 20.33,9.4 25.17,9.2 30.0,10.4 34.83,11.0 39.67,12.2 44.5,12.8 49.33,13.2 54.17,14.0 59.0,14.8\" clip-path=\"url(#sb906)\" style=\"fill:none;stroke:var(--status-warning);stroke-width:2;stroke-linejoin:round;stroke-linecap:round\"/></svg></span></span>"
     },
     {
       "slug": "kpi-tile", "name": "KPI tile", "group": "Text and data display", "status": "draft", "doc": "components/kpi-tile.md",
       "variants": "",
-      "use": "A `label/header` label over a `heading/h2` value; tiles share a row equally. See [KPI tiles and graphs](#/patterns/kpi)."
+      "use": "A `label/header` label over a `heading/h2` value; tiles share a row equally. See [KPI tiles and graphs](#/patterns/kpi).",
+      "thumb": "<div class=\"ds-kpi-tile\" style=\"flex:none;width:190px\"><span class=\"ds-kpi-tile__label\">Open orders</span><span class=\"ds-kpi-tile__value\">1,284</span></div>"
     },
     {
       "slug": "kpi-graph", "name": "KPI graph", "group": "Text and data display", "status": "draft", "doc": "components/kpi-graph.md",
       "variants": "Bar, Line, Doughnut, Gauge, Sankey, Stacked Bar.",
-      "use": "Dashboard graph cards. See [KPI tiles and graphs](#/patterns/kpi)."
+      "use": "Dashboard graph cards. See [KPI tiles and graphs](#/patterns/kpi).",
+      "thumb": "<div class=\"ds-kpi-card ds-kpi-card--hug\" style=\"width:270px;zoom:.74;gap:8px\"><div class=\"ds-kpi-card__head\"><span class=\"ds-kpi-card__label\">Output</span><span class=\"ds-kpi-card__row\"><span class=\"ds-kpi-card__value\">1,248<small>units</small></span><span class=\"ds-lozenge ds-lozenge--success ds-lozenge--no-led\">+4.2%</span></span></div><svg viewBox=\"0 0 240 40\" width=\"240\" height=\"40\" style=\"display:block\"><rect x=\"4.5\" y=\"16.4\" width=\"11.0\" height=\"23.6\" style=\"fill:var(--status-warning)\"/><rect x=\"24.5\" y=\"11.5\" width=\"11.0\" height=\"28.5\" style=\"fill:var(--accent-primary)\"/><rect x=\"44.5\" y=\"9.2\" width=\"11.0\" height=\"30.8\" style=\"fill:var(--accent-primary)\"/><rect x=\"64.5\" y=\"10.4\" width=\"11.0\" height=\"29.6\" style=\"fill:var(--accent-primary)\"/><rect x=\"84.5\" y=\"14.9\" width=\"11.0\" height=\"25.1\" style=\"fill:var(--status-warning)\"/><rect x=\"104.5\" y=\"18.0\" width=\"11.0\" height=\"22.0\" style=\"fill:var(--status-warning)\"/><rect x=\"124.5\" y=\"12.6\" width=\"11.0\" height=\"27.4\" style=\"fill:var(--accent-primary)\"/><rect x=\"144.5\" y=\"6.6\" width=\"11.0\" height=\"33.4\" style=\"fill:var(--accent-primary)\"/><rect x=\"164.5\" y=\"5.0\" width=\"11.0\" height=\"35.0\" style=\"fill:var(--accent-primary)\"/><rect x=\"184.5\" y=\"7.7\" width=\"11.0\" height=\"32.3\" style=\"fill:var(--accent-primary)\"/><rect x=\"204.5\" y=\"10.0\" width=\"11.0\" height=\"30.0\" style=\"fill:var(--accent-primary)\"/><rect x=\"224.5\" y=\"8.5\" width=\"11.0\" height=\"31.5\" style=\"fill:var(--accent-primary)\"/><line x1=\"0\" y1=\"39.5\" x2=\"240\" y2=\"39.5\" style=\"stroke:var(--border-default);stroke-width:1\"/><line x1=\"0\" y1=\"13.4\" x2=\"240\" y2=\"13.4\" style=\"stroke:var(--accent-neutral);stroke-width:1.5;stroke-dasharray:4 3\"/></svg></div>"
     },
     {
       "slug": "clock", "name": "Clock", "group": "Text and data display", "status": "draft", "doc": "components/clock.md",
       "variants": "",
-      "use": "The clock in the app bar: two lines, outline only."
+      "use": "The clock in the app bar: two lines, outline only.",
+      "thumb": "<time class=\"ds-clock\" datetime=\"2026-12-04T11:05\"><span class=\"ds-clock__date\">Fri Dec 4</span><span>11:05 AM</span></time>"
     }
   ]
 }

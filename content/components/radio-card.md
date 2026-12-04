@@ -47,7 +47,7 @@ Cards stack 10 apart and share one width.
 ```example A set
 <div class="ds-radio-cards">
 <span class="ds-radio-card is-checked"><span class="ds-radio is-on"></span><i class="i" data-i="encrypted"></i><span class="ds-radio-card__text">Authenticator app<span class="ds-radio-card__desc">Get a code from an app on your phone.</span></span></span>
-<span class="ds-radio-card"><span class="ds-radio"></span><i class="i" data-i="sms"></i><span class="ds-radio-card__text">Text message<span class="ds-radio-card__desc">Get a code by text at (404) 555-0134.</span></span></span>
+<span class="ds-radio-card"><span class="ds-radio"></span><i class="i" data-i="chat_bubble"></i><span class="ds-radio-card__text">Text message<span class="ds-radio-card__desc">Get a code by text at (404) 555-0134.</span></span></span>
 <span class="ds-radio-card"><span class="ds-radio"></span><i class="i" data-i="mail"></i><span class="ds-radio-card__text">Email<span class="ds-radio-card__desc">Get a code at f.lastname@example.com.</span></span></span>
 </div>
 ```
@@ -113,5 +113,6 @@ Radio card    fills its column (248 in the library), padding 10/15, gap 15
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | The Text message card uses `chat_bubble`: `sms` isn't in the icon set |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Radio Button; Selected is now Checked |

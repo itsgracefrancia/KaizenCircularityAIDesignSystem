@@ -72,6 +72,10 @@ lead: One sentence. Leave it out to use the catalogue's line.
 
 Edit its entry in `content/tokens/colour.json` (or `spacing.json`, `type.json`, `radius.json`, `elevation.json`, `icons.json`). A value like `#0091ff a0.3` is a colour at 30 % alpha; `→ accent/primary` points to another token.
 
+## Add an icon
+
+Icons are Google's Material Symbols, Outlined, weight 400. Add the icon to `content/tokens/icons.json` once the library has it. To draw it without the icon font, copy the path from Google's 24 px SVG for that icon into `ICONS` in `assets/site.js`, with the viewBox `0 -960 960 960`.
+
 ## Markdown you can use
 
 | Write | Get |

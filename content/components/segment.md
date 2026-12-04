@@ -26,7 +26,7 @@ Raised, with a bold label.
 ## With an icon
 
 ```example With an icon
-<span class="ds-segmented"><span class="ds-segment is-selected"><i class="i" data-i="list"></i>List</span><span class="ds-segment"><i class="i" data-i="map"></i>Map</span></span>
+<span class="ds-segmented"><span class="ds-segment is-selected"><i class="i" data-i="light_mode"></i>Light</span><span class="ds-segment"><i class="i" data-i="dark_mode"></i>Dark</span></span>
 ```
 
 # Specs
@@ -78,6 +78,7 @@ Segment    30 high, padding 4/10, gap 6, radius 7
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | The icon example is Light and Dark, with `light_mode` and `dark_mode`: `list` and `map` aren't in the icon set |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 4 Dec 2026 | The count is a nested Neutral Badge; the Badge text property was removed |
 | 3 Dec 2026 | Renamed from Tab |

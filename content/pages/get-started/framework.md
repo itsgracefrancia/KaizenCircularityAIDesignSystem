@@ -12,7 +12,7 @@ lead: What this site is made of, how a component page is built, and what comes n
 | Typography | [Typography](#/foundations/typography): font, rules, 21 styles with samples |
 | Spacing and grid | [Spacing](#/foundations/spacing): the 5 · 10 · 15 · 20 rhythm. Grids are covered by [Page templates](#/patterns/page-templates) |
 | Shape | [Shape and borders](#/foundations/shape), [Elevation](#/foundations/elevation) |
-| Icons, illustrations, logos | [Icons](#/foundations/icons): Material Symbols; the [Logo](#/components/logo). Illustrations: not yet |
+| Icons, illustrations, logos | [Icons](#/foundations/icons): Google's Material Symbols; the [Logo](#/components/logo). Illustrations: not yet |
 | Motion | [Motion and interaction](#/foundations/motion) |
 | Accessibility | Planned |
 | Content | [Copy and content](#/foundations/content). Voice and tone, messages: planned |
