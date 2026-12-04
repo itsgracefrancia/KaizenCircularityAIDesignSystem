@@ -87,7 +87,7 @@
       "use": "A choice in a form or settings row."
     },
     {
-      "slug": "date-range-picker", "name": "Date range picker", "group": "Forms and input", "status": "draft",
+      "slug": "date-range-picker", "name": "Date range picker", "group": "Forms and input", "status": "draft", "doc": "components/date-range-picker.md",
       "variants": "A preset and start → end in one field. Opens a dropdown menu of presets and the Calendar.",
       "use": "Picks a date range."
     },
@@ -109,7 +109,7 @@
       "use": "A date and a time that belong together, such as when something starts."
     },
     {
-      "slug": "calendar", "name": "Calendar", "group": "Forms and input", "status": "draft",
+      "slug": "calendar", "name": "Calendar", "group": "Forms and input", "status": "draft", "doc": "components/calendar.md",
       "variants": "Two calendars: one month for a single date (no footer) and two months for a range (with a footer). Their day: Default, Today, In Range, Range Start, Range End, Selected, Disabled, Empty; 39 × 39.",
       "use": "The calendars the Date picker and the Date range picker open."
     },
