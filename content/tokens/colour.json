@@ -19,7 +19,7 @@
           "name": "surface/header",
           "light": "#ffffff",
           "dark": "#202020",
-          "use": "App bar; dialog header band"
+          "use": "App bar; dialog and panel header bands"
         },
         {
           "name": "surface/navigation",
@@ -37,19 +37,19 @@
           "name": "surface/overlay",
           "light": "#ffffff",
           "dark": "#202020",
-          "use": "Dialogs, list and filter panels, side panels, Loading dialog"
+          "use": "Dialogs, list and filter panels, side panels (Panel), Flags, Loading dialog"
         },
         {
           "name": "surface/overlay-form",
           "light": "#ffffff",
           "dark": "#202020",
-          "use": "Form dialogs whose fields sit on the dialog; menus"
+          "use": "Form dialogs whose fields sit on the dialog; menus; the Date picker's calendar"
         },
         {
           "name": "surface/footer",
           "light": "#fafafa",
           "dark": "#262626",
-          "use": "Dialog footer band"
+          "use": "Dialog and panel footer bands"
         },
         {
           "name": "surface/card",
@@ -181,7 +181,7 @@
           "name": "surface/badge",
           "light": "#eff0f1",
           "dark": "#38383a",
-          "use": "Count badges; Neutral Lozenge"
+          "use": "Neutral Badge; Neutral Lozenge"
         },
         {
           "name": "surface/skeleton",
@@ -223,7 +223,7 @@
           "name": "surface/inverse",
           "light": "#191b1f",
           "dark": "#ffffff",
-          "use": "High-emphasis inverted surfaces"
+          "use": "Tooltips; high-emphasis inverted surfaces"
         },
         {
           "name": "surface/header-chip",
@@ -309,7 +309,7 @@
           "name": "text/on-inverse",
           "light": "#ffffff",
           "dark": "#1c1c1e",
-          "use": "On `surface/inverse` and Inverse buttons"
+          "use": "On `surface/inverse`: tooltip text; Inverse buttons"
         },
         {
           "name": "text/on-header-chip",

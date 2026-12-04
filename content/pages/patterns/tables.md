@@ -44,10 +44,13 @@ lead: The card table: a card with a 1 px border, radius 5 and card elevation, a 
 - **The card table:** a card with a 1 px border, radius 5 and card elevation. A header band ({{token:surface/table-header}}, column labels in the overline style, secondary text), then rows on {{token:surface/row}}, each with a bottom 1 px border. Header and rows have 15 side padding and 15 between columns. Row height is per platform.
 - **Columns:** fixed widths; a header label and its cells share one width. A cell's text stays left. Size the columns so the total fits the body.
 - **Content:** body text; secondary details in secondary text. Numbers right-aligned, with the unit after a space (6.00 %, $ XX.XX / lb). An empty numeric cell shows “-”. A status is a [Lozenge](#/components/lozenge) and a category a [Tag](#/components/tag).
-- **Row menu:** the first column is a `more_horiz` icon. It opens the row's action menu ([Menus](#/patterns/menus)).
+- **Row menu:** the first column is a `more_horiz` icon. It opens the row's action menu, a [Dropdown menu](#/components/dropdown-menu) ([Menus](#/patterns/menus)).
 - **Cell parts:** Tags (5 apart), a Lozenge, avatar + name, a compact number field or select for an editable value, “View” + `open_in_new` (opens a dialog), a sparkline.
 - **Full width:** a table fills its body. A **wide table** scrolls sideways inside the body: a left part with the row menu and the first column stays, with sticky-edge elevation; a right part with the other columns scrolls; the header row is split the same way.
 - **Above and below:** the [filter bar and search](#/patterns/filter-bar) above, [Pagination](#/components/pagination) below.
+- **Empty:** the table keeps its header band and shows a Wide [Empty state](#/components/empty-state) under it. When filters or a search match nothing, its action clears them. {{decision:4 Dec 2026}}
+- **Loading:** while rows load, the table shows [Skeleton](#/components/skeleton) rows in its columns.
+- **One row at a time:** a row, or its Edit action, can open a [Panel](#/components/panel) beside the table; the row it shows stays selected.
 
 :::decision 3 Dec 2026
 The card table is the table design on every platform.

@@ -16,5 +16,7 @@ The examples are built in HTML from the tokens, at the tablet's sizes, so you ca
 - **Spinner, Skeleton or Progress bar:** a short wait of unknown length is a [Spinner](#/components/spinner); content loading into a known layout is a [Skeleton](#/components/skeleton); a process whose share done is known is a [Progress bar](#/components/progress-bar).
 - **Badge, Lozenge or Tag:** a count is a [Badge](#/components/badge); a state is a Lozenge; a code or category is a Tag.
 - **Date picker, Time picker or Date time picker:** one date, one time, or a date and a time that belong together.
+- **Tooltip or a field's message:** a short name for a control is a [Tooltip](#/components/tooltip); anything someone needs to fill in a field goes in the field's message, on the screen.
+- **Breadcrumbs or Progress tracker:** where a page sits in the hierarchy is [Breadcrumbs](#/components/breadcrumbs); the steps of a flow are a [Progress tracker](#/components/progress-tracker).
 
 {{component-grid}}

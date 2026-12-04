@@ -12,11 +12,11 @@ lead: What this site is made of, how a component page is built, and what comes n
 | Typography | [Typography](#/foundations/typography): font, rules, 21 styles with samples |
 | Spacing and grid | [Spacing](#/foundations/spacing): the 5 · 10 · 15 · 20 rhythm. Grids are covered by [Page templates](#/patterns/page-templates) |
 | Shape | [Shape and borders](#/foundations/shape), [Elevation](#/foundations/elevation) |
-| Icons, illustrations, logos | [Icons](#/foundations/icons): Material Symbols. Illustrations and logos: not yet |
+| Icons, illustrations, logos | [Icons](#/foundations/icons): Material Symbols; the [Logo](#/components/logo). Illustrations: not yet |
 | Motion | [Motion and interaction](#/foundations/motion) |
 | Accessibility | Planned |
 | Content | [Copy and content](#/foundations/content). Voice and tone, messages: planned |
-| Components | 36 components in 7 groups; tabs Examples, Specs, Usage, Changelog |
+| Components | 48 components in 10 groups; tabs Examples, Specs, Usage, Changelog |
 | Code library | Not needed yet: the system is documented for design first |
 | Patterns | [Patterns](#/patterns): the app shell, page templates, layout, data, overlays and flows |
 | Release phases | [Release phases](#/get-started/release-phases): Planned, Draft, In review, Ready; Caution, Deprecated |
@@ -50,5 +50,6 @@ Not yet: redirects for moved pages.
 
 1. Review this structure and the [release phases](#/get-started/release-phases).
 2. Add the desktop's values beside the tablet's.
-3. Document the remaining components one at a time: examples, then usage.
+3. Give every component its full page: an example of each variant, state and size, specs, and usage with accessibility notes.
 4. Write Accessibility, Voice and tone, and Designing messages.
+5. Add the parts still missing, such as Popup, Tabs, Banner and a multi-select Select.

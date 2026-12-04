@@ -4,10 +4,11 @@ lead: One row of filter chips and the add action, with the search field on its o
 ---
 ## Rules
 
-- One row: filter chips and “Clear all” (Subtle) at the left, the add action (Primary with `add`) at the right. The search field on its own row, 10 below, full width.
+- One row: filter chips and “Clear all” (Subtle) at the left, the add action (Primary with `add`) at the right. The [search field](#/components/search-field) on its own row, 10 below, full width.
 - **Idle chip:** input surface, 1 px border, label in secondary text, `expand_more`.
 - **Active chip:** accent surface, no border, label in body strong and accent-deep text, the value as an active Tag (a count or the value), `expand_more`, and `close_small` to clear it.
-- A chip opens its option menu as an overlay ([Menus](#/patterns/menus)).
+- A chip opens its options in a [Dropdown menu](#/components/dropdown-menu): Checkbox items for several values, a search field when the list is long, and a Clear footer.
+- When the filters or the search match nothing, the list shows an [Empty state](#/components/empty-state) whose action clears them.
 
 ```example Filter bar and search {block}
 <div class="stack">

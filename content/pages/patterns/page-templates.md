@@ -12,6 +12,7 @@ lead: Every screen starts from one of these templates. Start from the nearest ex
 | D. Task flow | A side column (a context card over a list), the content under a progress tracker, and a floating action panel at the bottom right | Step-by-step tasks |
 | Sign-in | No app bar; one narrow column centred on the page | Sign-in, two-factor and password screens |
 | Dialogs | Default, Full-screen, Loading ([Dialogs](#/patterns/dialogs)) | Forms, reviews and waits that block the page |
+| Panel | At the right edge below the app bar, beside the content, which narrows ([Panel](#/components/panel)) | Viewing or editing one item while the page stays in view |
 
 ## Tablet
 

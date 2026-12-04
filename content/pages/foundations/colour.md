@@ -14,7 +14,7 @@ lead: Colour comes from one set of tokens with a light and a dark mode. Every co
 
 | Group | Roles |
 |---|---|
-| `surface/` | page (behind everything); header (app bar, dialog header band); navigation and navigation-selected; overlay and overlay-form (dialogs, panels, menus); footer (dialog footer band); card, card-nested, card-unselected; table-header and row; toolbar; input, input-unit, input-disabled; button; control, control-raised, control-selected; menu-selected; hover; tab-strip and tab-selected; stepper; tag; badge; sunken; rule (1 px rules); disabled and disabled-row (inactive tables); inverse; avatar; scrim |
+| `surface/` | page (behind everything); header (app bar, dialog and panel header bands); navigation and navigation-selected; overlay and overlay-form (dialogs, panels, menus); footer (dialog and panel footer bands); card, card-nested, card-unselected; table-header and row; toolbar; input, input-unit, input-disabled; button; control, control-raised, control-selected; menu-selected and menu-hover (menu rows); hover (floating action panel); tab-strip and tab-selected; stepper; tag; badge; skeleton and skeleton-subtle (loading placeholders); sunken; rule (1 px rules); disabled and disabled-row (inactive tables); inverse (tooltips); avatar; scrim |
 | `text/` | primary (body, values, titles, labels); secondary (table headers, descriptions, secondary lines); tertiary (group labels, counts); placeholder; disabled; on-color; on-inverse; navigation-selected; control; destructive |
 | `icon/` | default: every icon |
 | `border/` | default (cards, tables, rows, inputs, buttons, dialogs, bars); subtle (settings-row dividers); divider; control; tab-selected; focus and error (2 px on an input); input-disabled |

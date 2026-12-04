@@ -3,11 +3,11 @@
   "radii": [
     {
       "value": "5",
-      "where": "Default: cards, tables, inputs, buttons, tags, Chip, menus, dialogs, nav items, avatar, filter chips"
+      "where": "Default: cards, tables, inputs, buttons, tags, badges, Chip, menus, dialogs, flags, tooltips, nav items, avatar, filter chips, skeleton shapes"
     },
     {
       "value": "999",
-      "where": "Lozenges; progress tracks"
+      "where": "Lozenges; progress tracks and the Progress bar"
     },
     {
       "value": "8",

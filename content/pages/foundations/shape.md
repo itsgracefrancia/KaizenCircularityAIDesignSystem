@@ -4,8 +4,8 @@ lead: One corner radius for almost everything, full round for pills, and 1 px bo
 ---
 ## Corner radius
 
-- 5 by default: cards, tables, inputs, buttons, tags, chips, menus, dialogs, nav items, avatars, filter chips.
-- Full round (999) for status pills and progress tracks.
+- 5 by default: cards, tables, inputs, buttons, tags, badges, chips, menus, dialogs, flags, tooltips, nav items, avatars, filter chips, skeleton shapes.
+- Full round (999) for Lozenges, progress tracks and the Progress bar.
 - Other radii only where the platform's values list them.
 
 :::platform Tablet values

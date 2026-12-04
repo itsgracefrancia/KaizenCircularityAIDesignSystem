@@ -2,7 +2,7 @@
 title: Circularity AI Design System
 lead: The foundations, components and patterns every Circularity AI screen is built from. This site is the source of truth.
 ---
-:::note Version 0.1, 3 Dec 2026
+:::note Version 0.1, updated 4 Dec 2026
 Everything here is a draft until it's reviewed. [Release phases](#/get-started/release-phases) explains the lozenges.
 :::
 

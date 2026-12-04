@@ -12,4 +12,4 @@ lead: The visual language every screen shares. Each page gives the rules first, 
 - **Spacing:** layout gaps and gutters are spacing tokens. Spacing inside components isn't part of the standard. {{decision:14 Oct 2026}}
 - **Text:** every text has a text style. No font, size, weight or case overrides.
 - **Effects:** only the elevation styles. No background blur. {{decision:9 Oct 2026}}
-- **Parts with no component** (filter chips, settings rows, table rows, action menus, list-panel groups, dialog shells) are built as their pattern pages describe.
+- **Parts with no component** (filter chips, settings rows, table rows, list-panel groups, dialog shells) are built as their pattern pages describe.

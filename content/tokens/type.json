@@ -28,14 +28,14 @@
       "name": "heading/h2",
       "weight": "SemiBold",
       "size": 16,
-      "use": "App-bar Chip and Context selector; dialog titles; KPI tile value; Loading title",
+      "use": "App-bar Chip and Context selector; dialog and Panel titles; Empty state titles; KPI tile value; Loading title",
       "sample": "Add User"
     },
     {
       "name": "heading/h3",
       "weight": "SemiBold",
       "size": 13,
-      "use": "Panel titles, list-group titles, section message titles",
+      "use": "List-panel and list-group titles, section message titles, the calendar's month",
       "sample": "Panel title"
     },
     {
@@ -49,7 +49,7 @@
       "name": "body/strong",
       "weight": "SemiBold",
       "size": 12,
-      "use": "Buttons; selected nav item; active filter label; toggle-row labels; emphasised values",
+      "use": "Buttons; selected nav item; active filter label; toggle-row labels; Flag titles; today and the selected day in a calendar; emphasised values",
       "sample": "Save changes"
     },
     {
@@ -63,7 +63,7 @@
       "name": "body/small",
       "weight": "Regular",
       "size": 11,
-      "use": "Counts next to list-group titles",
+      "use": "Counts next to list-group titles; calendar weekdays",
       "sample": "12"
     },
     {
@@ -159,7 +159,7 @@
       "size": 11,
       "case": "upper",
       "tracking": 4,
-      "use": "Tag labels",
+      "use": "Tag labels; Badge values",
       "sample": "Admin"
     },
     {

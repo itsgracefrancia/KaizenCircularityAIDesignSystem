@@ -21,11 +21,11 @@ lead: One font family and a small set of text styles. Pick the style that alread
 | Role | Tablet style | Used for |
 |---|---|---|
 | Heading 1 | `heading/h1` | A KPI value on a graph card |
-| Heading 2 | `heading/h2` | Page title chip, Context selector, dialog titles, KPI tile value, Loading title |
-| Heading 3 | `heading/h3` | Panel and list-group titles, section message titles |
+| Heading 2 | `heading/h2` | Page title chip, Context selector, dialog and Panel titles, Empty state titles, KPI tile value, Loading title |
+| Heading 3 | `heading/h3` | List-panel and list-group titles, section message titles, the calendar's month |
 | Body | `body/default` | Body text, table cells, row labels, menu rows, nav items, input values, descriptions |
-| Body strong | `body/strong` | Buttons, the selected nav item, active filter labels, toggle-row labels, emphasised values |
-| Body large, body small | `body/large`, `body/small` | A KPI unit; counts beside group titles |
+| Body strong | `body/strong` | Buttons, the selected nav item, active filter labels, toggle-row labels, Flag titles, emphasised values |
+| Body large, body small | `body/large`, `body/small` | A KPI unit; counts beside group titles and calendar weekdays |
 | Struck, underlined | `body/strikethrough`, `body/underline` | A replaced value; a grey text link |
 | Section header | `label/header` (upper case) | Section titles; KPI labels |
 | Field label | `label/default` (upper case) | The label above an input |
@@ -33,7 +33,7 @@ lead: One font family and a small set of text styles. Pick the style that alread
 | Overline | `overline/default` (upper case, small) | Table column headers; group labels in nav and menus |
 | Overline strong | `overline/strong` | The recap label (“You're adding”) |
 | Code header | `overline/element` (keeps its case) | Column headers that must keep their own case, such as symbols and codes |
-| Tag | `tag/default` (upper case) | Tag labels |
+| Tag | `tag/default` (upper case) | Tag labels; Badge values |
 | Divider text, avatar | `label/tab`, `avatar` | “or” in a divider; avatar initials |
 
 :::caution Not used yet

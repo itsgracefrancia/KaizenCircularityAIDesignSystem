@@ -8,8 +8,10 @@ In all three: the close button at the far right of the header; Cancel at the lef
 
 - **Default:** short forms and confirmations. A modal centred on the screen: a header band (title in heading 2, close), the form (padding 20, gap 20), a footer band (Cancel, primary). It hugs its height: as tall as its form. {{decision:3 Dec 2026}}
 - **Full-screen:** long forms and review screens. A container that keeps a 5 px margin on every side: a header laid out like the app bar (title; actions such as Delete on Edit; close), the body (sections 20 apart), the footer (Cancel at the left, a wide primary at the right). A read-only dialog has one Default “Close” instead.
-- **Loading:** blocks the screen while the system works. A centred modal with a spinner, a title, a message and context lines.
+- **Loading:** blocks the screen while the system works. A centred modal with a spinner, a title, a message and context lines. Its spinner is 61; any other wait uses the [Spinner](#/components/spinner).
 - **Opening:** at once, with no transition, over a black background at 50 %. {{decision:3 Dec 2026}}
+- **Panel or dialog:** to view or edit one item, or for a short task, while the page stays in view, use a [Panel](#/components/panel). Dialogs are for adding, confirmations and anything that needs full attention. Today's Edit dialogs stay as they are. {{decision:4 Dec 2026}}
+- **A finished action** is confirmed with a [Flag](#/components/flag), not a dialog.
 
 ```example Default dialog {block}
 <div class="ds-modal">

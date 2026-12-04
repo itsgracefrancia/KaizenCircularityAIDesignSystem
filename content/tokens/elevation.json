@@ -17,7 +17,7 @@
       "y": 4,
       "blur": 12,
       "colour": "shadow/overlay",
-      "where": "Dropdown menus and select menus; the floating action panel in task flows"
+      "where": "Dropdown menus, select menus and the Date picker's calendar; Flags; the floating action panel in task flows"
     },
     {
       "name": "elevation/dialog",
@@ -26,7 +26,7 @@
       "y": 2,
       "blur": 4,
       "colour": "shadow/overlay",
-      "where": "Dialogs"
+      "where": "Dialogs; a Panel over the content"
     },
     {
       "name": "elevation/sticky-edge",

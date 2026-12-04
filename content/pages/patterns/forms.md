@@ -10,6 +10,7 @@ lead: Labels sit above their fields; fields pair up 20 apart and stack 15 apart.
 - Options with toggles: a field-label title (OPTIONS) over toggle rows (raised surface, 1 px border, radius 5, label in body strong, toggle at the right).
 - A long form goes in a Full-screen dialog: two columns with a 1 px rule between them. A recap box at the end of the right column restates the entry: an overline-strong label (“You're adding”) over one sentence with the values in bold.
 - Required fields show a red *.
+- **Dates and times:** one date is a [Date picker](#/components/date-picker), one time a [Time picker](#/components/time-picker), a date and a time that belong together a [Date time picker](#/components/date-time-picker), and a range a [Date range picker](#/components/date-range-picker).
 
 ```example Field pair {block}
 <div style="display:flex;gap:20px;flex-wrap:wrap">
