@@ -58,7 +58,7 @@
         { "path": "patterns/page-templates", "label": "Page templates", "group": "App shell", "file": "pages/patterns/page-templates.md", "blurb": "Full-width body, side nav, list panel, task flow, sign-in and dialogs." },
         { "path": "patterns/section", "label": "Section", "group": "Layout", "file": "pages/patterns/section.md", "blurb": "A titled block of content; sections stack 20 apart." },
         { "path": "patterns/settings-rows", "label": "Settings rows", "group": "Layout", "file": "pages/patterns/settings-rows.md", "blurb": "A label on the left, one compact control on the right." },
-        { "path": "patterns/choice-rows", "label": "Choice rows", "group": "Layout", "file": "pages/patterns/choice-rows.md", "blurb": "Full-width Radio Button rows." },
+        { "path": "patterns/choice-rows", "label": "Choice rows", "group": "Layout", "file": "pages/patterns/choice-rows.md", "blurb": "Full-width Radio cards." },
         { "path": "patterns/forms", "label": "Forms", "group": "Layout", "file": "pages/patterns/forms.md", "blurb": "Labels, field pairs, options and long forms." },
         { "path": "patterns/filter-bar", "label": "Filter bar and search", "group": "Data", "file": "pages/patterns/filter-bar.md", "blurb": "Filter chips, Clear all, the add action and search." },
         { "path": "patterns/tables", "label": "Tables", "group": "Data", "file": "pages/patterns/tables.md", "blurb": "The card table, wide tables and their variants." },
@@ -66,7 +66,7 @@
         { "path": "patterns/kpi", "label": "KPI tiles and graphs", "group": "Data", "file": "pages/patterns/kpi.md", "blurb": "Tiles in a row and graph cards." },
         { "path": "patterns/menus", "label": "Menus", "group": "Overlays", "file": "pages/patterns/menus.md", "blurb": "Selector and row action menus." },
         { "path": "patterns/dialogs", "label": "Dialogs", "group": "Overlays", "file": "pages/patterns/dialogs.md", "blurb": "Default, Full-screen and Loading." },
-        { "path": "patterns/flows", "label": "Flows", "group": "Flows", "file": "pages/patterns/flows.md", "blurb": "Steppers and where the forward button goes." },
+        { "path": "patterns/flows", "label": "Flows", "group": "Flows", "file": "pages/patterns/flows.md", "blurb": "Progress trackers and where the forward button goes." },
         { "path": "patterns/auth", "label": "Sign-in screens", "group": "Flows", "file": "pages/patterns/auth.md", "blurb": "Sign-in, two-factor and password screens." }
       ]
     },

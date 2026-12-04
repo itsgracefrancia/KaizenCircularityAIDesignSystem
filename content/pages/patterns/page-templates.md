@@ -9,7 +9,7 @@ lead: Every screen starts from one of these templates. Start from the nearest ex
 | A. Full-width body | One body column with the page margin at the sides; scrolls down | Dashboards and long lists |
 | B. Side nav + content | A fixed-width side nav of grouped nav items, then the content column | Settings and configuration |
 | C. List panel + content | A panel with a title, search and grouped options or filters, then the content column | Browsing records by group, with filters |
-| D. Task flow | A side column (a context card over a list), the content under a stepper bar, and a floating action panel at the bottom right | Step-by-step tasks |
+| D. Task flow | A side column (a context card over a list), the content under a progress tracker, and a floating action panel at the bottom right | Step-by-step tasks |
 | Sign-in | No app bar; one narrow column centred on the page | Sign-in, two-factor and password screens |
 | Dialogs | Default, Full-screen, Loading ([Dialogs](#/patterns/dialogs)) | Forms, reviews and waits that block the page |
 
@@ -32,7 +32,7 @@ The table group is V, gap 10: filter bar → search → table.
 Main Area  H
 ├ Left     280, V, pad 10/15/20/15, gap 10, right 1 px border/default
 │          fill surface/navigation (surface/overlay for configuration)
-│          Section label (overline/default) + Navigation Buttons (full width, 250)
+│          Section label (overline/default) + Menu items (full width, 250)
 └ Content  914, V, pad 10/0/10/0, vertical scroll
    └ Body  V, pad 0/20/20/20 (content-gutter), gap 20 (section-gap)
 ```
@@ -42,7 +42,7 @@ Main Area  H
 ```tree
 Main Area      H
 ├ Filters Panel 265, V, pad 15/0/15/0, gap 15, surface/overlay, right 1 px border/default, elevation/card
-│  ├ Header     V, gap 5, pad 0/15: title row (label/header + Tertiary "+ Add") · Search
+│  ├ Header     V, gap 5, pad 0/15: title row (label/header + Subtle "+ Add") · Search field
 │  ├ Section Rule  1 px surface/rule, full width
 │  └ Groups     V, gap 10, pad 0/15, a Section Rule between groups
 └ Content       929, V, pad 10/0/20/0, vertical scroll
@@ -56,11 +56,11 @@ Main Area   H
 ├ Left      265: context card (flush: surface/overlay, right + bottom border, pad 15, gap 20)
 │           + list card: Upper Bar 52 over a list of cards (gap 10; scrolls)
 ├ Content   929, V, pad 73/0/69/0, vertical scroll
-│  ├ Upper Bar  pinned at the top, 72 high, pad 10/20, gradient fade; holds the Stepper
+│  ├ Upper Bar  pinned at the top, 72 high, pad 10/20, gradient fade; holds the Progress tracker
 │  └ Body       V, pad 0/20/20/20, gap 20
 └ Floating action panel  pinned at the bottom right, 280 wide
      V, pad 10/15, gap 10, surface/hover, 1 px border/default, r5, elevation/floating
-     Inverse button (full width) · Or Divider · Switch row · Back (icon) + Primary "Next →"
+     Inverse button (full width) · Or Divider · Toggle row · Back (icon) + Primary "Next →"
 ```
 
 ### Sign-in

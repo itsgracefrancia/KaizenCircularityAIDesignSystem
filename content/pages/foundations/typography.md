@@ -21,10 +21,10 @@ lead: One font family and a small set of text styles. Pick the style that alread
 | Role | Tablet style | Used for |
 |---|---|---|
 | Heading 1 | `heading/h1` | A KPI value on a graph card |
-| Heading 2 | `heading/h2` | Page title chip, Context Selector, dialog titles, KPI Tile value, Loading title |
-| Heading 3 | `heading/h3` | Panel and list-group titles, callout titles |
+| Heading 2 | `heading/h2` | Page title chip, Context selector, dialog titles, KPI tile value, Loading title |
+| Heading 3 | `heading/h3` | Panel and list-group titles, section message titles |
 | Body | `body/default` | Body text, table cells, row labels, menu rows, nav items, input values, descriptions |
-| Body strong | `body/strong` | Buttons, the selected nav item, active filter labels, switch-row labels, emphasised values |
+| Body strong | `body/strong` | Buttons, the selected nav item, active filter labels, toggle-row labels, emphasised values |
 | Body large, body small | `body/large`, `body/small` | A KPI unit; counts beside group titles |
 | Struck, underlined | `body/strikethrough`, `body/underline` | A replaced value; a grey text link |
 | Section header | `label/header` (upper case) | Section titles; KPI labels |

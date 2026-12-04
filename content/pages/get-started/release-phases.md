@@ -10,17 +10,17 @@ These phases are a proposal, set to how work is reviewed here. They aren't agree
 
 | Phase | Lozenge | Meaning | In the navigation |
 |---|---|---|---|
-| Planned | {{status:neutral|Planned}} | In the framework, not written yet. Links to it stay unlinked. | Greyed out, not a link |
-| Draft | {{status:neutral|Draft}} | Written; not reviewed yet. | No lozenge |
-| In review | {{status:progress|In review}} | Done and waiting for an OK. | Lozenge |
-| Ready | {{status:complete|Ready}} | Reviewed and agreed. Use it. | No lozenge |
+| Planned | {{lozenge:neutral|Planned}} | In the framework, not written yet. Links to it stay unlinked. | Greyed out, not a link |
+| Draft | {{lozenge:neutral|Draft}} | Written; not reviewed yet. | No lozenge |
+| In review | {{lozenge:information|In review}} | Done and waiting for an OK. | Lozenge |
+| Ready | {{lozenge:success|Ready}} | Reviewed and agreed. Use it. | No lozenge |
 
 ## Deprecation phases
 
 | Phase | Lozenge | Meaning | In the navigation |
 |---|---|---|---|
-| Caution | {{status:warning|Caution}} | Has a known issue or is being reconsidered. In new work, use the alternative if there is one. | Lozenge |
-| Deprecated | {{status:error|Deprecated}} | Don't use it. The page names the replacement. | Lozenge |
+| Caution | {{lozenge:warning|Caution}} | Has a known issue or is being reconsidered. In new work, use the alternative if there is one. | Lozenge |
+| Deprecated | {{lozenge:danger|Deprecated}} | Don't use it. The page names the replacement. | Lozenge |
 
 ## Where the phase is set
 

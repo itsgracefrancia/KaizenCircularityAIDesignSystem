@@ -91,13 +91,13 @@
           "name": "surface/input",
           "light": "#ffffff",
           "dark": "#282828",
-          "use": "Inputs, selects, search fields, idle filter chips, Context Selector"
+          "use": "Inputs, selects, search fields, idle filter chips, Context selector"
         },
         {
           "name": "surface/input-unit",
           "light": "#f4f4f5",
           "dark": "#3c3c3c",
-          "use": "Unit box at the end of an input; app-bar Chip; Context Selector code box"
+          "use": "Unit box at the end of a field; app-bar Chip; Context selector code box"
         },
         {
           "name": "surface/input-disabled",
@@ -109,7 +109,7 @@
           "name": "surface/button",
           "light": "#ffffff",
           "dark": "#2c2c2e",
-          "use": "Secondary and icon-only buttons (flat fill)"
+          "use": "Default and icon-only buttons (flat fill)"
         },
         {
           "name": "surface/control",
@@ -121,7 +121,7 @@
           "name": "surface/control-raised",
           "light": "#ffffff",
           "dark": "#3c3c3c",
-          "use": "Selected Radio Button row; Switch rows; controls on a dialog"
+          "use": "Checked Radio card; Toggle rows; controls on a dialog"
         },
         {
           "name": "surface/control-selected",
@@ -145,7 +145,7 @@
           "name": "surface/tab-strip",
           "light": "#f4f4f5",
           "dark": "#303030",
-          "use": "Container of a Tab Switcher"
+          "use": "Container of a Segmented control"
         },
         {
           "name": "surface/tab-selected",
@@ -157,13 +157,13 @@
           "name": "surface/stepper",
           "light": "#f4f4f5",
           "dark": "#2a2a2a",
-          "use": "Stepper container"
+          "use": "Progress tracker container"
         },
         {
           "name": "surface/stepper-nested",
           "light": "#f4f4f5",
           "dark": "#3c3c3c",
-          "use": "Stepper inside a dialog"
+          "use": "Progress tracker inside a dialog"
         },
         {
           "name": "surface/tag",
@@ -175,7 +175,7 @@
           "name": "surface/badge",
           "light": "#eff0f1",
           "dark": "#38383a",
-          "use": "Count badges; neutral Status Tag"
+          "use": "Count badges; Neutral Lozenge"
         },
         {
           "name": "surface/sunken",
@@ -285,7 +285,7 @@
           "name": "text/on-color",
           "light": "#ffffff",
           "dark": "#ffffff",
-          "use": "On Primary buttons, avatars, switch knobs"
+          "use": "On Primary buttons, avatars, toggle knobs"
         },
         {
           "name": "text/on-inverse",
@@ -397,7 +397,7 @@
           "name": "accent/primary-deep",
           "light": "#005fb2",
           "dark": "#64b4ff",
-          "use": "Text on accent tints: active filter label, active Tag, Information callout label"
+          "use": "Text on accent tints: active filter label, active Tag, Information section message label"
         },
         {
           "name": "accent/primary-surface",
@@ -421,7 +421,7 @@
     },
     {
       "name": "Status",
-      "note": "Each status has four tones: a solid mark, a darker text tone, a translucent surface (15–25 %) and a 43 % border. Status Tags and callouts are built from them.",
+      "note": "Each status has four tones: a solid mark, a darker text tone, a translucent surface (15–25 %) and a 43 % border. Lozenges and section messages are built from them.",
       "tokens": [
         {
           "name": "status/complete",
@@ -581,13 +581,13 @@
           "name": "button/secondary-top",
           "light": "#ffffff",
           "dark": "#333336",
-          "use": "Secondary and Destructive button gradient, top"
+          "use": "Default and Danger button gradient, top"
         },
         {
           "name": "button/secondary-bottom",
           "light": "#f4f4f5",
           "dark": "#28282a",
-          "use": "Secondary and Destructive button gradient, bottom"
+          "use": "Default and Danger button gradient, bottom"
         },
         {
           "name": "button/inverse-top",
@@ -605,7 +605,7 @@
           "name": "switch/track-off",
           "light": "#e1e3e5",
           "dark": "#636366",
-          "use": "Switch track when off"
+          "use": "Toggle track when off"
         },
         {
           "name": "radio/dot",
@@ -623,7 +623,7 @@
           "name": "scrollbar/thumb",
           "light": "#878a90",
           "dark": "#98989f",
-          "use": "Scrollbars in lists and dropdowns"
+          "use": "Scrollbars in lists and menus"
         },
         {
           "name": "shadow/card",

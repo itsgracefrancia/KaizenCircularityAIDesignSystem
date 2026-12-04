@@ -5,7 +5,7 @@ lead: The rules for case, unwritten copy, placeholder values, units and dates, a
 ## Case
 
 - **Title Case** for page names (drawer items, the app-bar title, side nav items) and every dialog title: Add User, Set Up Authentication App, Change Email. Minor words such as to, of and and stay lower case.
-- **Sentence case** for everything else: buttons, field labels, menu rows, stepper steps, table text, messages. For example: Clear all, Generate new, Save changes.
+- **Sentence case** for everything else: buttons, field labels, menu rows, progress tracker steps, table text, messages. For example: Clear all, Generate new, Save changes.
 - Proper names, report names and file names keep their own case. Upper case comes only from the text style.
 
 :::decision 3 Dec 2026

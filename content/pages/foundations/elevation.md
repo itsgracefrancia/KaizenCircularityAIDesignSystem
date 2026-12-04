@@ -6,8 +6,8 @@ lead: Four effect styles lift cards, menus, dialogs and sticky edges. Their shad
 
 | Style | Where |
 |---|---|
-| `elevation/card` | Cards, tables, KPI tiles and graphs, option rows, stepper, list panel |
-| `elevation/floating` | Menus and dropdowns; floating action panels |
+| `elevation/card` | Cards, tables, KPI tiles and graphs, option rows, progress tracker, list panel |
+| `elevation/floating` | Dropdown menus and select menus; floating action panels |
 | `elevation/dialog` | Dialogs |
 | `elevation/sticky-edge` | The fixed first column of a wide table; the first drawer column |
 

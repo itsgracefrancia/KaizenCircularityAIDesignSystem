@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 3 Dec 2026
 
+- **Components renamed,** with matching variant names and new groups: Status Tag is now [Lozenge](#/components/lozenge), Callout is [Section message](#/components/section-message), Switch is Toggle, Text Input is [Text field](#/components/text-field), Dropdown is Select, Context Menu is Dropdown menu, Navigation Button is Menu item and Stepper is Progress tracker. Button types are now appearances, and the two text-link types are now [Link](#/components/link). [Components](#/components)
 - **The card table is the table design on every platform:** a card with a 1 px border and radius 5, a header band, status as a pill with a dot, category as an upper-case tag. [Tables](#/patterns/tables)
 - **Legends only with a graph.** A colour key under a table counts as a legend. [Colour](#/foundations/colour)
 - **Case:** Title Case for page names and dialog titles; sentence case for everything else. [Copy and content](#/foundations/content)
@@ -42,4 +43,4 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 
 - **No background blur.** [Elevation](#/foundations/elevation)
 - **Dark mode uses neutral greys.** [Colour](#/foundations/colour)
-- **Stepper:** on the Review step the bars turn green. [Flows](#/patterns/flows)
+- **Progress tracker:** on the Review step the bars turn green. [Flows](#/patterns/flows)

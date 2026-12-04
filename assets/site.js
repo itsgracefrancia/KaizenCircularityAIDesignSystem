@@ -133,14 +133,16 @@
 
   /* ------------------------------------------------------------------ phases */
   const PHASES = {
-    planned: ['neutral', 'Planned'], draft: ['neutral', 'Draft'], review: ['progress', 'In review'],
-    ready: ['complete', 'Ready'], caution: ['warning', 'Caution'], deprecated: ['error', 'Deprecated'],
+    planned: ['neutral', 'Planned'], draft: ['neutral', 'Draft'], review: ['information', 'In review'],
+    ready: ['success', 'Ready'], caution: ['warning', 'Caution'], deprecated: ['danger', 'Deprecated'],
   };
+  // Older tone names, still accepted in {{status:…}} and {{lozenge:…}}.
+  const LOZENGE_ALIASES = { complete: 'success', progress: 'information', error: 'danger' };
   function statusPill(status, quiet) {
     status = status || 'draft';
     if (status === 'ready' || (quiet && status === 'draft')) return '';
     const [v, label] = PHASES[status] || PHASES.draft;
-    return `<span class="ds-status ds-status--${v}">${label}</span>`;
+    return `<span class="ds-lozenge ds-lozenge--${v}">${label}</span>`;
   }
 
   /* ------------------------------------------------------------------ routes */
@@ -180,9 +182,11 @@
   }
   function inlineShort(kind, a, b) {
     switch (kind) {
-      case 'status': {
+      case 'status':
+      case 'lozenge': {
         const mods = a.split(/\s+/);
-        return `<span class="ds-status ds-status--${esc(mods[0])}${mods.includes('noled') ? ' ds-status--no-led' : ''}">${esc(b || a)}</span>`;
+        const tone = LOZENGE_ALIASES[mods[0]] || mods[0];
+        return `<span class="ds-lozenge ds-lozenge--${esc(tone)}${mods.includes('noled') ? ' ds-lozenge--no-led' : ''}">${esc(b || a)}</span>`;
       }
       case 'tag': return `<span class="ds-tag">${esc(a)}</span>`;
       case 'tag-active': return `<span class="ds-tag ds-tag--active">${esc(a)}</span>`;
@@ -203,7 +207,7 @@
     const stash = (html) => `\u0001${keep.push(html) - 1}\u0002`;
     s = s.replace(/`([^`]+)`/g, (_, c) => stash(`<code>${esc(c)}</code>`));
     s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => stash(linkHtml(t, u)));
-    s = s.replace(/\{\{\s*(status|tag|tag-active|icon|kbd|decision|token)\s*:\s*([^}|]+?)\s*(?:\|\s*([^}]+?)\s*)?\}\}/g,
+    s = s.replace(/\{\{\s*(lozenge|status|tag|tag-active|icon|kbd|decision|token)\s*:\s*([^}|]+?)\s*(?:\|\s*([^}]+?)\s*)?\}\}/g,
       (_, k, a, b) => stash(inlineShort(k, a, b)));
     s = esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/~~([^~]+)~~/g, '<del>$1</del>');
     for (let n = 0; n < 4 && /\u0001\d+\u0002/.test(s); n++) s = s.replace(/\u0001(\d+)\u0002/g, (_, i) => keep[+i]);
@@ -224,7 +228,7 @@
       const ch = s[k];
       if (ch === '\\' && s[k + 1] === '|') { cur += '|'; k++; continue; }
       if (ch === '`') code = !code;
-      // A | inside {{status:…|…}} belongs to the shortcode, not the table.
+      // A | inside {{lozenge:…|…}} belongs to the shortcode, not the table.
       if (!code && ch === '{' && s[k + 1] === '{') short = true;
       if (!code && ch === '}' && s[k + 1] === '}') short = false;
       if (ch === '|' && !code && !short) { cells.push(cur.trim()); cur = ''; continue; }

@@ -17,6 +17,6 @@ lead: One icon set per platform, filled with the default icon colour. Some icons
 
 ## The tablet's icons
 
-Select an icon to copy its name. Sign-in provider marks belong to the [Sign In Button](#/components/sign-in-button), not to this set.
+Select an icon to copy its name. Sign-in provider marks belong to the [Sign-in button](#/components/sign-in-button), not to this set.
 
 {{icons}}

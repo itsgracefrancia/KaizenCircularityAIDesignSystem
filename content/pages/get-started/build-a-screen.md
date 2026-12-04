@@ -4,7 +4,7 @@ lead: The steps from an empty screen to a checked one. They hold on every platfo
 ---
 1. **Pick the page template** ([Page templates](#/patterns/page-templates)) or, for a dialog, the dialog type ([Dialogs](#/patterns/dialogs)).
 2. **Start from the nearest existing screen** with that template instead of a blank one. It brings the shell, tokens, text styles and behaviour.
-3. **Set the app bar** ([App bar](#/patterns/app-bar)): the title is the page name; add the Context Selector when the page is about one location or unit; page controls go before the user controls.
+3. **Set the app bar** ([App bar](#/patterns/app-bar)): the title is the page name; add the Context selector when the page is about one location or unit; page controls go before the user controls.
 4. **Set the side nav,** where the template has one: only the current item is selected.
 5. **Build the content from sections** ([Section](#/patterns/section)), with the other patterns.
 6. **Use the system only:** its components, colour and spacing tokens, text styles and elevation styles ([Foundations](#/foundations)).
@@ -15,6 +15,6 @@ lead: The steps from an empty screen to a checked one. They hold on every platfo
 :::platform Tablet values
 - **Screen:** 1194 × 834, landscape; app bar 69, main area 765.
 - **Templates:** A full-width body, B side nav + content, C list panel + content, D task flow, or a sign-in screen. Dialogs: Default, Full-screen or Loading.
-- **App bar:** the Chip shows the page name; a Context Selector if the page is about one location or unit; page controls go before the Clock.
+- **App bar:** the Chip shows the page name; a Context selector if the page is about one location or unit; page controls go before the Clock.
 - **Tall pages:** the screen keeps its height and the content column scrolls.
 :::

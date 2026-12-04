@@ -22,7 +22,7 @@ lead: Colour comes from one set of tokens with a light and a dark mode. Every co
 | `status/` | complete, warning, error, info, neutral |
 | `data/` | predicted, optimized, out-of-spec (and its border) |
 | `chart/` | category-1 to 4; area fades |
-| Component colours | Button gradients (primary, secondary, inverse), switch track, radio dot, scrollbar thumb, shadows |
+| Component colours | Button gradients (primary, secondary, inverse), toggle track, radio dot, scrollbar thumb, shadows |
 
 ## Accent
 
@@ -30,15 +30,15 @@ lead: Colour comes from one set of tokens with a light and a dark mode. Every co
 
 ## Status
 
-Each status has four tones: a solid mark, a darker text tone, a translucent surface (15–25 %) and a 43 % border. Status Tags and callouts are built from them.
+Each status has four tones: a solid mark, a darker text tone, a translucent surface (15–25 %) and a 43 % border. Lozenges and section messages are built from them.
 
-| Meaning | Status Tag |
+| Meaning | Lozenge |
 |---|---|
-| Done, healthy, on | {{status:complete|Complete}} {{status:complete|Enabled}} |
-| In progress | {{status:progress|In Progress}} |
-| Needs attention | {{status:warning|Warning}} |
-| Failed, blocked | {{status:error|Error}} |
-| Off, inactive | {{status:neutral|Neutral}} |
+| Done, healthy, on | {{lozenge:success|Success}} |
+| In progress | {{lozenge:information|Information}} |
+| Needs attention | {{lozenge:warning|Warning}} |
+| Failed, blocked | {{lozenge:danger|Danger}} |
+| Off, inactive | {{lozenge:neutral|Neutral}} |
 
 {{tokens group="Status"}}
 

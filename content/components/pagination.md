@@ -25,9 +25,9 @@ lead: Moves through the pages of a list table. It sits 10 below the table and ru
 | Width | Fills the table's width |
 | Height | 31 |
 | Distance from the table | 10 |
-| Left | “Rows per page”, a compact Dropdown and the range (`body/default`, `text/secondary`) |
-| Right | First and Previous (Secondary compact icon buttons), the page numbers, Next and Last |
-| Current page | Page Button Selected: `surface/tab-selected`, `border/tab-selected`, `body/strong` |
+| Left | “Rows per page”, a compact Select and the range (`body/default`, `text/secondary`) |
+| Right | First and Previous (icon buttons: Default appearance, Compact spacing), the page numbers, Next and Last |
+| Current page | Page button, Selected: `surface/tab-selected`, `border/tab-selected`, `body/strong` |
 
 # Usage
 

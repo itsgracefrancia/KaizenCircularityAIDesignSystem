@@ -7,7 +7,7 @@ lead: Labels sit above their fields; fields pair up 20 apart and stack 15 apart.
 - The label sits above the field, as part of the input. No separate label text.
 - Two fields side by side: 20 apart (column gap), each filling its half.
 - Fields stack 15 apart; sections 20 apart.
-- Options with switches: a field-label title (OPTIONS) over switch rows (raised surface, 1 px border, radius 5, label in body strong, switch at the right).
+- Options with toggles: a field-label title (OPTIONS) over toggle rows (raised surface, 1 px border, radius 5, label in body strong, toggle at the right).
 - A long form goes in a Full-screen dialog: two columns with a 1 px rule between them. A recap box at the end of the right column restates the entry: an overline-strong label (“You're adding”) over one sentence with the values in bold.
 - Required fields show a red *.
 
@@ -21,5 +21,5 @@ lead: Labels sit above their fields; fields pair up 20 apart and stack 15 apart.
 ## Tablet
 
 - Two fields side by side: a horizontal row, gap 20 (`space/column-gap`), each field filling its half.
-- Switch rows: 39 high, padding 10/15, gap 15, `surface/control-raised`, 1 px `border/default`, radius 5, label `body/strong`.
+- Toggle rows: 39 high, padding 10/15, gap 15, `surface/control-raised`, 1 px `border/default`, radius 5, label `body/strong`.
 - Full-screen forms: two columns of 552, gap 20, with a 1 px `surface/rule` divider between them.

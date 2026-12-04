@@ -9,4 +9,4 @@ lead: Sign-in, two-factor and password screens: no app bar, one narrow column in
 
 ## Tablet
 
-A 293 column centred on `surface/page`, gap 15: Logo Mark and Wordmark, helper text (`body/default`, `text/secondary`), fields, Primary button (full width), Or Divider, Sign In Buttons (gap 5), and the legal line (`body/default`, `text/secondary`, underlined links).
+A 293 column centred on `surface/page`, gap 15: the Logo (mark and wordmark), helper text (`body/default`, `text/secondary`), fields, Primary button (full width), Or Divider, Sign-in buttons (gap 5), and the legal line (`body/default`, `text/secondary`, underlined links).

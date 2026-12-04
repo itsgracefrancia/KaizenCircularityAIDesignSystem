@@ -8,8 +8,8 @@ The examples are built in HTML from the tokens, at the tablet's sizes, so you ca
 
 ## Choosing between parts
 
-- **Tag or Status Tag:** a code or category is a Tag; a state, with a coloured dot, is a Status Tag.
-- **Dropdown, filter chip or Context Selector:** a field in a form or settings row is a Dropdown; filtering a list is a filter chip ([Filter bar and search](#/patterns/filter-bar)); switching the location or unit of the whole page is the Context Selector in the app bar.
-- **Callout or dialog:** a message in context is a [Callout](#/components/callout); a task that blocks the page is a [dialog](#/patterns/dialogs).
+- **Tag or Lozenge:** a code or category is a Tag; a state, with a coloured dot, is a Lozenge.
+- **Select, filter chip or Context selector:** a field in a form or settings row is a Select; filtering a list is a filter chip ([Filter bar and search](#/patterns/filter-bar)); switching the location or unit of the whole page is the Context selector in the app bar.
+- **Section message or dialog:** a message in context is a [Section message](#/components/section-message); a task that blocks the page is a [dialog](#/patterns/dialogs).
 
 {{component-grid}}

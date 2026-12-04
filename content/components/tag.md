@@ -55,24 +55,24 @@ The default label colour. The examples use `text/primary`.
 - An active Tag shows a filter's value or count: in an active filter chip, or beside a list group's title when it has active filters.
 - Type the words in sentence case and let the text style set upper case.
 
-## Tag or Status Tag
+## Tag or Lozenge
 
-A category is a Tag; a state, with a coloured dot, is a [Status Tag](#/components/status-tag).
+A category is a Tag; a state, with a coloured dot, is a [Lozenge](#/components/lozenge).
 
 :::do
-<span class="ds-tag">Admin</span><span class="ds-status ds-status--complete">Complete</span>
+<span class="ds-tag">Admin</span><span class="ds-lozenge ds-lozenge--success">Complete</span>
 ---
-Use a Tag for the category and a Status Tag for the state.
+Use a Tag for the category and a Lozenge for the state.
 :::
 :::dont
-<span class="ds-status ds-status--neutral">Admin</span><span class="ds-tag">Complete</span>
+<span class="ds-lozenge ds-lozenge--neutral">Admin</span><span class="ds-tag">Complete</span>
 ---
 Don't swap them: a category has no dot, and a state isn't grey.
 :::
 
 ## Related
 
-- [Status Tag](#/components/status-tag)
+- [Lozenge](#/components/lozenge)
 - [Filter bar and search](#/patterns/filter-bar)
 - [Tables](#/patterns/tables)
 

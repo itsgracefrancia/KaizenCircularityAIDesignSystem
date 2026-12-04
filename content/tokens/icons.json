@@ -6,7 +6,7 @@
     {
       "name": "Small",
       "px": 16,
-      "use": "Icon-only buttons and callout close buttons"
+      "use": "Icon-only buttons and section message close buttons"
     },
     {
       "name": "Default",
@@ -50,7 +50,7 @@
     },
     {
       "icon": "add",
-      "meaning": "Adds (Tertiary “+ Add” and Primary add buttons)"
+      "meaning": "Adds (Subtle “+ Add” and Primary add buttons)"
     }
   ],
   "icons": [

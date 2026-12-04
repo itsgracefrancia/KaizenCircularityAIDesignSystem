@@ -16,7 +16,7 @@ lead: The card table: a card with a 1 px border, radius 5 and card elevation, a 
     <div class="ds-cell" style="width:19px"><i class="i" data-i="more_horiz"></i></div>
     <div class="ds-cell" style="flex:1"><span class="ds-avatar">AB</span>[Name]</div>
     <div class="ds-cell" style="width:110px"><span class="ds-tag">Admin</span></div>
-    <div class="ds-cell" style="width:110px"><span class="ds-status ds-status--complete">Enabled</span></div>
+    <div class="ds-cell" style="width:110px"><span class="ds-lozenge ds-lozenge--success">Enabled</span></div>
     <div class="ds-cell ds-cell--num" style="width:80px">X,XXX</div>
     <div class="ds-cell" style="width:80px">02/23/25</div>
   </div>
@@ -24,7 +24,7 @@ lead: The card table: a card with a 1 px border, radius 5 and card elevation, a 
     <div class="ds-cell" style="width:19px"><i class="i" data-i="more_horiz"></i></div>
     <div class="ds-cell" style="flex:1"><span class="ds-avatar">CD</span>[Name]</div>
     <div class="ds-cell" style="width:110px"><span class="ds-tag">Manager</span></div>
-    <div class="ds-cell" style="width:110px"><span class="ds-status ds-status--warning">Warning</span></div>
+    <div class="ds-cell" style="width:110px"><span class="ds-lozenge ds-lozenge--warning">Warning</span></div>
     <div class="ds-cell ds-cell--num" style="width:80px">XXX</div>
     <div class="ds-cell" style="width:80px">02/23/25</div>
   </div>
@@ -32,7 +32,7 @@ lead: The card table: a card with a 1 px border, radius 5 and card elevation, a 
     <div class="ds-cell" style="width:19px"><i class="i" data-i="more_horiz"></i></div>
     <div class="ds-cell" style="flex:1"><span class="ds-avatar">EF</span>[Name]</div>
     <div class="ds-cell" style="width:110px"><span class="ds-tag">Viewer</span></div>
-    <div class="ds-cell" style="width:110px"><span class="ds-status ds-status--neutral">Neutral</span></div>
+    <div class="ds-cell" style="width:110px"><span class="ds-lozenge ds-lozenge--neutral">Neutral</span></div>
     <div class="ds-cell ds-cell--num" style="width:80px">-</div>
     <div class="ds-cell" style="width:80px">02/23/25</div>
   </div>
@@ -43,9 +43,9 @@ lead: The card table: a card with a 1 px border, radius 5 and card elevation, a 
 
 - **The card table:** a card with a 1 px border, radius 5 and card elevation. A header band ({{token:surface/table-header}}, column labels in the overline style, secondary text), then rows on {{token:surface/row}}, each with a bottom 1 px border. Header and rows have 15 side padding and 15 between columns. Row height is per platform.
 - **Columns:** fixed widths; a header label and its cells share one width. A cell's text stays left. Size the columns so the total fits the body.
-- **Content:** body text; secondary details in secondary text. Numbers right-aligned, with the unit after a space (6.00 %, $ XX.XX / lb). An empty numeric cell shows “-”. A status is a [Status Tag](#/components/status-tag) and a category a [Tag](#/components/tag).
+- **Content:** body text; secondary details in secondary text. Numbers right-aligned, with the unit after a space (6.00 %, $ XX.XX / lb). An empty numeric cell shows “-”. A status is a [Lozenge](#/components/lozenge) and a category a [Tag](#/components/tag).
 - **Row menu:** the first column is a `more_horiz` icon. It opens the row's action menu ([Menus](#/patterns/menus)).
-- **Cell parts:** Tags (5 apart), a Status Tag, avatar + name, a compact number input or dropdown for an editable value, “View” + `open_in_new` (opens a dialog), a sparkline.
+- **Cell parts:** Tags (5 apart), a Lozenge, avatar + name, a compact number field or select for an editable value, “View” + `open_in_new` (opens a dialog), a sparkline.
 - **Full width:** a table fills its body. A **wide table** scrolls sideways inside the body: a left part with the row menu and the first column stays, with sticky-edge elevation; a right part with the other columns scrolls; the header row is split the same way.
 - **Above and below:** the [filter bar and search](#/patterns/filter-bar) above, [Pagination](#/components/pagination) below.
 
