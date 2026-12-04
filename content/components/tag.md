@@ -32,20 +32,23 @@ Several tags sit 5 apart.
 
 # Specs
 
-| Part | Value |
-|---|---|
-| Height | 20 |
-| Padding | 2/6 |
-| Radius | 5 |
-| Fill | `surface/tag` |
-| Text style | `tag/default` (Regular 11, upper case, +4 %) |
-| Active fill | `accent/primary-soft` |
-| Active text | `accent/primary-deep` |
-| Gap between tags | 5 (`space/inline-gap`) |
+## Anatomy
 
-:::caution Not set yet
-The default label colour. The examples use `text/primary`.
-:::
+```tree
+Tag     20 high, padding 2/6, radius 5; hugs its label
+        surface/tag; Active: accent/primary-soft
+Label   tag/default (Regular 11, upper case, +4 %)
+        text/primary; Active: accent/primary-deep
+```
+
+Several tags sit 5 apart (`space/inline-gap`).
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Active | False (default), True |
+| Label | The code or category |
 
 # Usage
 
@@ -70,6 +73,11 @@ Use a Tag for the category and a Lozenge for the state.
 Don't swap them: a category has no dot, and a state isn't grey.
 :::
 
+## Accessibility
+
+- **Screen reader:** type the label in sentence case and let the style set upper case, so it's read as a word rather than spelled out. An active Tag that holds only a number needs words, such as "2 filters".
+- **Contrast:** a default Tag is 15.7:1 in light mode and 11:1 in dark. Known issue: an active Tag is 4.49:1 in light mode and 4.3:1 on a card in dark, just under 4.5:1.
+
 ## Related
 
 - [Lozenge](#/components/lozenge)
@@ -80,5 +88,6 @@ Don't swap them: a category has no dot, and a state isn't grey.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | Full page: anatomy, Properties and Accessibility. The label is `text/primary`, as in the library (it was marked not set) |
 | 3 Dec 2026 | First version |
 | 3 Dec 2026 | The card table shows a category as an upper-case Tag |

@@ -405,7 +405,8 @@ body.no-symbols .font-warning { display: flex; }
 .ds-lozenge--no-led { padding: 0 10px; }
 .ds-lozenge--no-led::before { display: none; }
 .ds-lozenge--success { --st-mark: var(--status-complete); --st-text: var(--status-complete-text); --st-surface: var(--status-complete-surface); --st-border: var(--status-complete-border); }
-.ds-lozenge--information { --st-mark: var(--accent-primary); --st-text: var(--accent-primary-deep); --st-surface: var(--status-info-surface); --st-border: var(--status-info-border); }
+.ds-lozenge--information { --st-mark: var(--accent-primary); --st-text: var(--accent-primary-deep); --st-surface: var(--accent-primary-soft); --st-border: var(--status-info-border); }
+.ds-lozenge--fill { display: flex; width: 100%; justify-content: center; }
 .ds-lozenge--warning { --st-mark: var(--status-warning); --st-text: var(--status-warning-text); --st-surface: var(--status-warning-surface); --st-border: var(--status-warning-border); }
 .ds-lozenge--danger { --st-mark: var(--status-error); --st-text: var(--text-destructive); --st-surface: var(--status-error-surface); --st-border: var(--status-error-border); }
 
