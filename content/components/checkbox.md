@@ -54,7 +54,7 @@ A code Tag before the label, for options that have a short code.
 ```example With a tag
 <div class="ds-checklist">
 <span class="ds-checkbox ds-checkbox--fill is-checked"><span class="ds-checkbox__choice"><span class="ds-cb is-on"><i class="i" data-i="check"></i></span><span class="ds-tag">ADM</span><span class="ds-checkbox__label">Administrators</span></span><span class="ds-checkbox__count">4</span></span>
-<span class="ds-checkbox ds-checkbox--fill"><span class="ds-checkbox__choice"><span class="ds-cb"></span><span class="ds-tag">OPS</span><span class="ds-checkbox__label">Operators</span></span><span class="ds-checkbox__count">18</span></span>
+<span class="ds-checkbox ds-checkbox--fill"><span class="ds-checkbox__choice"><span class="ds-cb"></span><span class="ds-tag">VWR</span><span class="ds-checkbox__label">Viewers</span></span><span class="ds-checkbox__count">18</span></span>
 </div>
 ```
 
