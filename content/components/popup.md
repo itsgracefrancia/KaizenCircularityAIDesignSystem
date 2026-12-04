@@ -1,0 +1,96 @@
+---
+lead: A floating card with a title and a message, opened from the control it explains.
+---
+# Examples
+
+## Appearances
+
+### Default
+
+```example Default
+<div class="ds-popup"><div class="ds-popup__content"><div class="ds-popup__title">Shared with your team</div><div class="ds-popup__desc">Everyone in Warehouse 01 can see and edit this list.</div></div></div>
+```
+
+### Information
+
+The icon and its colour give the tone, as on a [Flag](#/components/flag).
+
+```example Information
+<div class="ds-popup ds-popup--information"><i class="i" data-i="info"></i><div class="ds-popup__content"><div class="ds-popup__title">Updated every hour</div><div class="ds-popup__desc">The next update is in 20 minutes.</div></div></div>
+```
+
+### Warning
+
+```example Warning
+<div class="ds-popup ds-popup--warning"><i class="i" data-i="warning"></i><div class="ds-popup__content"><div class="ds-popup__title">Above the usual range</div><div class="ds-popup__desc">This value is higher than in the last 30 days. Check it before you save.</div></div></div>
+```
+
+### Error
+
+```example Error
+<div class="ds-popup ds-popup--error"><i class="i" data-i="error"></i><div class="ds-popup__content"><div class="ds-popup__title">Weight missing</div><div class="ds-popup__desc">Enter a weight for Item A before you publish.</div></div></div>
+```
+
+## Without a title
+
+Show title off leaves the message only.
+
+```example Without a title
+<div class="ds-popup ds-popup--information"><i class="i" data-i="info"></i><div class="ds-popup__content"><div class="ds-popup__desc">Includes the items that are on their way.</div></div></div>
+```
+
+## From its control
+
+The popup opens from the control it explains and has no pointer.
+
+```example From its control
+<span class="ds-popup-demo"><span class="ds-btn ds-btn--icon ds-btn--compact" aria-label="About this value" aria-expanded="true"><i class="i" data-i="info"></i></span><span class="ds-popup ds-popup--information"><i class="i" data-i="info"></i><span class="ds-popup__content"><span class="ds-popup__title">Updated every hour</span><span class="ds-popup__desc">The next update is in 20 minutes.</span></span></span></span>
+```
+
+# Specs
+
+| Part | Value |
+|---|---|
+| Width | 320; hugs its height |
+| Padding | 15; gap 10 |
+| Radius | 5 |
+| Container | `surface/overlay-form`, 1 px `border/default`, `elevation/floating`: the [Dropdown menu](#/components/dropdown-menu)'s container |
+| Icon | Default 19: `info` in `accent/primary`, `warning` in `status/warning`, `error` in `status/error`. None on Default |
+| Title | `body/strong`, `text/primary` |
+| Message | `body/default`, `text/secondary`, 5 under the title |
+| Pointer | None, as on the [Tooltip](#/components/tooltip) |
+
+## Properties
+
+| Property | Values |
+|---|---|
+| Appearance | Default (default), Information, Warning, Error |
+| Title, Show title | Shown by default |
+| Description | The message |
+
+# Usage
+
+## Usage
+
+- Use a Popup for content richer than a [Tooltip](#/components/tooltip): a title and a message. It opens from the control it explains.
+- Information, Warning and Error add the Flag's icon in the status colour, for example to explain a highlighted table cell.
+- A short text label for an element is a Tooltip. A list of actions or options is a [Dropdown menu](#/components/dropdown-menu). A task that needs an answer is a [Modal dialog](#/components/modal-dialog).
+
+## Accessibility
+
+- **Keyboard:** the control that opens it is a button: Enter or Space opens the popup, and Escape closes it and returns focus to the control.
+- **Screen reader:** set `aria-expanded` on the control and point it to the popup with `aria-controls`. Give the popup `role="dialog"`, named by its title, or by its message when it has no title.
+- **Contrast:** the title is 17.2:1 and the message 4.9:1 in light mode; 16.3:1 and 9.0:1 in dark. The Information icon is 3.5:1 and the Error icon 3.6:1 in light mode. Known issue: the Warning icon is 1.9:1 in light mode, under the 3:1 icons need (7.3:1 in dark).
+
+## Related
+
+- [Tooltip](#/components/tooltip)
+- [Flag](#/components/flag)
+- [Dropdown menu](#/components/dropdown-menu)
+- [Table](#/components/table)
+
+# Changelog
+
+| Date | Change |
+|---|---|
+| 4 Dec 2026 | First version: Default, Information, Warning and Error |

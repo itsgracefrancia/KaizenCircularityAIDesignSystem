@@ -4,6 +4,8 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 4 Dec 2026
 
+- **Five more components:** [Modal dialog](#/components/modal-dialog), [Popup](#/components/popup), [Table](#/components/table) (its rows and cells), [Filter chip](#/components/filter-chip) and [Bulk action bar](#/components/bulk-action-bar). [Components](#/components)
+- **Dialog widths:** Small 400, Medium 600, Large 800 and X-large 968. Today's 504-wide tablet dialogs move to Medium 600 when those screens are next changed. [Dialogs](#/patterns/dialogs)
 - **Twelve new components:** [Date picker](#/components/date-picker), [Time picker](#/components/time-picker), [Date time picker](#/components/date-time-picker), [Panel](#/components/panel), [Badge](#/components/badge), [Spinner](#/components/spinner), [Progress bar](#/components/progress-bar), [Skeleton](#/components/skeleton), [Tooltip](#/components/tooltip), [Flag](#/components/flag), [Empty state](#/components/empty-state) and [Breadcrumbs](#/components/breadcrumbs), and a one-month [Calendar](#/components/calendar). Three new groups: Layout and structure, Loading, and Overlays and layering. [Components](#/components)
 - **Dropdown menu:** Dropdown item gets Checkbox and Radio types, a Danger appearance and a Disabled state; menus get group labels, a search field and a Clear footer. The selector row is now the Code and name item. [Dropdown menu](#/components/dropdown-menu)
 - **Panel or dialog:** a Panel to view or edit one item, or for a short task, while the page stays in view; dialogs for adding, confirmations and anything that needs full attention. Today's Edit dialogs stay as they are. [Panel](#/components/panel)

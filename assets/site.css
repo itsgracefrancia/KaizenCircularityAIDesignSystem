@@ -887,6 +887,64 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-clock { flex: none; display: inline-flex; flex-direction: column; justify-content: center; align-items: center; width: 86px; height: 39px; padding: 0 15px; background: var(--surface-header); border: 1px solid var(--border-default); border-radius: 5px; font: 400 12px/1.25 var(--font); color: var(--text-primary); white-space: nowrap; }
 .ds-clock__date { color: var(--text-secondary); }
 
+/* =====================================================================
+   Components from the desktop review, 4 Dec 2026. Tokens only; light and dark.
+   ===================================================================== */
+
+/* Modal dialog: four widths, Full-screen and Loading */
+.ds-modal--sm { width: 400px; }
+.ds-modal--md { width: 600px; }
+.ds-modal--lg { width: 800px; }
+.ds-modal--xl { width: 968px; }
+.ds-modal__head { gap: 15px; }
+.ds-modal__head > span:first-child { flex: 1; min-width: 0; }
+.ds-modal__msg { margin: 0; font: 400 12px/1.4 var(--font); color: var(--text-primary); }
+.ds-modal__body .ds-field { width: 100%; }
+.ds-modal__actions { display: flex; align-items: center; gap: 10px; }
+.ds-modal--full { width: 1184px; height: 824px; display: flex; flex-direction: column; background: var(--surface-page); border-radius: 15px; box-shadow: none; }
+.ds-modal--full .ds-modal__head { height: 69px; padding: 20px 15px 10px; }
+.ds-modal--full .ds-modal__body { flex: 1; padding: 10px 20px 20px; }
+.ds-modal__foot .ds-btn--wide { width: 250px; }
+.ds-modal--loading { width: auto; display: inline-flex; flex-direction: column; align-items: center; gap: 15px; padding: 35px 40px; background: var(--surface-overlay); text-align: center; font: 400 12px/1.4 var(--font); color: var(--text-secondary); }
+.ds-modal__title { font: 600 16px/1.4 var(--font); color: var(--text-primary); }
+/* The dialog background is black at 50 % in both modes: a fixed value, not a token. */
+.ds-scrim-demo { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 380px; padding: 30px 20px; overflow: hidden; border: 1px solid var(--border-default); border-radius: 5px; background: var(--surface-page); }
+.ds-scrim-demo__page { position: absolute; inset: 0; padding: 20px; }
+.ds-scrim-demo::after { content: ""; position: absolute; inset: 0; z-index: 1; background: rgb(0 0 0 / 50%); }
+.ds-scrim-demo > .ds-modal { position: relative; z-index: 2; }
+
+/* Popup */
+.ds-popup { --pp-mark: var(--icon-default); display: flex; align-items: flex-start; gap: 10px; width: 320px; max-width: 100%; padding: 15px; border-radius: 5px; background: var(--surface-overlay-form); border: 1px solid var(--border-default); box-shadow: var(--elev-floating); font: 400 12px/1.4 var(--font); color: var(--text-primary); }
+.ds-popup > svg.i:first-child { flex: none; font-size: 19px; color: var(--pp-mark); }
+.ds-popup__content { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.ds-popup__title { font-weight: 600; }
+.ds-popup__desc { color: var(--text-secondary); }
+.ds-popup--information { --pp-mark: var(--accent-primary); }
+.ds-popup--warning { --pp-mark: var(--status-warning); }
+.ds-popup--error { --pp-mark: var(--status-error); }
+.ds-popup-demo { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 5px; }
+
+/* Table: Selected row, row menu with its divider, a detail line, a link, a checkbox */
+.ds-row.is-selected { background: var(--accent-primary-surface); }
+.ds-cell--menu { align-self: stretch; gap: 15px; overflow: visible; }
+.ds-cell__divider { flex: none; align-self: stretch; width: 1px; background: var(--border-default); }
+.ds-cell--stack { flex-direction: column; align-items: flex-start; justify-content: center; gap: 0; }
+.ds-cell--stack .sub { font-size: 11px; line-height: 16px; }
+.ds-cell__link { display: inline-flex; align-items: center; gap: 5px; color: var(--accent-primary); }
+.ds-cell .ds-cell__link svg.i { font-size: 16px; color: var(--accent-primary); }
+.ds-cell .ds-cb svg.i { font-size: 15px; color: var(--text-on-color); }
+.ds-row--head .ds-cell--num { justify-content: flex-end; }
+
+/* Filter chip: the clear icon stays icon/default on an active chip */
+.ds-chip.is-active svg.ds-chip__clear { color: var(--icon-default); }
+
+/* Bulk action bar */
+.ds-bulkbar { display: inline-flex; align-items: center; gap: 10px; padding: 10px 15px; border-radius: 5px; background: var(--surface-hover); border: 1px solid var(--border-default); box-shadow: var(--elev-floating); font: 400 12px/1.4 var(--font); color: var(--text-primary); white-space: nowrap; }
+.ds-bulkbar__divider { flex: none; width: 1px; height: 24px; background: var(--border-divider); }
+.ds-bulkbar .ds-btn svg.i { font-size: 19px; }
+.ds-bulk-demo { position: relative; width: 100%; }
+.ds-bulk-demo > .ds-bulkbar { position: absolute; left: 50%; bottom: 15px; transform: translateX(-50%); }
+
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }
 }

@@ -6,7 +6,8 @@ lead: Three types: Default for short forms and confirmations, Full-screen for lo
 
 In all three: the close button at the far right of the header; Cancel at the left of the footer and the primary action at the right. {{decision:28 Oct 2026}}
 
-- **Default:** short forms and confirmations. A modal centred on the screen: a header band (title in heading 2, close), the form (padding 20, gap 20), a footer band (Cancel, primary). It hugs its height: as tall as its form. {{decision:3 Dec 2026}}
+- **Default:** short forms and confirmations. A [Modal dialog](#/components/modal-dialog) centred on the screen: a header band (title in heading 2, close), the form (padding 20, gap 20), a footer band (Cancel, primary). It hugs its height: as tall as its form. {{decision:3 Dec 2026}}
+- **Widths:** Small 400, Medium 600, Large 800 and X-large 968. Today's 504-wide tablet dialogs move to Medium 600 when those screens are next changed. {{decision:4 Dec 2026}}
 - **Full-screen:** long forms and review screens. A container that keeps a 5 px margin on every side: a header laid out like the app bar (title; actions such as Delete on Edit; close), the body (sections 20 apart), the footer (Cancel at the left, a wide primary at the right). A read-only dialog has one Default “Close” instead.
 - **Loading:** blocks the screen while the system works. A centred modal with a spinner, a title, a message and context lines. Its spinner is 61; any other wait uses the [Spinner](#/components/spinner).
 - **Opening:** at once, with no transition, over a black background at 50 %. {{decision:3 Dec 2026}}
@@ -14,8 +15,8 @@ In all three: the close button at the far right of the header; Cancel at the lef
 - **A finished action** is confirmed with a [Flag](#/components/flag), not a dialog.
 
 ```example Default dialog {block}
-<div class="ds-modal">
-  <div class="ds-modal__head"><span>Add User</span><button class="ds-btn ds-btn--icon ds-btn--compact" aria-label="Close"><i class="i" data-i="close"></i></button></div>
+<div class="ds-modal ds-modal--md">
+  <div class="ds-modal__head"><span>Add User</span><button class="ds-btn ds-btn--icon" aria-label="Close"><i class="i" data-i="close"></i></button></div>
   <div class="ds-modal__body">
     <label class="ds-field" style="width:100%"><span class="ds-field__label">Email <b>*</b></span><span class="ds-input"><span class="ph">[Placeholder]</span></span></label>
   </div>
@@ -29,7 +30,8 @@ In all three: the close button at the far right of the header; Cancel at the lef
 
 ```tree
 Scrim          1194 × 834, black 50 %, pad 5, centres the dialog
-Dialog         504 wide, V, surface/overlay-form, 1 px border/default, r5, elevation/dialog
+Dialog         Small 400, Medium 600, Large 800 or X-large 968 wide (today's 504-wide dialogs move to 600)
+               V, surface/overlay-form, 1 px border/default, r5, elevation/dialog
                hugs its height: as tall as its form
 ├ Header       70 high, pad 20/20/10/20, surface/header, bottom 1 px border/default
 │              title heading/h2 · close (Default, icon only) at the right
