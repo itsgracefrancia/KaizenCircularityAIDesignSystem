@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 14 Dec 2026
 
+- **Button: Danger bold, AI, Selected and the Row menu.** Danger bold confirms a deletion and, icon-only, flags a value outside its limits. AI is an icon-only button for an AI recommendation. A Default button that turns something on and off has a Toggle, and is Selected when on. The Row menu is a 28 × 28 button for a table row's actions. Padding is 10/16 and the gap 6, so an icon-only Default button is 48 × 39 (was 46 × 39). [Button](#/components/button)
 - **Motion is the same on both platforms.** The drawer slides in from the left over 50 ms, and Success and Information flags may close after 8 s, on the tablet and the desktop. Menus and pickers open 6 below their anchor (it was 5), on the spacing scale. [Motion and interaction](#/foundations/motion)
 - **No desktop text style is smaller than its tablet version.** The timer card's countdown gets its own style, Timer (40/57), and Glance value is 28/30 on both platforms. On the desktop, Field label, Read-only label and Section title are 14/18 (they were 12/14) and Initials 16/20 (it was 14/18). [Typography](#/foundations/typography)
 - **TV boards get three text styles of their own:** TV label (SemiBold 32/40), TV value (Medium 64/72) and TV hero (Medium 128/136). They are only for TV boards and have the same size on every platform. [Typography](#/foundations/typography)

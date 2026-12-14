@@ -363,8 +363,8 @@ body.no-symbols .font-warning { display: flex; }
 
 /* Button */
 .ds-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
-  height: 39px; padding: 0 15px; border-radius: 5px; cursor: pointer; white-space: nowrap;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 39px; padding: 0 16px; border-radius: 5px; cursor: pointer; white-space: nowrap;
   font: 600 12px/1 var(--font); color: var(--text-primary);
   background: linear-gradient(var(--button-default-top), var(--button-default-bottom));
   border: 1px solid var(--border-default);
@@ -372,19 +372,27 @@ body.no-symbols .font-warning { display: flex; }
 .ds-btn--primary { background: linear-gradient(var(--button-primary-top), var(--button-primary-bottom)); color: var(--text-on-bold); border-color: transparent; }
 .ds-btn--danger { color: var(--text-danger); }
 .ds-btn--inverse { background: linear-gradient(var(--button-inverse-top), var(--button-inverse-bottom)); color: var(--text-inverse); border-color: transparent; }
+.ds-btn--danger-bold { background: linear-gradient(var(--button-danger-top), var(--button-danger-bottom)); color: var(--text-on-bold); border-color: transparent; }
+.ds-btn--ai { background: var(--background-ai-subtle); border-color: var(--border-ai); color: var(--icon-ai); }
 .ds-btn--subtle, .ds-btn--link-subtle, .ds-btn--link { height: auto; padding: 0; gap: 6px; border: 0; background: none; font-weight: 400; line-height: 17px; }
 .ds-btn--subtle { color: var(--text-accent); }
 .ds-btn--link-subtle { color: var(--text-secondary); text-decoration: underline; }
 .ds-btn--link { color: var(--text-accent); text-decoration: underline; }
 .ds-btn--compact { height: 31px; padding: 0 10px; }
 /* An icon-only button's icon takes the appearance's label colour. */
-.ds-btn--icon { width: 46px; padding: 0; }
+.ds-btn--icon { width: 48px; padding: 0; }
 .ds-btn--icon.ds-btn--compact { width: 36px; }
 .ds-btn--icon:is(.ds-btn--subtle, .ds-btn--link, .ds-btn--link-subtle) { width: auto; }
+/* Row menu: a table row's action menu, a 28 x 28 target with no fill or border. */
+.ds-btn--icon.ds-btn--row-menu { width: 28px; height: 28px; border: 0; background: none; color: var(--icon-default); }
+.ds-btn.ds-btn--row-menu > svg.i { font-size: 19px; }
+/* Selected: a Default button that toggles, with a Toggle before its label. */
+.ds-btn[aria-pressed="true"], .ds-btn.is-selected { background: var(--background-accent-subtle); border-color: var(--border-accent); color: var(--text-information); }
 .ds-btn:disabled, .ds-btn.is-disabled { background: var(--background-input-disabled); color: var(--text-disabled); border-color: transparent; cursor: not-allowed; }
 .ds-btn:is(.ds-btn--subtle, .ds-btn--link, .ds-btn--link-subtle):is(:disabled, .is-disabled) { background: none; }
+.ds-btn:is(:disabled, .is-disabled) > .ds-toggle { opacity: .4; }
 /* An icon beside a label: Default uses icon/default and both Link appearances text/secondary, as in the library; the others take the label colour. */
-.ds-btn:not(.ds-btn--primary, .ds-btn--inverse, .ds-btn--danger, .ds-btn--subtle, .ds-btn--link, .ds-btn--link-subtle, .ds-btn--icon, .ds-btn--signin, :disabled, .is-disabled) > svg.i { color: var(--icon-default); }
+.ds-btn:not(.ds-btn--primary, .ds-btn--inverse, .ds-btn--danger, .ds-btn--danger-bold, .ds-btn--ai, .ds-btn--row-menu, .is-selected, [aria-pressed="true"], .ds-btn--subtle, .ds-btn--link, .ds-btn--link-subtle, .ds-btn--icon, .ds-btn--signin, :disabled, .is-disabled) > svg.i { color: var(--icon-default); }
 .ds-btn:is(.ds-btn--link, .ds-btn--link-subtle):not(.ds-btn--icon, :disabled, .is-disabled) > svg.i { color: var(--text-secondary); }
 .ds-btn--fill { width: 100%; }
 

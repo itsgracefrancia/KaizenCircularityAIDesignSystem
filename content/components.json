@@ -3,8 +3,8 @@
   "components": [
     {
       "slug": "button", "name": "Button", "group": "Forms and input", "status": "draft", "doc": "components/button.md",
-      "variants": "Appearance (Primary, Default, Danger, Inverse, Subtle) × State (Default, Disabled) × Icon only × Spacing (Default 39, padding 10/15 · Compact 31, padding 6/10). Properties: Label, Icon before, Icon after, Icon.",
-      "use": "Triggers an action. Five appearances, from a screen's main action to inline text actions.",
+      "variants": "Appearance (Primary, Default, Danger, Danger bold, Inverse, Subtle, AI) × State (Default, Disabled, Selected) × Icon only × Spacing (Default 39, padding 10/16 · Compact 31, padding 6/10). Properties: Label, Toggle, Icon before, Icon after, Icon. Row menu: 28 × 28.",
+      "use": "Triggers an action. Seven appearances, from a screen's main action to inline text actions.",
       "thumb": "<span class=\"ds-btn ds-btn--primary\">Save</span><span class=\"ds-btn\">Cancel</span>"
     },
     {
