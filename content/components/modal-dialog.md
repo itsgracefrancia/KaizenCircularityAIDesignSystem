@@ -25,7 +25,7 @@ Four widths, each with a header band, the body and a footer band. A dialog hugs 
 
 ```example Medium {block}
 <div class="ds-modal ds-modal--md">
-<div class="ds-modal__head"><span>Add Item</span><button class="ds-btn ds-btn--icon" aria-label="Close"><i class="i" data-i="close"></i></button></div>
+<div class="ds-modal__head"><span>Add item</span><button class="ds-btn ds-btn--icon" aria-label="Close"><i class="i" data-i="close"></i></button></div>
 <div class="ds-modal__body">
 <label class="ds-field"><span class="ds-field__label">Name <b>*</b></span><span class="ds-input"><span class="ph">[Placeholder]</span></span></label>
 <label class="ds-field"><span class="ds-field__label">Description</span><span class="ds-input"><span class="ph">[Placeholder]</span></span></label>
@@ -51,11 +51,11 @@ Four widths, each with a header band, the body and a footer band. A dialog hugs 
 
 ### X-large
 
-968 wide, shown here at 80 %.
+1000 wide, shown here at 75 %.
 
 ```example X-large {block}
-<div class="ds-modal ds-modal--xl" style="zoom:.8">
-<div class="ds-modal__head"><span>Add Warehouse</span><button class="ds-btn ds-btn--icon" aria-label="Close"><i class="i" data-i="close"></i></button></div>
+<div class="ds-modal ds-modal--xl" style="zoom:.75">
+<div class="ds-modal__head"><span>Add warehouse</span><button class="ds-btn ds-btn--icon" aria-label="Close"><i class="i" data-i="close"></i></button></div>
 <div class="ds-modal__body">
 <label class="ds-field"><span class="ds-field__label">Name <b>*</b></span><span class="ds-input"><span>Warehouse 01</span></span></label>
 <label class="ds-field"><span class="ds-field__label">Description</span><span class="ds-input"><span class="ph">[Placeholder]</span></span></label>
@@ -66,7 +66,7 @@ Four widths, each with a header band, the body and a footer band. A dialog hugs 
 
 ## Full-screen
 
-For long forms and review screens. It keeps a 5 px margin on every side: 1184 × 824 on the tablet, shown here at 55 %. The header is laid out like the app bar, with actions such as Delete before the close button, and the primary action is 250 wide.
+For long forms and review screens. It keeps a 6 px margin on every side: 1182 × 822 on the tablet and 1524 × 852 on the desktop, shown here at 55 %. The header is laid out like the app bar, with actions such as Delete before the close button, and the primary action is 250 wide.
 
 ```example Full-screen {block}
 <div class="ds-modal ds-modal--full" style="zoom:.55">
@@ -86,7 +86,7 @@ Blocks the screen while the system works: a spinner, a title, a message and cont
 ```example Loading
 <div class="ds-modal ds-modal--loading" role="status" aria-busy="true">
 <span class="ds-spinner" style="--sp-size:61px;--sp-w:3px"></span>
-<div><div class="ds-modal__title">Saving Changes</div><div>This takes a few seconds.</div></div>
+<div><div class="ds-modal__title">Saving changes</div><div>This takes a few seconds.</div></div>
 <div><div>Warehouse 01</div><div>12 items</div></div>
 </div>
 ```
@@ -118,8 +118,8 @@ A dialog opens centred, over a black background at 50 %.
 
 ```tree
 Modal dialog   centred; background/panel, 1 px border/default, radius 5, elevation/dialog
-               Small 400, Medium 600, Large 800 or X-large 968 wide; hugs its height
-├ Header       70 high, padding 20/20/10/20, gap 15; background/panel, a 1 px border/default at the bottom
+               Small 400, Medium 600, Large 800 or X-large 1000 wide; hugs its height
+├ Header       70 high, padding 20/20/10/20, gap 16; background/panel, a 1 px border/default at the bottom
 │              title Heading, text/primary · close: a Default icon-only button, at the right
 ├ Body         padding 20, gap 20: the form or the message (Body, text/primary)
 └ Footer       70 high, padding 10/20/20/20; background/footer, a 1 px border/default at the top
@@ -129,8 +129,9 @@ Modal dialog   centred; background/panel, 1 px border/default, radius 5, elevati
 ## Full-screen
 
 ```tree
-Full-screen    1184 × 824 on the tablet (a 5 px margin on every side); background/page, 1 px border/default, radius 15
-├ Header       69 high, padding 20/15/10/15; the app-bar layout: title · actions · close
+Full-screen    1182 × 822 on the tablet, 1524 × 852 on the desktop (a 6 px margin on every side)
+               background/page, 1 px border/default, radius 15
+├ Header       69 high, padding 20/16/10/16; the app-bar layout: title · actions · close
 ├ Body         padding 10/20/20/20, gap 20
 └ Footer       as in the other widths; the primary action is 250 wide
 ```
@@ -138,7 +139,7 @@ Full-screen    1184 × 824 on the tablet (a 5 px margin on every side); backgrou
 ## Loading
 
 ```tree
-Loading        hugs its content, centred; padding 35/40, gap 15
+Loading        hugs its content, centred; padding 36/40, gap 16
                background/panel, 1 px border/default, radius 5, elevation/dialog
 ├ Spinner      61; a 3 px border/default track and a 3 px border/accent arc
 ├ Title        Heading, text/primary; the message under it in Body, text/secondary
@@ -164,6 +165,10 @@ Loading        hugs its content, centred; padding 35/40, gap 15
 
 # Usage
 
+:::decision 14 Dec 2026
+One set of dialogs for the tablet and the desktop. X-large is 1000 wide (it was 968), and Full-screen keeps a 6 px margin on every side (it was 5).
+:::
+
 :::decision 4 Dec 2026
 Dialogs come in four widths: Small 400, Medium 600, Large 800 and X-large 968. Today's 504-wide tablet dialogs move to Medium 600 when those screens are next changed.
 :::
@@ -177,12 +182,12 @@ Dialogs come in four widths: Small 400, Medium 600, Large 800 and X-large 968. T
 - The close button is at the far right of the header. Cancel is at the left of the footer and the primary action at the right.
 
 :::do
-<div class="ds-modal" style="width:260px"><div class="ds-modal__head"><span>Add Item</span></div><div class="ds-modal__foot"><button class="ds-btn">Cancel</button><button class="ds-btn ds-btn--primary">Save</button></div></div>
+<div class="ds-modal" style="width:260px"><div class="ds-modal__head"><span>Add item</span></div><div class="ds-modal__foot"><button class="ds-btn">Cancel</button><button class="ds-btn ds-btn--primary">Save</button></div></div>
 ---
 Put Cancel at the left of the footer and the primary action at the right.
 :::
 :::dont
-<div class="ds-modal" style="width:260px"><div class="ds-modal__head"><span>Item Saved</span></div><div class="ds-modal__foot"><span></span><button class="ds-btn ds-btn--primary">OK</button></div></div>
+<div class="ds-modal" style="width:260px"><div class="ds-modal__head"><span>Item saved</span></div><div class="ds-modal__foot"><span></span><button class="ds-btn ds-btn--primary">OK</button></div></div>
 ---
 Don't confirm a finished action with a dialog: show a Flag.
 :::
@@ -205,5 +210,6 @@ Don't confirm a finished action with a dialog: show a Flag.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | One dialog for the tablet and the desktop. X-large is 1000 wide (was 968). Full-screen keeps a 6 px margin: 1182 × 822 on the tablet and 1524 × 852 on the desktop (was 1184 × 824). Header gap 16; Loading padding 36/40 and gap 16 (were 15, 35/40 and 15) |
 | 14 Dec 2026 | The title is in sentence case (it was Title Case) |
 | 4 Dec 2026 | First version: Small, Medium, Large and X-large, Full-screen and Loading |

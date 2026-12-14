@@ -12,11 +12,11 @@ lead: Every screen passes these checks before anyone sees it.
 - [ ] Nothing past the right edge: tables fill their body, and a wide table scrolls sideways with a fixed left column.
 - [ ] Copy ([Copy and content](#/foundations/content)): the case rule, the date rule, [brackets] for unwritten copy, X placeholders for values, shared sample data.
 - [ ] Behaviour ([Motion and interaction](#/foundations/motion)): the drawer, nav items and dialogs open and close (close button and Cancel); dialogs and the drawer dim the page 50 %.
-- [ ] Dialogs: a Default dialog hugs its form; a Full-screen dialog keeps its 5 px margin.
+- [ ] Dialogs: a Default dialog hugs its form; a Full-screen dialog keeps its 6 px margin.
 - [ ] Looked at as a whole, at full size, before showing it.
 
 ## Tablet
 
 - [ ] Screen 1194 × 834; app bar 69; main area 765.
 - [ ] A taller page keeps the screen height; the content column scrolls.
-- [ ] A Full-screen dialog is 1184 × 824 inside a 5 px margin.
+- [ ] A Full-screen dialog is 1182 × 822 inside a 6 px margin.

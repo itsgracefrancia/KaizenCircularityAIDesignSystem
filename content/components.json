@@ -261,21 +261,27 @@
     },
     {
       "slug": "tooltip", "name": "Tooltip", "group": "Overlays and layering", "status": "draft", "doc": "components/tooltip.md",
-      "variants": "Default. Property: Label. Wraps at 240.",
+      "variants": "Pointer None / Bottom / Top / Left / Right. Property: Label. Wraps at 240.",
       "use": "A short text label that names or explains an element, shown on hover or keyboard focus.",
       "thumb": "<span class=\"ds-tooltip\">Copy link</span>"
     },
     {
       "slug": "modal-dialog", "name": "Modal dialog", "group": "Overlays and layering", "status": "draft", "doc": "components/modal-dialog.md",
-      "variants": "Type Small 400 / Medium 600 / Large 800 / X-large 968 / Full-screen / Loading. Properties: Title, Show close, Show footer.",
+      "variants": "Type Small 400 / Medium 600 / Large 800 / X-large 1000 / Full-screen / Loading. Properties: Title, Show close, Show footer.",
       "use": "A centred dialog for adding, confirmations and anything that needs full attention.",
       "thumb": "<div class=\"ds-modal ds-modal--sm\" style=\"zoom:.42\"><div class=\"ds-modal__head\"><span>Delete Item A?</span><span class=\"ds-btn ds-btn--icon\"><i class=\"i\" data-i=\"close\"></i></span></div><div class=\"ds-modal__body\"><p class=\"ds-modal__msg\">Item A and its history will be deleted.</p></div><div class=\"ds-modal__foot\"><span class=\"ds-btn\">Cancel</span><span class=\"ds-btn ds-btn--danger\">Delete</span></div></div>"
     },
     {
       "slug": "popup", "name": "Popup", "group": "Overlays and layering", "status": "draft", "doc": "components/popup.md",
-      "variants": "Appearance Default / Information / Warning / Error. Properties: Title, Description, Show title. 320 wide.",
+      "variants": "Appearance Default / Information / Warning / Error × Pointer None / Bottom / Top / Left / Right. Properties: Title, Description, Show title. 320 wide.",
       "use": "A floating card with a title and a message, opened from the control it explains.",
       "thumb": "<div class=\"ds-popup ds-popup--information\" style=\"width:206px;padding:10px\"><i class=\"i\" data-i=\"info\"></i><div class=\"ds-popup__content\"><div class=\"ds-popup__title\">Updated every hour</div><div class=\"ds-popup__desc\">Next update in 20 minutes.</div></div></div>"
+    },
+    {
+      "slug": "popover", "name": "Popover", "group": "Overlays and layering", "status": "draft", "doc": "components/popover.md",
+      "variants": "Type Form / List. Properties: Title, Show title, Show close, Show footer, Content. 300 wide, 180 to 420.",
+      "use": "A small form or a choice list, anchored to the control that opens it.",
+      "thumb": "<div class=\"ds-popover\" style=\"width:206px;padding:10px 12px 12px;gap:8px\"><div class=\"ds-popover__head\"><span>Set a target</span><i class=\"i\" data-i=\"close\"></i></div><div class=\"ds-popover__foot\" style=\"padding-top:0\"><button class=\"ds-btn ds-btn--compact\">Cancel</button><button class=\"ds-btn ds-btn--primary ds-btn--compact\">Save</button></div></div>"
     },
     {
       "slug": "bulk-action-bar", "name": "Bulk action bar", "group": "Overlays and layering", "status": "draft", "doc": "components/bulk-action-bar.md",

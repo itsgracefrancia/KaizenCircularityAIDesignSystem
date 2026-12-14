@@ -75,13 +75,13 @@ Flags stack at the bottom left of the screen, newest on top, 10 apart.
 | Part | Value |
 |---|---|
 | Width | 400 |
-| Padding | 15; gap 10 |
+| Padding | 16; gap 10 |
 | Radius | 5 |
 | Default | `background/panel`, 1 px `border/default`, `elevation/floating` |
 | Icon | Large 24: `check_circle` in `icon/success`, `info` in `icon/information`, `warning` in `icon/warning`, `error` in `icon/danger` |
 | Title | `Body strong`, `text/primary` |
-| Description | `Body`, `text/secondary`, 5 under the title |
-| Actions | Up to two, as text buttons in `text/accent`, 15 apart |
+| Description | `Body`, `text/secondary`, 6 under the title |
+| Actions | Up to two, as text buttons in `text/accent`, 16 apart |
 | Close | A Small `close` icon, `icon/default` |
 | Bold fill | Success `background/success-bold`, Information `background/information-bold`, Warning `background/warning-bold`, Error `background/danger-bold` |
 | Bold text and icon | `text/inverse` on Success and Warning; `text/on-bold` on Information and Error. Actions underlined |
@@ -154,6 +154,7 @@ Don't use a flag for a field's error: show it on the field.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | One flag for the tablet and the desktop. Padding 16, the description 6 under the title and actions 16 apart (were 15, 5 and 15) |
 | 14 Dec 2026 | Colours follow the merged colour set: Bold Error fills with `background/danger-bold`, #e0202a (4.8:1), and Bold Warning with the darker `text/warning` (5.2:1) |
 | 4 Dec 2026 | Full page: each appearance as its own example, stacked flags, Properties and Accessibility |
 | 4 Dec 2026 | Every appearance uses a filled Material Symbols icon, error included (it was unfilled) |
