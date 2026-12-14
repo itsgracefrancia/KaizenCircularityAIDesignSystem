@@ -95,8 +95,8 @@ With words beside a Warning or Danger value, so the tone isn't the only signal.
 
 ```tree
 Metric value   hugs; padding 4/0 (Boxed 4/8); the value and the unit 5 apart (space/inline-gap) on one baseline
-├ Value        heading/h2, as in the KPI tile, in the appearance's text colour
-└ Unit         body/default, text/secondary
+├ Value        Heading, as in the KPI tile, in the appearance's text colour
+└ Unit         Body, text/secondary
 Boxed          the appearance's fill and a 1 px border, radius 5; as tall as a plain value (31)
 ```
 

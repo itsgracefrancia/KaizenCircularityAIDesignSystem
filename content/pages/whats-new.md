@@ -4,6 +4,8 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 14 Dec 2026
 
+- **One set of text styles for the tablet and the desktop.** 25 styles, named the desktop's way (Body, Body strong, Label caps, Heading, Title …), each with a tablet value and a desktop value for its size, line height, tracking and weight. One style per role, and the old names are listed on [Typography](#/foundations/typography). [Typography](#/foundations/typography)
+- **Field labels, read-only labels and badges are in sentence case,** as typed, on both platforms. [Typography](#/foundations/typography)
 - **One colour set for the tablet and the desktop.** Every colour token has a new name: what it colours, then what it means (`background/success-subtle`, `text/danger`, `icon/warning`, `border/information`). 121 tokens replace the tablet's 107, and the old names are listed on [All tokens](#/foundations/tokens). [Colour](#/foundations/colour)
 - **Every meaning meets 4.5:1 on its own tint.** Tints are all 15 %, Warning text is darker (#9f5d00) and dark-mode Danger text lighter (#ff7b74). Low (below range) and AI join Success, Information, Warning, Danger and Neutral. [Colour](#/foundations/colour)
 - **One filled red,** #e0202a in both modes (4.8:1 with white), for every red fill that carries text or an icon. [Colour](#/foundations/colour)

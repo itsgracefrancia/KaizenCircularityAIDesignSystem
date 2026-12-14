@@ -62,8 +62,8 @@ Radio card    fills its column (248 in the library), padding 10/15, gap 15
   Radio       optional, 16
   Icon        optional, 19, icon/default
   Text        fills, gap 2
-    Label     body/strong
-    Description  optional, body/default, text/secondary
+    Label     Body strong
+    Description  optional, Body, text/secondary
 ```
 
 ## States

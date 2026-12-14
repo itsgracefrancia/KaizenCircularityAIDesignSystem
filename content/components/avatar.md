@@ -54,8 +54,8 @@ At the right end of the app bar, after the Notifications button.
 
 | Variant | Size | Initials | Extra |
 |---|---|---|---|
-| Default | 39 × 39 | `avatar` (16), `text/on-bold` | — |
-| Edit | 34 × 34 | `avatar` (16) | A `background/avatar-overlay` wash and an edit icon (19) |
+| Default | 39 × 39 | `Initials` (16), `text/on-bold` | — |
+| Edit | 34 × 34 | `Initials` (16) | A `background/avatar-overlay` wash and an edit icon (19) |
 | Row | 20 × 20 | About 10, `text/on-bold` | — |
 
 Every variant: `background/avatar` fill, radius 5, initials centred.

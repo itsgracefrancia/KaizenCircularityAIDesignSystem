@@ -57,12 +57,12 @@ Empty, Filled and Focused, without and with an error.
 ## Anatomy
 
 ```tree
-Label row     label/default; a red * when required
+Label row     Field label; a red * when required
 Digits        fill the field's width (293 on the sign-in column), gap 5
   Code digit  39 high, fills its share; background/input, 1 px border/default, radius 5
-    Digit     heading/h1, text/primary
+    Digit     Key value, text/primary
     Caret     Focused only: 1 × 20, background/inverse
-Message       optional, body/default, text/secondary
+Message       optional, Body, text/secondary
 ```
 
 ## Code digit states
@@ -70,7 +70,7 @@ Message       optional, body/default, text/secondary
 | State | Look |
 |---|---|
 | Empty | `background/input`, 1 px `border/default` |
-| Filled | The digit in `heading/h1` |
+| Filled | The digit in `Key value` |
 | Focused | 2 px `border/focus` and the caret |
 | Error (any of the above) | 2 px `border/invalid` |
 
@@ -113,5 +113,6 @@ Message       optional, body/default, text/secondary
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: examples of each length, state and digit state; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Code Input |

@@ -70,7 +70,7 @@ lead: One sentence. Leave it out to use the catalogue's line.
 
 ## Change a token
 
-Edit its entry in `content/tokens/colour.json` (or `spacing.json`, `type.json`, `radius.json`, `elevation.json`, `icons.json`). A value like `#0091ff a0.3` is a colour at 30 % alpha; `→ accent/primary` points to another token.
+Edit its entry in `content/tokens/colour.json` (or `spacing.json`, `type.json`, `radius.json`, `elevation.json`, `icons.json`). A value like `#0091ff a0.3` is a colour at 30 % alpha; `→ background/accent` points to another token.
 
 ## Add an icon
 
@@ -88,7 +88,7 @@ Icons are Google's Material Symbols, Outlined, weight 400. Add the icon to `cont
 | `:::do` … `---` … `:::`, then `:::dont` … | A Do and Don't pair: preview HTML above `---`, caption below |
 | A fence that opens with `example Name` | A live example with Show code and Copy; add `{block}` for full-width content |
 | A fence that opens with `tree` | A layout tree |
-| `{{lozenge:success|Ready}}`, `{{tag:Admin}}`, `{{icon:more_horiz}}`, `{{token:accent/primary}}`, `{{decision:3 Dec 2026}}` | A Lozenge, a Tag, an icon, a token with its swatch, a decision marker |
+| `{{lozenge:success|Ready}}`, `{{tag:Admin}}`, `{{icon:more_horiz}}`, `{{token:background/accent}}`, `{{decision:3 Dec 2026}}` | A Lozenge, a Tag, an icon, a token with its swatch, a decision marker |
 | `{{tokens group="Charts"}}`, `{{token-explorer}}`, `{{type-styles}}`, `{{spacing}}`, `{{radius}}`, `{{elevation}}`, `{{icons}}`, `{{component-grid}}` | Tables and galleries built from the token files |
 
 Lozenge appearances: `success`, `information`, `warning`, `danger`, `neutral`; add `noled` for a pill without the dot.

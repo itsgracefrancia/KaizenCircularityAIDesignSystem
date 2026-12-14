@@ -39,7 +39,7 @@ Below the Primary button and an "or" divider, stacked 5 apart.
 ```tree
 Sign-in button   293 × 39: a Default Button, set to fill the form
   Logo           16, at the left
-  Label          body/strong, "Sign in with …", centred in the space left
+  Label          Body strong, "Sign in with …", centred in the space left
 ```
 
 It's built from a Default [Button](#/components/button), so it keeps the button's gradient, border and states.

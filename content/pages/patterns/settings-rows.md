@@ -22,8 +22,8 @@ lead: A row split left and right: a label or a title and description on the left
 ```tree
 Settings rows    V, gap 0
 └ Row            H, space-between, centred, pad 5/0, 49 high, bottom 1 px border/subtle
-   ├ Left        label (body/default, text/primary)
-   │             or title (body/default) over description (body/default, text/secondary), + optional Lozenge (gap 10)
+   ├ Left        label (Body, text/primary)
+   │             or title (Body) over description (Body, text/secondary), + optional Lozenge (gap 10)
    └ Right       one compact control (31 high)
 ```
 

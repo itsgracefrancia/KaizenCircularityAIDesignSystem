@@ -59,10 +59,10 @@ A flow from sources, through one place, to where things go.
 KPI graph      388 × 297 in the library (fills its column; Stacked bar hugs its height), padding 10/15, gap 10
                background/card, 1 px border/default, radius 5, elevation/card
   Header       gap 5
-    Label      label/header, text/secondary
-    Value row  the value in heading/h1 with its unit in body/large; the change at the right
+    Label      Section title, text/secondary
+    Value row  the value in Key value with its unit in Body large; the change at the right
                a Lozenge without the dot: Success for a rise, Danger for a fall
-  Legend       optional; 8 px swatches or line samples, body/default, text/secondary; the target as a dashed line
+  Legend       optional; 8 px swatches or line samples, Body, text/secondary; the target as a dashed line
   Chart        fills the rest
 ```
 
@@ -74,7 +74,7 @@ KPI graph      388 × 297 in the library (fills its column; Stacked bar hugs its
 | Below target | `chart/below-plan` |
 | Target line | `chart/target`, 1.5 px, dashed |
 | Gridlines, baseline | `border/divider`, `border/default` |
-| Axis labels | `body/small`, `text/secondary` |
+| Axis labels | `Label`, `text/secondary` |
 | Categories, in order | `chart/category-1` to `chart/category-4` |
 | Areas | The line's colour fading 50 → 38 → 0 % |
 | Gauge track | `background/tab-strip`, 16 px |

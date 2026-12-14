@@ -117,24 +117,24 @@ Days after today are disabled when the data stops at today. In the two-month exa
 ```tree
 Calendar        background/panel, 1 px border/default, radius 5, elevation/floating
   One month     305 wide, padding 15; no footer
-  Week          336 wide: a 31-wide week-number column (body/small, text/tertiary), then Monday to Sunday
+  Week          336 wide: a 31-wide week-number column (Label, text/tertiary), then Monday to Sunday
   Month         305 wide: the year in the header, then 12 months in a 3 × 4 grid of 91 × 39 cells
   Two months    608 wide; months padding 15, gap 30; then the footer
-  Header        31 high: previous and next (31 × 31, radius 5), the month in heading/h3
+  Header        31 high: previous and next (31 × 31, radius 5), the month in Subheading
      10
-  Weekdays      20 high, body/small, text/tertiary, Sunday first
+  Weekdays      20 high, Label, text/tertiary, Sunday first
   Weeks         rows of 39 × 39 days
   Footer        two months only: padding 15, background/footer, a 1 px border/default at the top
-                the range (body/strong), its length (text/secondary), Cancel and Apply
+                the range (Body strong), its length (text/secondary), Cancel and Apply
 ```
 
 ## Day states
 
 | State | Look |
 |---|---|
-| Default | `body/default`, `text/primary` |
-| Today | 1 px `border/accent` outline, `body/strong` |
-| Selected | `background/accent` fill, `text/on-bold`, `body/strong` |
+| Default | `Body`, `text/primary` |
+| Today | 1 px `border/accent` outline, `Body strong` |
+| Selected | `background/accent` fill, `text/on-bold`, `Body strong` |
 | In range | A full-width `background/accent-subtle` band |
 | Range start, Range end | The Selected look over half a band toward the range |
 | Disabled | `text/disabled` |
@@ -146,9 +146,9 @@ Every day is 39 × 39 with radius 5, so each is a full touch target.
 
 | State | Look |
 |---|---|
-| Default | `body/default`, `text/primary` |
-| Current | 1 px `border/accent` outline, `body/strong` |
-| Selected | `background/accent` fill, `text/on-bold`, `body/strong` |
+| Default | `Body`, `text/primary` |
+| Current | 1 px `border/accent` outline, `Body strong` |
+| Selected | `background/accent` fill, `text/on-bold`, `Body strong` |
 | Disabled | `text/disabled` |
 
 Every month is 91 × 39 with radius 5.

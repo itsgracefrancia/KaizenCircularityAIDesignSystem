@@ -76,17 +76,17 @@ Checkbox    hugs its content, gap 8
   Box       19 × 19, radius 5, background/control, 1 px border/control
             Checked or Indeterminate: background/accent, a 16 check or remove mark in text/on-bold
   Tag       optional, before the label
-  Label     body/default, text/primary; body/strong when checked or indeterminate
-Count       optional, body/small, text/tertiary, at the far right
+  Label     Body, text/primary; Body strong when checked or indeterminate
+Count       optional, Label, text/tertiary, at the far right
 ```
 
 ## States
 
 | State | Box | Label |
 |---|---|---|
-| Unchecked | `background/control`, 1 px `border/control` | `body/default` |
-| Checked | `background/accent`, check mark in `text/on-bold` | `body/strong` |
-| Indeterminate | `background/accent`, remove mark in `text/on-bold` | `body/strong` |
+| Unchecked | `background/control`, 1 px `border/control` | `Body` |
+| Checked | `background/accent`, check mark in `text/on-bold` | `Body strong` |
+| Indeterminate | `background/accent`, remove mark in `text/on-bold` | `Body strong` |
 | Disabled, unchecked | No fill, 1 px `border/input-disabled` | `text/disabled` |
 | Disabled, checked or indeterminate | `background/disabled`, mark in `text/disabled` | `text/disabled` |
 

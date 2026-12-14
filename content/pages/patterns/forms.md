@@ -22,5 +22,5 @@ lead: Labels sit above their fields; fields pair up 20 apart and stack 15 apart.
 ## Tablet
 
 - Two fields side by side: a horizontal row, gap 20 (`space/column-gap`), each field filling its half.
-- Toggle rows: 39 high, padding 10/15, gap 15, `background/control-raised`, 1 px `border/default`, radius 5, label `body/strong`.
+- Toggle rows: 39 high, padding 10/15, gap 15, `background/control-raised`, 1 px `border/default`, radius 5, label `Body strong`.
 - Full-screen forms: two columns of 552, gap 20, with a 1 px `background/skeleton` divider between them.

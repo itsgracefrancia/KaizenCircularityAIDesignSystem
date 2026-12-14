@@ -60,11 +60,11 @@ On its own row, 10 below the filter chips, at full width.
 ## Anatomy
 
 ```tree
-Label row   optional (off by default), label/default
+Label row   optional (off by default), Field label
 Field       39 high (Default) or 31 (Compact), padding 0/15, gap 10
             background/input, 1 px border/default, radius 5
   Icon      search, 19, icon/default
-  Text      body/default; placeholder text/placeholder
+  Text      Body; placeholder text/placeholder
   Clear     Filled and Focused only: cancel, 19 (16 Compact), icon/default
 ```
 
@@ -117,5 +117,6 @@ There's no Invalid or Inactive state.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Search |

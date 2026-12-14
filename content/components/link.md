@@ -55,9 +55,9 @@ Links hug their text: no fill, no padding. They look the same at both spacings.
 
 | Appearance | Text | Icon beside the text | Icon only | Text style |
 |---|---|---|---|---|
-| Default | `text/accent` | `text/secondary` | `text/accent` | `body/underline` |
-| Subtle | `text/secondary` | `text/secondary` | `text/secondary` | `body/underline` |
-| Disabled | `text/disabled` | `text/disabled` | `text/disabled` | `body/underline` |
+| Default | `text/accent` | `text/secondary` | `text/accent` | `Body underline` |
+| Subtle | `text/secondary` | `text/secondary` | `text/secondary` | `Body underline` |
+| Disabled | `text/disabled` | `text/disabled` | `text/disabled` | `Body underline` |
 
 ## Properties
 

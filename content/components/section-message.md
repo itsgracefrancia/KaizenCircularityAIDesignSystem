@@ -43,10 +43,10 @@ For a message that has to stay.
 Section message  padding 10/15, gap 5, radius 5
                  the status fill and a 1 px border in the status border tone
   Header         the label and title, with the close 10 to their right
-    Label        overline/default, in the status text tone
-    Title        heading/h3, text/primary; optional
+    Label        Label caps, in the status text tone
+    Title        Subheading, text/primary; optional
     Close        a Small close icon, icon/default; optional
-  Message        body/default, text/primary
+  Message        Body, text/primary
 ```
 
 ## Colours

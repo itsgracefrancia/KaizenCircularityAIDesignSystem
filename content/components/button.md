@@ -139,7 +139,7 @@ Icons are Small (16).
 Button        39 high (Default) or 31 (Compact); hugs its label
               padding 10/15 (Compact 6/10), gap 5, radius 5
   Icon before   Small (16), optional
-  Label         body/strong
+  Label         Body strong
   Icon after    Small (16), optional
 ```
 
@@ -156,13 +156,13 @@ Subtle has no fill and no padding: it hugs its label, 17 high, with a gap of 6.
 
 | Appearance | Fill | Label | Icon beside the label | Border | Text style |
 |---|---|---|---|---|---|
-| Primary | `button/primary-top` → `button/primary-bottom` | `text/on-bold` | `text/on-bold` | — | `body/strong` |
-| Default | `button/default-top` → `button/default-bottom` | `text/primary` | `icon/default` | 1 px `border/default` | `body/strong` |
-| Danger | As Default | `text/danger` | `text/danger` | 1 px `border/default` | `body/strong` |
-| Inverse | `button/inverse-top` → `button/inverse-bottom` | `text/inverse` | `text/inverse` | — | `body/strong` |
-| Subtle | None | `text/accent` | `text/accent` | — | `body/default` |
-| Disabled, filled appearances | `background/input-disabled` | `text/disabled` | `text/disabled` | — | `body/strong` |
-| Disabled, Subtle | None | `text/disabled` | `text/disabled` | — | `body/default` |
+| Primary | `button/primary-top` → `button/primary-bottom` | `text/on-bold` | `text/on-bold` | — | `Body strong` |
+| Default | `button/default-top` → `button/default-bottom` | `text/primary` | `icon/default` | 1 px `border/default` | `Body strong` |
+| Danger | As Default | `text/danger` | `text/danger` | 1 px `border/default` | `Body strong` |
+| Inverse | `button/inverse-top` → `button/inverse-bottom` | `text/inverse` | `text/inverse` | — | `Body strong` |
+| Subtle | None | `text/accent` | `text/accent` | — | `Body` |
+| Disabled, filled appearances | `background/input-disabled` | `text/disabled` | `text/disabled` | — | `Body strong` |
+| Disabled, Subtle | None | `text/disabled` | `text/disabled` | — | `Body` |
 
 An icon-only button's icon takes the label colour, so it's `text/primary` in Default. Radius 5 for every filled appearance.
 

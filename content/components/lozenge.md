@@ -71,7 +71,7 @@ A Lozenge hugs its label. Set to fill, it stretches across its container and its
 | Gap | 6 |
 | Dot | 6 px; Show LED turns it off |
 | Width | Hugs its label; set to fill, it stretches and its content stays centred |
-| Text style | `body/default` |
+| Text style | `Body` |
 
 ## Colours
 

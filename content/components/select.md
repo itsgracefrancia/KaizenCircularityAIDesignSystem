@@ -116,14 +116,14 @@ Add the menu's search field and group labels when there are many options.
 ## Anatomy
 
 ```tree
-Label row     label/default, text/primary; a red * when required
+Label row     Field label, text/primary; a red * when required
    5
 Field         39 high (Default) or 31 (Compact), padding 0/15, gap 10
               background/input, 1 px border/default, radius 5
   Icon before optional, 19
-  Value       body/default, or a Tag; placeholder "Select" in text/placeholder
+  Value       Body, or a Tag; placeholder "Select" in text/placeholder
   Chevron     expand_more, 19, icon/default
-Message       optional, body/default, text/secondary
+Message       optional, Body, text/secondary
 Menu          a Dropdown menu, 5 below, as wide as the field
 ```
 
@@ -181,5 +181,6 @@ One value only: there's no multi-select, and no way to type a new option.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state and option, the open menu; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Dropdown: Error is now Invalid, Size is now Spacing |

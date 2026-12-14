@@ -21,9 +21,9 @@ App Bar      1194 × 69   V, pad 20/0/10/0, fill background/panel, bottom 1 px b
 | Slot | Part | Size | When |
 |---|---|---|---|
 | Menu | Button, Default, icon only, icon `dehaze` | 46 × 39 | Every app screen. Opens the navigation drawer |
-| Title | Chip: `background/chip`, 1 px `border/default`, radius 5, `heading/h2` | 39 high, padding 0/15 | Every app screen |
-| Context | Context selector: a code box and a name, both `heading/h2`, then `expand_more` | 39 high | A page about one location or unit |
+| Title | Chip: `background/chip`, 1 px `border/default`, radius 5, `Heading` | 39 high, padding 0/15 | Every app screen |
+| Context | Context selector: a code box and a name, both `Heading`, then `expand_more` | 39 high | A page about one location or unit |
 | Page controls | Select or Date range picker; a Default button with an icon | 39 high | Dashboards, lists and flows |
-| Clock | Clock: outline only, two lines in `body/default` | 86 × 39 | Always |
+| Clock | Clock: outline only, two lines in `Body` | 86 × 39 | Always |
 | Notifications | Button, Default, icon only, icon `notifications` | 46 × 39 | Always |
 | Avatar | Avatar, Default: `background/avatar`, radius 5, initials | 39 × 39 | Always |

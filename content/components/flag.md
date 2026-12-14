@@ -79,8 +79,8 @@ Flags stack at the bottom left of the screen, newest on top, 10 apart.
 | Radius | 5 |
 | Default | `background/panel`, 1 px `border/default`, `elevation/floating` |
 | Icon | Large 24: `check_circle` in `icon/success`, `info` in `icon/information`, `warning` in `icon/warning`, `error` in `icon/danger` |
-| Title | `body/strong`, `text/primary` |
-| Description | `body/default`, `text/secondary`, 5 under the title |
+| Title | `Body strong`, `text/primary` |
+| Description | `Body`, `text/secondary`, 5 under the title |
 | Actions | Up to two, as text buttons in `text/accent`, 15 apart |
 | Close | A Small `close` icon, `icon/default` |
 | Bold fill | Success `background/success-bold`, Information `background/information-bold`, Warning `background/warning-bold`, Error `background/danger-bold` |

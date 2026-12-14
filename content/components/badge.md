@@ -80,7 +80,7 @@ Counts that need attention, such as unread items.
 | Height | 20 |
 | Padding | 2/6 |
 | Radius | 5 |
-| Text | `tag/default` |
+| Text | `Badge` |
 | Value | Numbers only: an optional + or − before, d, K or M after. Over 99 shows 99+ |
 
 ## Colours
@@ -148,6 +148,7 @@ Don't put words in a badge: a state is a Lozenge.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | The value takes the Badge text style, with no extra tracking |
 | 14 Dec 2026 | Colours follow the merged colour set: Warning and Danger meet 4.5:1, Warning bold fills with the darker `text/warning`, and Danger bold with `background/danger-bold`, #e0202a in both modes (4.8:1) |
 | 4 Dec 2026 | Full page: each appearance as its own example, Properties and Accessibility |
 | 4 Dec 2026 | First version. The Segment's count is now a Neutral Badge |

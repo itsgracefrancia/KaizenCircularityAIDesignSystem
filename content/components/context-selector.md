@@ -50,8 +50,8 @@ After the title Chip, 10 apart.
 ```tree
 Context selector   352 × 39, padding 0/15/0/0, gap 15
                    background/input, 1 px border/default, radius 5
-  Code             padding 0/15, background/chip, a 1 px border/default at the right; heading/h2
-  Name             heading/h2, text/primary
+  Code             padding 0/15, background/chip, a 1 px border/default at the right; Heading
+  Name             Heading, text/primary
   Chevron          expand_more, 19
 ```
 
@@ -67,10 +67,10 @@ Context selector   352 × 39, padding 0/15/0/0, gap 15
 | Part | Value |
 |---|---|
 | Menu | As wide as the selector (352), 5 below it, padding 10/0; a [Dropdown menu](#/components/dropdown-menu) surface |
-| Group label | `overline/default`, `text/tertiary` |
+| Group label | `Label caps`, `text/tertiary` |
 | Row | A code and name item: 38 high, padding 0/15, gap 10; the code in a 56 column (`text/secondary`), the name in `text/primary` |
 | Hover | `background/hover` |
-| Selected | `background/menu-selected`, code and name in `body/strong`, a check |
+| Selected | `background/menu-selected`, code and name in `Body strong`, a check |
 
 ## Properties
 

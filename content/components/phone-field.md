@@ -89,16 +89,16 @@ Opens 5 below the field. The current country has a check; the others keep its sp
 ## Anatomy
 
 ```tree
-Label row         label/default; a red * when required
+Label row         Field label; a red * when required
 Field             39 high (Default) or 31 (Compact), padding 0/15/0/0, gap 15
                   background/input, 1 px border/default, radius 5
   Country prefix  padding 0/10/0/12, gap 6; background/chip, a 1 px border/default at the right
     Flag          20 × 14, radius 2
-    Dial code     body/default, text/primary
+    Dial code     Body, text/primary
     Chevron       expand_more, 16
-  Number          body/default; placeholder text/placeholder
+  Number          Body; placeholder text/placeholder
   Icon after      optional, 19
-Message           optional, body/default, text/secondary
+Message           optional, Body, text/secondary
 ```
 
 ## Country menu
@@ -106,9 +106,9 @@ Message           optional, body/default, text/secondary
 | Part | Value |
 |---|---|
 | Menu | 280 wide; a [Dropdown menu](#/components/dropdown-menu) surface, 5 below the field |
-| Row | 38 high, padding 0/15, gap 10: flag, name (`body/default`), dial code (`text/secondary`), check |
+| Row | 38 high, padding 0/15, gap 10: flag, name (`Body`), dial code (`text/secondary`), check |
 | Hover | `background/hover` |
-| Selected | `background/menu-selected`, name in `body/strong`, a check. Other rows keep the check's space |
+| Selected | `background/menu-selected`, name in `Body strong`, a check. Other rows keep the check's space |
 
 Countries: United States +1 (default), Canada +1, Mexico +52, United Kingdom +44.
 
@@ -154,6 +154,7 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, the countries and the country menu; specs, usage and accessibility |
 | 4 Dec 2026 | The country flag part is now called Country flag, so the name doesn't clash with the Flag component |
 | 3 Dec 2026 | Renamed from Phone Input |

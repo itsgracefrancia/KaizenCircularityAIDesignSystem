@@ -29,5 +29,5 @@ lead: Floating menus for selectors and row actions. They open 5 below their anch
 
 - Container padding 5/0 (row menus) or 10/0 (the Context selector's menu).
 - Width: the anchor's for selectors (the Context selector's menu 352, the country menu 280); 238 for row action menus.
-- Rows: 38 high, padding 0/15, gap 10 (15 with a leading icon), `body/default` `text/primary`.
-- Group labels: `overline/default`, `text/tertiary`, padding 0/15.
+- Rows: 38 high, padding 0/15, gap 10 (15 with a leading icon), `Body` `text/primary`.
+- Group labels: `Label caps`, `text/tertiary`, padding 0/15.

@@ -110,13 +110,13 @@ Icons are Default size (19) in `icon/default`.
 ## Anatomy
 
 ```tree
-Label row   label/default, text/primary; a red * when required, 2 after it
+Label row   Field label, text/primary; a red * when required, 2 after it
    5
 Field       39 high (Default) or 31 (Compact), padding 0/15, gap 10
             background/input, 1 px border/default, radius 5
-            icons Default (19), icon/default; value body/default
+            icons Default (19), icon/default; value Body
    5
-Message     body/default, text/secondary; text/danger when Invalid
+Message     Body, text/secondary; text/danger when Invalid
 ```
 
 The library's field is 280 wide; in a form it fills its column. With its label, a Default field is 63 high and a Compact one 55.
@@ -173,6 +173,7 @@ The library's field is 280 wide; in a form it fills its column. With its label, 
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: every state at both sizes, Inactive, labels, icons and messages, Properties and Accessibility |
 | 3 Dec 2026 | Renamed from Text Input: the Error state is now Invalid, and Size is now Compact |
 | 3 Dec 2026 | First version |

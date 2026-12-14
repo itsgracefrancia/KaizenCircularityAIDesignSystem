@@ -130,14 +130,14 @@ Opens from the dates, or from Custom range. Tap a start day, then an end day; Ap
 ## Anatomy
 
 ```tree
-Label row       label/default; a red * when required
+Label row       Field label; a red * when required
 Field           39 high (Default) or 31 (Compact), padding 0/15, gap 10; 373 wide in the library
                 background/input, 1 px border/default, radius 5
   Icon          calendar_month, 19
-  Preset        optional: the name and short form, body/default; then expand_more
+  Preset        optional: the name and short form, Body; then expand_more
   Divider       1 px, full height, border/default
-  Dates         start → end, body/default (MM/DD/YY); then expand_more
-Message         optional, body/default, text/secondary
+  Dates         start → end, Body (MM/DD/YY); then expand_more
+Message         optional, Body, text/secondary
 ```
 
 ## Preset menu
@@ -196,5 +196,6 @@ The same as the [Select](#/components/select): Placeholder, Filled, Focused, Dis
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, the preset menu and the range calendar; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Date Range |

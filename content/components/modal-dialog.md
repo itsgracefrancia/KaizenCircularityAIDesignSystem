@@ -120,8 +120,8 @@ A dialog opens centred, over a black background at 50 %.
 Modal dialog   centred; background/panel, 1 px border/default, radius 5, elevation/dialog
                Small 400, Medium 600, Large 800 or X-large 968 wide; hugs its height
 ├ Header       70 high, padding 20/20/10/20, gap 15; background/panel, a 1 px border/default at the bottom
-│              title heading/h2, text/primary · close: a Default icon-only button, at the right
-├ Body         padding 20, gap 20: the form or the message (body/default, text/primary)
+│              title Heading, text/primary · close: a Default icon-only button, at the right
+├ Body         padding 20, gap 20: the form or the message (Body, text/primary)
 └ Footer       70 high, padding 10/20/20/20; background/footer, a 1 px border/default at the top
                Cancel (Default) at the left · the primary action at the right
 ```
@@ -141,8 +141,8 @@ Full-screen    1184 × 824 on the tablet (a 5 px margin on every side); backgrou
 Loading        hugs its content, centred; padding 35/40, gap 15
                background/panel, 1 px border/default, radius 5, elevation/dialog
 ├ Spinner      61; a 3 px border/default track and a 3 px border/accent arc
-├ Title        heading/h2, text/primary; the message under it in body/default, text/secondary
-└ Context      lines in body/default, text/secondary
+├ Title        Heading, text/primary; the message under it in Body, text/secondary
+└ Context      lines in Body, text/secondary
 ```
 
 ## Properties

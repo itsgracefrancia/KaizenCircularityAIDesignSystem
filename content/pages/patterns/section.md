@@ -4,7 +4,7 @@ lead: A titled block of content. Pages are built from sections stacked 20 apart.
 ---
 ## Rules
 
-- A title in the section-header style (`label/header`), with an optional inline action at its right (Subtle “+ Add”); 15 to its content; sections 20 apart.
+- A title in the section-header style (`Section title`), with an optional inline action at its right (Subtle “+ Add”); 15 to its content; sections 20 apart.
 - The content is a table, settings rows, a form or a card grid.
 
 ```example Section {block}
@@ -19,7 +19,7 @@ lead: A titled block of content. Pages are built from sections stacked 20 apart.
 
 ```tree
 Section / <Name>   V, gap 15
-├ Title            label/header, text/primary   (optional inline action at the right: Subtle "+ Add")
+├ Title            Section title, text/primary   (optional inline action at the right: Subtle "+ Add")
 └ Content          a table, settings rows, a form, a card grid
 ```
 

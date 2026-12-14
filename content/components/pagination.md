@@ -91,11 +91,11 @@ A page number, and the current page, selected.
 | Width | Fills the table's width |
 | Height | 31 |
 | Distance from the table | 10 |
-| Left | “Rows per page” and a Compact Select, then the range; `body/default`, `text/secondary`, 10 apart |
+| Left | “Rows per page” and a Compact Select, then the range; `Body`, `text/secondary`, 10 apart |
 | Right | First and Previous, the page numbers, Next and Last: three groups 10 apart, 5 apart inside each |
 | Arrows | Icon-only Default buttons, Compact |
-| Page button | 31 high, at least 31 wide; `body/default`, `text/secondary` |
-| Current page | Page button, Selected: `background/control-raised`, 1 px `border/tab-selected`, `body/strong`, `text/primary`, radius 5 |
+| Page button | 31 high, at least 31 wide; `Body`, `text/secondary` |
+| Current page | Page button, Selected: `background/control-raised`, 1 px `border/tab-selected`, `Body strong`, `text/primary`, radius 5 |
 | Ellipsis | “…”, 31 wide, before the last page |
 
 ## Properties

@@ -30,7 +30,7 @@ Shows the full text of a label that's cut short.
 | Part | Value |
 |---|---|
 | Fill | `background/inverse`: dark in light mode, light in dark mode |
-| Text | `body/default`, `text/inverse` |
+| Text | `Body`, `text/inverse` |
 | Padding | 5/10 |
 | Radius | 5 |
 | Width | Hugs its text; wraps at 240 |

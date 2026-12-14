@@ -24,7 +24,7 @@ After the menu button, 10 apart.
 ```tree
 Chip     39 high, padding 0/15; hugs its text
          background/chip, 1 px border/default, radius 5
-  Title  heading/h2, text/primary
+  Title  Heading, text/primary
 ```
 
 ## Properties

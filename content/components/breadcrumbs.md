@@ -36,7 +36,7 @@ Past 8 items, the middle collapses to an ellipsis. Selecting it shows the hidden
 
 | Part | Value |
 |---|---|
-| Text | `body/default`, `text/secondary` |
+| Text | `Body`, `text/secondary` |
 | Link | Underlined on hover |
 | Separator | `/` in `text/tertiary`, 5 on each side |
 | Current page | Last, in the same `text/secondary`; not a link, with no separator after it |

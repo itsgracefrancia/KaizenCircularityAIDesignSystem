@@ -6,176 +6,403 @@
     "SemiBold",
     "Bold"
   ],
-  "lineHeight": "The font's default",
-  "platform": "Tablet",
+  "lineHeight": "Fixed per style and platform",
+  "platform": "Tablet and desktop",
   "styles": [
     {
-      "name": "display",
-      "weight": "Medium",
-      "size": 40,
-      "use": "No use yet",
-      "sample": "Display",
+      "name": "Glance name",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 28,
+        "lineHeight": 30
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 28,
+        "lineHeight": 30
+      },
+      "use": "Names on screens read from a distance",
+      "sample": "Unit 01",
       "status": "caution"
     },
     {
-      "name": "heading/h1",
-      "weight": "Bold",
-      "size": 20,
-      "use": "KPI value on a KPI graph card",
+      "name": "Glance value",
+      "tablet": {
+        "weight": "Medium",
+        "size": 40,
+        "lineHeight": 57
+      },
+      "desktop": {
+        "weight": "Medium",
+        "size": 28,
+        "lineHeight": 30
+      },
+      "use": "Large numeric readouts, such as a timer or a value read from a distance",
+      "sample": "12:45"
+    },
+    {
+      "name": "Title",
+      "tablet": {
+        "weight": "Bold",
+        "size": 20,
+        "lineHeight": 28
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 20,
+        "lineHeight": 24
+      },
+      "use": "Page titles",
+      "sample": "Page title"
+    },
+    {
+      "name": "Panel title",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 16,
+        "lineHeight": 23
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 20,
+        "lineHeight": 24
+      },
+      "use": "Side panel titles",
+      "sample": "Edit item"
+    },
+    {
+      "name": "Key value",
+      "tablet": {
+        "weight": "Bold",
+        "size": 20,
+        "lineHeight": 28
+      },
+      "desktop": {
+        "weight": "Medium",
+        "size": 20,
+        "lineHeight": 24
+      },
+      "use": "The KPI value on a KPI graph card; the digits of a Code field",
       "sample": "XX.X"
     },
     {
-      "name": "heading/h2",
-      "weight": "SemiBold",
-      "size": 16,
-      "use": "App-bar Chip and Context selector; dialog and Panel titles; Empty state titles; KPI tile value; Loading title",
+      "name": "Heading",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 16,
+        "lineHeight": 23
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 16,
+        "lineHeight": 20
+      },
+      "use": "App-bar Chip and Context selector; dialog titles; Empty state titles; KPI tile value; Loading title",
       "sample": "Add User"
     },
     {
-      "name": "heading/h3",
-      "weight": "SemiBold",
-      "size": 13,
-      "use": "List-panel and list-group titles, section message titles, the calendar's month",
+      "name": "Subheading",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 13,
+        "lineHeight": 19
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 16,
+        "lineHeight": 20
+      },
+      "use": "List-panel and list-group titles, section message titles, the calendar’s month",
       "sample": "Panel title"
     },
     {
-      "name": "body/default",
-      "weight": "Regular",
-      "size": 12,
-      "use": "Body text, table cells, row labels, menu rows, nav items, input values, descriptions",
-      "sample": "Body text in a table cell"
+      "name": "Reading",
+      "tablet": {
+        "weight": "Medium",
+        "size": 16,
+        "lineHeight": 20
+      },
+      "desktop": {
+        "weight": "Medium",
+        "size": 16,
+        "lineHeight": 20
+      },
+      "use": "Primary readings and countdowns",
+      "sample": "08:15",
+      "status": "caution"
     },
     {
-      "name": "body/strong",
-      "weight": "SemiBold",
-      "size": 12,
-      "use": "Buttons; selected nav item; active filter label; toggle-row labels; Flag titles; today and the selected day in a calendar; emphasised values",
-      "sample": "Save changes"
+      "name": "Value",
+      "tablet": {
+        "weight": "Regular",
+        "size": 16,
+        "lineHeight": 20
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 16,
+        "lineHeight": 20
+      },
+      "use": "Supporting values in tables and cards",
+      "sample": "1,250",
+      "status": "caution"
     },
     {
-      "name": "body/large",
-      "weight": "Regular",
-      "size": 13,
+      "name": "Body large",
+      "tablet": {
+        "weight": "Regular",
+        "size": 13,
+        "lineHeight": 19
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 14,
+        "lineHeight": 18
+      },
       "use": "KPI unit next to the value; older inline actions and search fields",
       "sample": "kWh"
     },
     {
-      "name": "body/small",
-      "weight": "Regular",
-      "size": 11,
-      "use": "Counts next to list-group titles; calendar weekdays",
-      "sample": "12"
+      "name": "Body",
+      "tablet": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 17
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 14,
+        "lineHeight": 18
+      },
+      "use": "Body text, table cells, row labels, menu rows, nav items, input values, descriptions; Progress tracker steps; “or” in a divider",
+      "sample": "Body text in a table cell"
     },
     {
-      "name": "body/strikethrough",
-      "weight": "Regular",
-      "size": 12,
+      "name": "Body strong",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 12,
+        "lineHeight": 17
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 14,
+        "lineHeight": 18
+      },
+      "use": "Buttons; selected nav item; active filter label; toggle-row labels; Flag titles; today and the selected day in a calendar; emphasised values",
+      "sample": "Save changes"
+    },
+    {
+      "name": "Body strikethrough",
+      "tablet": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 17
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 14,
+        "lineHeight": 18
+      },
       "decoration": "line-through",
       "use": "A previous value replaced by a new one",
       "sample": "6.00 %"
     },
     {
-      "name": "body/underline",
-      "weight": "Regular",
-      "size": 12,
+      "name": "Body underline",
+      "tablet": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 17
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 14,
+        "lineHeight": 18
+      },
       "decoration": "underline",
       "use": "Links",
       "sample": "Back to sign in"
     },
     {
-      "name": "label/header",
-      "weight": "Medium",
-      "size": 13,
-      "case": "upper",
-      "tracking": 6,
-      "use": "Section titles (`text/primary`); KPI labels (`text/secondary`)",
-      "sample": "Section title"
+      "name": "Label",
+      "tablet": {
+        "weight": "Regular",
+        "size": 11,
+        "lineHeight": 16
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 14
+      },
+      "use": "Counts next to list-group titles; calendar weekdays; chart axes and scale marks",
+      "sample": "12"
     },
     {
-      "name": "label/default",
-      "weight": "Regular",
-      "size": 13,
-      "case": "upper",
-      "tracking": 6,
-      "use": "Field label above an input (`text/primary`)",
+      "name": "Field label",
+      "tablet": {
+        "weight": "Regular",
+        "size": 13,
+        "lineHeight": 19
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 14
+      },
+      "use": "The label above an input (`text/primary`)",
       "sample": "Field label"
     },
     {
-      "name": "label/subtle",
-      "weight": "Regular",
-      "size": 13,
-      "case": "upper",
-      "tracking": 0,
-      "use": "Summary header labels",
+      "name": "Read-only label",
+      "tablet": {
+        "weight": "Regular",
+        "size": 13,
+        "lineHeight": 19
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 14
+      },
+      "use": "Labels of read-only values in summaries",
       "sample": "Summary"
     },
     {
-      "name": "label/tab",
-      "weight": "Regular",
-      "size": 12,
-      "use": "“or” in an Or Divider",
-      "sample": "or"
-    },
-    {
-      "name": "overline/default",
-      "weight": "Regular",
-      "size": 10,
+      "name": "Label caps",
+      "tablet": {
+        "weight": "Regular",
+        "size": 10,
+        "lineHeight": 14,
+        "tracking": 6
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 14,
+        "tracking": 6
+      },
       "case": "upper",
-      "tracking": 6,
       "use": "Table column headers (`text/secondary`); group labels in nav and menus",
       "sample": "Column header"
     },
     {
-      "name": "overline/subtle",
-      "weight": "Regular",
-      "size": 10,
+      "name": "Label caps strong",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 10,
+        "lineHeight": 14,
+        "tracking": 6
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 12,
+        "lineHeight": 14,
+        "tracking": 6
+      },
       "case": "upper",
-      "tracking": 6,
-      "use": "Same spec as overline/default; no use yet",
-      "sample": "Overline",
-      "status": "caution"
+      "use": "Recap label (“You’re adding”)",
+      "sample": "You’re adding"
     },
     {
-      "name": "overline/strong",
-      "weight": "SemiBold",
-      "size": 10,
+      "name": "Section title",
+      "tablet": {
+        "weight": "Medium",
+        "size": 13,
+        "lineHeight": 19,
+        "tracking": 6
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 14,
+        "tracking": 6
+      },
       "case": "upper",
-      "tracking": 6,
-      "use": "Recap label (“You're adding”)",
-      "sample": "You're adding"
+      "use": "Section titles (`text/primary`); KPI labels (`text/secondary`)",
+      "sample": "Section title"
     },
     {
-      "name": "overline/element",
-      "weight": "Medium",
-      "size": 10,
+      "name": "Symbol",
+      "tablet": {
+        "weight": "Medium",
+        "size": 10,
+        "lineHeight": 14,
+        "tracking": 6
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 14
+      },
       "case": "title",
-      "tracking": 6,
       "use": "Column headers that must keep their own case, such as symbols and codes",
       "sample": "pH kWh ID"
     },
     {
-      "name": "tag/default",
-      "weight": "Regular",
-      "size": 11,
+      "name": "Tag",
+      "tablet": {
+        "weight": "Regular",
+        "size": 11,
+        "lineHeight": 16,
+        "tracking": 4
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 14,
+        "tracking": 6
+      },
       "case": "upper",
-      "tracking": 4,
-      "use": "Tag labels; Badge values",
+      "use": "Tag labels",
       "sample": "Admin"
     },
     {
-      "name": "tag/active",
-      "weight": "SemiBold",
-      "size": 11,
+      "name": "Tag strong",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 11,
+        "lineHeight": 16,
+        "tracking": 4
+      },
+      "desktop": {
+        "weight": "Regular",
+        "size": 12,
+        "lineHeight": 14,
+        "tracking": 6
+      },
       "case": "upper",
-      "tracking": 4,
-      "use": "No use yet",
-      "sample": "Active",
-      "status": "caution"
+      "use": "The time tag on a Timeline’s now line",
+      "sample": "10:15AM"
     },
     {
-      "name": "avatar",
-      "weight": "Regular",
-      "size": 16,
+      "name": "Badge",
+      "tablet": {
+        "weight": "Regular",
+        "size": 11,
+        "lineHeight": 16
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 14,
+        "lineHeight": 18
+      },
+      "use": "Badge values",
+      "sample": "12"
+    },
+    {
+      "name": "Initials",
+      "tablet": {
+        "weight": "Regular",
+        "size": 16,
+        "lineHeight": 23
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 14,
+        "lineHeight": 18
+      },
       "use": "Avatar initials",
       "sample": "AB"
     }

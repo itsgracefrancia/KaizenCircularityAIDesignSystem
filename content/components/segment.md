@@ -36,7 +36,7 @@ Raised, with a bold label.
 ```tree
 Segment    30 high, padding 4/10, gap 6, radius 7
   Icon     optional, 16, icon/default
-  Label    body/default, text/secondary; selected: body/strong, text/primary
+  Label    Body, text/secondary; selected: Body strong, text/primary
   Badge    optional, Neutral
 ```
 
@@ -44,8 +44,8 @@ Segment    30 high, padding 4/10, gap 6, radius 7
 
 | State | Fill | Border | Label |
 |---|---|---|---|
-| Selected | `background/control-raised` | 1 px `border/tab-selected` | `body/strong`, `text/primary` |
-| Unselected | None | None | `body/default`, `text/secondary` |
+| Selected | `background/control-raised` | 1 px `border/tab-selected` | `Body strong`, `text/primary` |
+| Unselected | None | None | `Body`, `text/secondary` |
 
 ## Properties
 

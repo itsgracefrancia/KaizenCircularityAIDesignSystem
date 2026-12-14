@@ -34,7 +34,7 @@ Dialog         Small 400, Medium 600, Large 800 or X-large 968 wide (today's 504
                V, background/panel, 1 px border/default, r5, elevation/dialog
                hugs its height: as tall as its form
 ├ Header       70 high, pad 20/20/10/20, background/panel, bottom 1 px border/default
-│              title heading/h2 · close (Default, icon only) at the right
+│              title Heading · close (Default, icon only) at the right
 ├ Body         pad 20, gap 20, hugs: the form
 └ Footer       70 high, pad 10/20/20/20, background/footer, top 1 px border/default, space-between
                Cancel (Default) · primary (hugs its label: "Save")
@@ -46,7 +46,7 @@ Dialog         Small 400, Medium 600, Large 800 or X-large 968 wide (today's 504
 Scrim          1194 × 834, pad 5 (keeps a 5 px margin on every side)
 Container      1184 × 824, background/page, 1 px border/default, r15
 ├ Header       the app-bar layout: 69 high, pad 20/0/10/0, inner pad 0/15
-│              title heading/h2 · actions at the right: [Danger "Delete" with icon on Edit] · close
+│              title Heading · actions at the right: [Danger "Delete" with icon on Edit] · close
 ├ Body         pad 10/20/20/20, sections 20 apart
 └ Footer       70 high, as in Default: Cancel at the left · Primary 250 wide ("Confirm") at the right
                Read-only dialogs: one Default "Close" at the right
@@ -57,5 +57,5 @@ Container      1184 × 824, background/page, 1 px border/default, r15
 ```tree
 Dialog  centred, hugs (≈264), V, pad 35/40, gap 15, background/panel, 1 px border/default, r5, elevation/dialog
         spinner 61 (track 3 px border/default, arc 3 px border/accent)
-        title heading/h2 · message body/default text/secondary · context lines body/default text/secondary
+        title Heading · message Body text/secondary · context lines Body text/secondary
 ```

@@ -34,5 +34,5 @@ Search       Search field, Default, full width, on its own row 10 below
 ```
 
 - A filter chip: horizontal, padding 6/9, gap 5, radius 5, about 33 high.
-- Idle chip: `background/input`, 1 px `border/default`; label `body/default` `text/secondary`.
-- Active chip: `background/accent-subtle`, no border; label `body/strong` `text/information`; the value as an active Tag.
+- Idle chip: `background/input`, 1 px `border/default`; label `Body` `text/secondary`.
+- Active chip: `background/accent-subtle`, no border; label `Body strong` `text/information`; the value as an active Tag.

@@ -56,8 +56,8 @@ The popup opens from the control it explains and has no pointer.
 | Radius | 5 |
 | Container | `background/panel`, 1 px `border/default`, `elevation/floating`: the [Dropdown menu](#/components/dropdown-menu)'s container |
 | Icon | Default 19: `info` in `icon/information`, `warning` in `icon/warning`, `error` in `icon/danger`. None on Default |
-| Title | `body/strong`, `text/primary` |
-| Message | `body/default`, `text/secondary`, 5 under the title |
+| Title | `Body strong`, `text/primary` |
+| Message | `Body`, `text/secondary`, 5 under the title |
 | Pointer | None, as on the [Tooltip](#/components/tooltip) |
 
 ## Properties

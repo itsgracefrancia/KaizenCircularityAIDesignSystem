@@ -285,6 +285,9 @@ a.card:hover { text-decoration: none; border-color: var(--border-accent); }
 .elev-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 24px; margin: 18px 0 26px; padding: 26px; background: var(--background-page); border: 1px solid var(--border-default); border-radius: var(--r); }
 .elev-card { height: 90px; border-radius: var(--r); background: var(--background-card); display: flex; align-items: flex-end; padding: 10px 12px; font: 500 12.5px/1.2 var(--mono); color: var(--text-secondary); }
 .type-sample { color: var(--text-primary); white-space: nowrap; }
+.type-cell { width: 24%; }
+.type-cell .type-sample { white-space: normal; }
+.type-spec { display: block; margin-top: 4px; color: var(--text-secondary); font-size: 12px; line-height: 16px; }
 .icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; margin: 14px 0 28px; }
 .icon-tile {
   display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 6px 10px; border-radius: var(--r);
@@ -427,7 +430,7 @@ body.no-symbols .font-warning { display: flex; }
 
 /* Inputs */
 .ds-field { display: inline-flex; flex-direction: column; gap: 5px; width: 240px; vertical-align: top; }
-.ds-field__label { font: 400 13px/1.2 var(--font); text-transform: uppercase; letter-spacing: .06em; color: var(--text-primary); }
+.ds-field__label { font: 400 13px/1.2 var(--font); color: var(--text-primary); }
 .ds-field__label b { color: var(--text-danger); font-weight: 400; }
 .ds-input {
   height: 39px; display: flex; align-items: center; gap: 10px; padding: 0 15px; border-radius: 5px;
@@ -573,7 +576,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-calendar__day.is-disabled { color: var(--text-disabled); }
 
 /* Badge */
-.ds-badge { --bd-fill: var(--background-neutral-subtle); --bd-text: var(--text-primary); display: inline-flex; align-items: center; justify-content: center; height: 20px; padding: 2px 6px; border-radius: 5px; background: var(--bd-fill); color: var(--bd-text); font: 400 11px/1 var(--font); letter-spacing: .04em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ds-badge { --bd-fill: var(--background-neutral-subtle); --bd-text: var(--text-primary); display: inline-flex; align-items: center; justify-content: center; height: 20px; padding: 2px 6px; border-radius: 5px; background: var(--bd-fill); color: var(--bd-text); font: 400 11px/1 var(--font); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .ds-badge--information { --bd-fill: var(--background-information-subtle); --bd-text: var(--text-information); }
 .ds-badge--success { --bd-fill: var(--background-success-subtle); --bd-text: var(--text-success); }
 .ds-badge--warning { --bd-fill: var(--background-warning-subtle); --bd-text: var(--text-warning); }

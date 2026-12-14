@@ -37,7 +37,7 @@ Several tags sit 5 apart.
 ```tree
 Tag     20 high, padding 2/6, radius 5; hugs its label
         background/chip; Active: background/accent-soft
-Label   tag/default (Regular 11, upper case, +4 %)
+Label   Tag (Regular 11, upper case, +4 %)
         text/primary; Active: text/information
 ```
 

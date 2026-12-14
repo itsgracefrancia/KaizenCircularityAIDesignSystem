@@ -80,7 +80,7 @@ A [Text field](#/components/text-field) with an icon after the value; its label,
 |---|---|
 | Height | 39; Compact 31 |
 | Padding | 0/15, radius 5 |
-| Value | MM/DD/YY, `body/default` |
+| Value | MM/DD/YY, `Body` |
 | Placeholder | A sample date, `text/placeholder` |
 | Icon after | `calendar_month`, Default 19, `icon/default` |
 | States | Placeholder, Filled, Focused, Disabled, Invalid |
@@ -91,11 +91,11 @@ A [Text field](#/components/text-field) with an icon after the value; its label,
 |---|---|
 | Container | `background/panel`, 1 px `border/default`, radius 5, `elevation/floating`, padding 15 |
 | Position | 5 below the field, with no scrim |
-| Header | 31 high: previous month, the month and year in `heading/h3`, next month |
-| Weekdays | Su to Sa, 20 high, `body/small`, `text/tertiary` |
-| Day | 39 × 39, `body/default` |
-| Today | Outlined, `body/strong` |
-| Selected | `background/accent` fill, `body/strong`, `text/on-bold` |
+| Header | 31 high: previous month, the month and year in `Subheading`, next month |
+| Weekdays | Su to Sa, 20 high, `Label`, `text/tertiary` |
+| Day | 39 × 39, `Body` |
+| Today | Outlined, `Body strong` |
+| Selected | `background/accent` fill, `Body strong`, `text/on-bold` |
 | Disabled | `text/disabled`; can't be picked |
 
 ## Properties
@@ -154,5 +154,6 @@ Don't spell a date out in a field.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, every state at Compact, Properties and Accessibility |
 | 4 Dec 2026 | First version, with the one-month Calendar |

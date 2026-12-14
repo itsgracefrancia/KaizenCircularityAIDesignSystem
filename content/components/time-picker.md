@@ -77,7 +77,7 @@ A [Text field](#/components/text-field) with an icon after the value.
 | Part | Value |
 |---|---|
 | Height | 39; Compact 31 |
-| Value | 02:30PM: two-digit hour, no space before AM or PM; `body/default` |
+| Value | 02:30PM: two-digit hour, no space before AM or PM; `Body` |
 | Placeholder | A sample time, `text/placeholder` |
 | Icon after | `schedule`, Default 19, `icon/default` |
 | States | Placeholder, Filled, Focused, Disabled, Invalid |
@@ -144,5 +144,6 @@ Don't use another time format.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, Compact, Properties and Accessibility |
 | 4 Dec 2026 | First version |

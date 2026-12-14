@@ -60,7 +60,7 @@ Legend item    H, gap 5; hugs
 ├ Marker       in the series colour
 │              Square 8 × 8, radius 2 · Dot 8, ringed 1.5 px in background/wash
 │              Line 12 × 2, radius 1 · Dashed line 14 wide, 1.5 px chart/target, 3 on and 2 off
-└ Label        body/default, text/secondary
+└ Label        Body, text/secondary
 ```
 
 Items sit in one row, 10 apart.

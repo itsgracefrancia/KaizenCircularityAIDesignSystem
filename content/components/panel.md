@@ -70,7 +70,7 @@ When there isn't room for 320 of content beside a 320 panel, the panel opens ove
 | Part | Value |
 |---|---|
 | Header | 70 high, padding 20/20/10, gap 10, `background/panel`, a 1 px `border/default` rule below |
-| Title | `heading/h2`, `text/primary` |
+| Title | `Panel title`, `text/primary` |
 | Header buttons | Compact icon-only Default buttons: back (`arrow_left_alt`) before the title; one action (`more_horiz`) and close (`close`) after it |
 | Body | Padding 20, gap 20; scrolls |
 | Footer | 70 high, padding 10/20/20, `background/footer`, a 1 px rule above. Cancel at the left, the primary action at the right |

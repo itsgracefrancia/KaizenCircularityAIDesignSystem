@@ -46,8 +46,8 @@ Only the title is required.
 | Padding | 40/0 |
 | Gap | 15 between image, text and actions; 5 between title and description |
 | Image | A Large icon, 24, `icon/default`, until illustrations exist |
-| Title | `heading/h2`, `text/primary`, centred |
-| Description | `body/default`, `text/secondary`, centred |
+| Title | `Heading`, `text/primary`, centred |
+| Description | `Body`, `text/secondary`, centred |
 | Actions | A Primary button, then a Default button, 10 apart |
 
 ## Properties

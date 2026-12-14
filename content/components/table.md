@@ -156,10 +156,10 @@ Table          a card: 1 px border/default, radius 5, elevation/card; full width
 
 | Type | Content |
 |---|---|
-| Header | The column label: `overline/default`, `text/secondary` |
+| Header | The column label: `Label caps`, `text/secondary` |
 | Number header | The same, right-aligned, over a number column |
-| Text | `body/default`, `text/primary`. Show detail adds a line in `body/small`, `text/secondary`; the row stays 39 high |
-| Number | `body/default`, right-aligned, the unit after a space. An empty cell shows “-” |
+| Text | `Body`, `text/primary`. Show detail adds a line in `Label`, `text/secondary`; the row stays 39 high |
+| Number | `Body`, right-aligned, the unit after a space. An empty cell shows “-” |
 | Tag | A [Tag](#/components/tag), for a category |
 | Lozenge | A [Lozenge](#/components/lozenge), for a status |
 | Avatar | A 20 × 20 avatar and the name, 10 apart |

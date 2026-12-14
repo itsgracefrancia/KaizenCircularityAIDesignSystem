@@ -33,7 +33,7 @@ The table group is V, gap 10: filter bar → search → table.
 Main Area  H
 ├ Left     280, V, pad 10/15/20/15, gap 10, right 1 px border/default
 │          fill background/panel
-│          Section label (overline/default) + Menu items (full width, 250)
+│          Section label (Label caps) + Menu items (full width, 250)
 └ Content  914, V, pad 10/0/10/0, vertical scroll
    └ Body  V, pad 0/20/20/20 (content-gutter), gap 20 (section-gap)
 ```
@@ -43,7 +43,7 @@ Main Area  H
 ```tree
 Main Area      H
 ├ Filters Panel 265, V, pad 15/0/15/0, gap 15, background/panel, right 1 px border/default, elevation/card
-│  ├ Header     V, gap 5, pad 0/15: title row (label/header + Subtle "+ Add") · Search field
+│  ├ Header     V, gap 5, pad 0/15: title row (Section title + Subtle "+ Add") · Search field
 │  ├ Section Rule  1 px background/skeleton, full width
 │  └ Groups     V, gap 10, pad 0/15, a Section Rule between groups
 └ Content       929, V, pad 10/0/20/0, vertical scroll

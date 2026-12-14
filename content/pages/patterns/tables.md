@@ -72,7 +72,7 @@ Don't left-align numbers, drop the space before the unit or leave an empty cell 
 
 - **Editable tables:** an input in each cell.
 - **Reorderable lists:** `drag_handle`, then `do_not_disturb_on`, then the row's controls, and “+ Add” at the right end of the section title.
-- **Spreadsheet tables:** rows such as Min, Target and Max, with columns whose headers keep their own case (`overline/element`).
+- **Spreadsheet tables:** rows such as Min, Target and Max, with columns whose headers keep their own case (`Symbol`).
 - **Collapsible tables:** a title band with `arrow_drop_down` that the card collapses to.
 
 ## Tablet
@@ -80,7 +80,7 @@ Don't left-align numbers, drop the space before the unit or leave an empty cell 
 ```tree
 Table            V, gap 0, full width, 1 px border/default, r5, elevation/card
 ├ Row (header)   39 high, H, pad 0/15, gap 15 (space/table-column-gap), background/table-header, bottom 1 px border/default
-│                labels overline/default, text/secondary
+│                labels Label caps, text/secondary
 └ Row × n        39 high, the same padding and gap, background/card, bottom 1 px border/default
 ```
 

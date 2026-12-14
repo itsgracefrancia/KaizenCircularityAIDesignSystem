@@ -105,12 +105,12 @@ The parts on their own: the axis is built like a table header row, and each lane
 ```tree
 Timeline        a card: 1 px border/default, radius 5, elevation/card; full width
 ├ Axis          39 high, padding 0/15, gap 15; background/table-header, a 1 px border/default at the bottom
-│               a 120-wide label · one label per hour, each starting at its hour (overline/default, text/secondary)
+│               a 120-wide label · one label per hour, each starting at its hour (Label caps, text/secondary)
 ├ Lane × n      39 high, padding 0/15, gap 15; background/card, a 1 px border/default at the bottom
-│               a 120-wide label (body/default, text/primary) · the track, lined up with the axis hours
+│               a 120-wide label (Body, text/primary) · the track, lined up with the axis hours
 ├ Bar           8 high, radius 2, centred in the lane, from the span's start to its end
 ├ Marker        a 10 × 8 triangle whose point marks the time
-└ Now line      a tag (tag/active, text/inverse) over a 2 px line, both background/inverse
+└ Now line      a tag (Tag strong, text/inverse) over a 2 px line, both background/inverse
 ```
 
 ## Bars and markers

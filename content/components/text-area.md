@@ -64,12 +64,12 @@ The field is 69 high by default. Make it taller for longer text.
 ## Anatomy
 
 ```tree
-Label row     label/default, text/primary; a red * when required
+Label row     Field label, text/primary; a red * when required
    5
 Field         69 high, padding 10/15; background/input, 1 px border/default, radius 5
-  Value       body/default, wraps; placeholder text/placeholder
+  Value       Body, wraps; placeholder text/placeholder
   Resize grip two short lines at the bottom-right corner, border/default
-Message       optional, body/default, text/secondary
+Message       optional, Body, text/secondary
 ```
 
 ## States
@@ -112,5 +112,6 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue; Error is now Invalid |

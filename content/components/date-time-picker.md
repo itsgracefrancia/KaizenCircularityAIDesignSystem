@@ -52,7 +52,7 @@ Both fields turn red, with one message under them that names what's missing.
 
 | Part | Value |
 |---|---|
-| Label | As [Text field](#/components/text-field): `label/default`, with the required mark |
+| Label | As [Text field](#/components/text-field): `Field label`, with the required mark |
 | Fields | A [Date picker](#/components/date-picker) that fills the row and a [Time picker](#/components/time-picker) 120 wide, 10 apart, without their own labels |
 | Width | 280 by default |
 | Message | One, under both fields, as in Text field |
@@ -112,5 +112,6 @@ Don't label the two halves of one moment separately.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, Compact, Properties and Accessibility |
 | 4 Dec 2026 | First version |

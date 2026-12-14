@@ -59,7 +59,7 @@ An optional check on visited steps and a lock on steps that aren't open yet.
 Progress tracker   fills the width, 52 high, padding 12/15, gap 8
                    background/stepper, 1 px border/default, radius 8, elevation/card
   Step             shares the width equally, gap 5
-    Overline       optional: "Step n", overline/default
+    Overline       optional: "Step n", Label caps
     Label          an optional check or lock icon, then the step's name
     Bar            4 high, radius 2
 ```
@@ -68,9 +68,9 @@ Progress tracker   fills the width, 52 high, padding 12/15, gap 8
 
 | State | Label | Bar | Overline |
 |---|---|---|---|
-| Current | `body/strong`, `text/primary` | `background/accent` | `text/information` |
-| Visited | `label/tab`, `text/secondary`; optional check | `background/accent` | `text/secondary` |
-| Unvisited | `label/tab`, `text/tertiary`; optional lock | `border/default` | `text/tertiary` |
+| Current | `Body strong`, `text/primary` | `background/accent` | `text/information` |
+| Visited | `Body`, `text/secondary`; optional check | `background/accent` | `text/secondary` |
+| Unvisited | `Body`, `text/tertiary`; optional lock | `border/default` | `text/tertiary` |
 
 ## Properties
 

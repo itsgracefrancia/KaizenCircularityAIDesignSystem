@@ -166,15 +166,15 @@ A filter menu with a long list adds a search field at the top and a Clear footer
 | Height | 38 |
 | Padding | 0/15 |
 | Gap | 15 after an icon; 10 after a checkbox or radio |
-| Text | `body/default`, `text/primary` |
+| Text | `Body`, `text/primary` |
 | Icon before | Default 19, `icon/default` |
 | Hover | `background/hover` |
-| Selected (Default type) | `background/menu-selected`, `body/strong`, a Small `check` in `background/accent` at the right |
+| Selected (Default type) | `background/menu-selected`, `Body strong`, a Small `check` in `background/accent` at the right |
 | Selected and hover | `background/hover` |
 | Selected and disabled | No fill; text and check `text/disabled` |
 | Danger | Text and icon `text/danger` |
 | Disabled | Text and icon `text/disabled`; a checkbox takes its Disabled state and a radio is at 40 % |
-| Group label | `overline/default`, `text/tertiary`, padding 0/15 |
+| Group label | `Label caps`, `text/tertiary`, padding 0/15 |
 
 ## Properties
 

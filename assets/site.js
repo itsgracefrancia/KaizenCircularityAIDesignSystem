@@ -450,15 +450,22 @@
     }));
   }
   const WEIGHT = { Regular: 400, Medium: 500, SemiBold: 600, Bold: 700 };
-  const typeCss = (s) => `font-weight:${WEIGHT[s.weight] || 400};font-size:${s.size}px;line-height:1.25;`
-    + (s.case === 'upper' ? 'text-transform:uppercase;' : '') + (s.tracking ? `letter-spacing:${s.tracking / 100}em;` : '')
-    + (s.decoration ? `text-decoration:${s.decoration};` : '');
-  const typeSpec = (s) => `${s.weight} ${s.size}` + (s.case === 'upper' ? ', UPPER' : s.case === 'title' ? ', Title case' : '')
-    + (s.tracking ? `, +${s.tracking} %` : s.case === 'upper' ? ', 0' : '') + (s.decoration === 'line-through' ? ', struck' : s.decoration === 'underline' ? ', underlined' : '');
+  // A style has one set of values, or one per platform (s.tablet, s.desktop); case and decoration are shared.
+  const typeVals = (s, p) => (p && s[p]) || s;
+  const typeCss = (s, p) => { const v = typeVals(s, p); return `font-weight:${WEIGHT[v.weight] || 400};font-size:${v.size}px;line-height:${v.lineHeight ? v.lineHeight + 'px' : 1.25};`
+    + (s.case === 'upper' ? 'text-transform:uppercase;' : '') + (v.tracking ? `letter-spacing:${v.tracking / 100}em;` : '')
+    + (s.decoration ? `text-decoration:${s.decoration};` : ''); };
+  const typeSpec = (s, p) => { const v = typeVals(s, p); return `${v.weight} ${v.size}` + (v.lineHeight ? `/${v.lineHeight}` : '') + (s.case === 'upper' ? ', UPPER' : s.case === 'title' ? ', Title case' : '')
+    + (v.tracking ? `, +${v.tracking} %` : s.case === 'upper' ? ', 0' : '') + (s.decoration === 'line-through' ? ', struck' : s.decoration === 'underline' ? ', underlined' : ''); };
+  const typeSpecAll = (s) => (s.tablet ? `Tablet ${typeSpec(s, 'tablet')} · Desktop ${typeSpec(s, 'desktop')}` : typeSpec(s));
   function typeTable() {
     const t = S.tok.type;
-    return wrapTable(['Style', 'Sample', 'Spec', 'Used for'], t.styles.map((s) => `<tr data-q="${esc(s.name)}">`
-      + `<td><span class="tok-name">${esc(s.name)}</span>${copyBtn(s.name)}${s.status ? ' ' + statusPill(s.status) : ''}</td>`
+    const name = (s) => `<td><span class="tok-name">${esc(s.name)}</span>${copyBtn(s.name)}${s.status ? ' ' + statusPill(s.status) : ''}</td>`;
+    if (t.styles.some((s) => s.tablet)) {
+      const cell = (s, p) => `<td class="type-cell"><span class="type-sample" style="${typeCss(s, p)}">${esc(s.sample || 'Sample')}</span><span class="type-spec">${esc(typeSpec(s, p))}</span></td>`;
+      return wrapTable(['Style', 'Tablet', 'Desktop', 'Used for'], t.styles.map((s) => `<tr data-q="${esc(s.name)}">${name(s)}${cell(s, 'tablet')}${cell(s, 'desktop')}<td>${inline(s.use)}</td></tr>`));
+    }
+    return wrapTable(['Style', 'Sample', 'Spec', 'Used for'], t.styles.map((s) => `<tr data-q="${esc(s.name)}">${name(s)}`
       + `<td><span class="type-sample" style="${typeCss(s)}">${esc(s.sample || 'Sample')}</span></td>`
       + `<td style="white-space:nowrap">${esc(typeSpec(s))}</td><td>${inline(s.use)}</td></tr>`));
   }
@@ -638,7 +645,7 @@
     S.comps.components.forEach((c) => { if (c.status !== 'planned') idx.push({ title: c.name, sub: `Component · ${plain(c.use)}`, kind: 'Component', href: `#/components/${c.slug}` }); });
     S.tok.colour.groups.forEach((g) => g.tokens.forEach((t) => idx.push({ title: t.name, sub: `${g.name} · ${t.use || ''} · ${t.light} / ${t.dark}`, kind: 'Colour', href: `#/foundations/tokens?s=${slugify(g.name)}` })));
     S.tok.spacing.tokens.forEach((t) => idx.push({ title: t.name, sub: `Spacing · ${t.value} · ${t.where}`, kind: 'Spacing', href: '#/foundations/spacing' }));
-    S.tok.type.styles.forEach((t) => idx.push({ title: t.name, sub: `Text style · ${typeSpec(t)} · ${t.use}`, kind: 'Type', href: '#/foundations/typography' }));
+    S.tok.type.styles.forEach((t) => idx.push({ title: t.name, sub: `Text style · ${typeSpecAll(t)} · ${t.use}`, kind: 'Type', href: '#/foundations/typography' }));
     S.tok.icons.icons.forEach((n) => idx.push({ title: n, sub: 'Icon · Google Material Symbols', kind: 'Icon', href: '#/foundations/icons' }));
     S.index = idx;
   }

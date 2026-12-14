@@ -238,7 +238,7 @@
     {
       "slug": "menu-item", "name": "Menu item", "group": "Navigation", "status": "draft", "doc": "components/menu-item.md",
       "variants": "Selected × Spacing (Default: 39 with an icon, 43 with a Text Icon; Compact 31). Properties: Icon, Label, Text Icon.",
-      "use": "Items in the drawer and side navs. Selected: `background/selected`, `body/strong`, `text/selected`.",
+      "use": "Items in the drawer and side navs. Selected: `background/selected`, `Body strong`, `text/selected`.",
       "thumb": "<span style=\"width:190px;display:flex;flex-direction:column;gap:0px\"><span class=\"ds-nav-item is-selected\"><i class=\"i\" data-i=\"house\"></i>Home</span><span class=\"ds-nav-item\"><i class=\"i\" data-i=\"settings\"></i>Settings</span></span>"
     },
     {
@@ -304,7 +304,7 @@
     {
       "slug": "kpi-tile", "name": "KPI tile", "group": "Text and data display", "status": "draft", "doc": "components/kpi-tile.md",
       "variants": "",
-      "use": "A `label/header` label over a `heading/h2` value; tiles share a row equally. See [KPI tiles and graphs](#/patterns/kpi).",
+      "use": "A `Section title` label over a `Heading` value; tiles share a row equally. See [KPI tiles and graphs](#/patterns/kpi).",
       "thumb": "<div class=\"ds-kpi-tile\" style=\"flex:none;width:190px\"><span class=\"ds-kpi-tile__label\">Open orders</span><span class=\"ds-kpi-tile__value\">1,284</span></div>"
     },
     {
