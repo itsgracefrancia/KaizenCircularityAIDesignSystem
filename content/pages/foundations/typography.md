@@ -6,6 +6,7 @@ lead: One font family and one set of text styles for the tablet and the desktop.
 
 - One set of text styles for every platform. Only size differs: each style has a tablet size and a desktop size, each with its own line height, and the screen's platform picks it. Weight, letter spacing and case are the same on both. {{decision:14 Dec 2026}}
 - One style per role, even where two roles look the same on one platform. {{decision:14 Dec 2026}}
+- A desktop size is never smaller than the tablet's. {{decision:14 Dec 2026}}
 - A style's case is the same on both platforms. Field labels, read-only labels and badges are in sentence case, as typed. {{decision:14 Dec 2026}}
 - TV boards have three styles of their own: TV label, TV value and TV hero. They are only for TV boards and have the same size on every platform. {{decision:14 Dec 2026}}
 - **Type the words in sentence case** and let the style set upper case. Don't override case, weight or size on a styled text; pick the style that already has it.
@@ -20,8 +21,8 @@ lead: One font family and one set of text styles for the tablet and the desktop.
 
 {{type-styles}}
 
-:::caution Desktop only so far
-Glance name, Reading and Value have no tablet use yet. Their tablet values are the desktop's.
+:::caution One platform only so far
+Glance name, Glance value, Reading and Value have no tablet use yet; their tablet values are the desktop's. Timer has no desktop use yet; its desktop value is the tablet's.
 :::
 
 ## Renamed on 14 Dec 2026
@@ -30,7 +31,7 @@ The tablet's text styles took new names when the tablet and desktop styles becam
 
 | Old name | New name |
 |---|---|
-| `display` | Glance value |
+| `display` | Timer |
 | `heading/h1` | Title; Key value for the KPI graph value and the Code field's digits |
 | `heading/h2` | Heading; Panel title for side panel titles |
 | `heading/h3` | Subheading |

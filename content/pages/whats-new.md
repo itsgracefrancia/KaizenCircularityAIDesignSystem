@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 14 Dec 2026
 
+- **No desktop text style is smaller than its tablet version.** The timer card's countdown gets its own style, Timer (40/57), and Glance value is 28/30 on both platforms. On the desktop, Field label, Read-only label and Section title are 14/18 (they were 12/14) and Initials 16/20 (it was 14/18). [Typography](#/foundations/typography)
 - **TV boards get three text styles of their own:** TV label (SemiBold 32/40), TV value (Medium 64/72) and TV hero (Medium 128/136). They are only for TV boards and have the same size on every platform. [Typography](#/foundations/typography)
 - **Icons: one set for the tablet and the desktop.** Five icons join it: `grid_view`, `history`, `drag_indicator`, `call_split` and `upload_file`. `drag_indicator` picks up a card to move it anywhere; `drag_handle` still reorders a list row up or down. Every icon inside a lozenge or chip is Small 16, so the Filter chip's icons are 16 (they were 19). [Icons](#/foundations/icons)
 - **Text styles differ by size only.** Weight and letter spacing are now the same on both platforms: Title is SemiBold, Key value Medium, Section title Medium, Symbol Regular with no letter spacing, Tag and Tag strong 4 %, Badge and Initials SemiBold. No style uses Bold. [Typography](#/foundations/typography)
