@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 14 Dec 2026
 
+- **Motion is the same on both platforms.** The drawer slides in from the left over 50 ms, and Success and Information flags may close after 8 s, on the tablet and the desktop. Menus and pickers open 6 below their anchor (it was 5), on the spacing scale. [Motion and interaction](#/foundations/motion)
 - **No desktop text style is smaller than its tablet version.** The timer card's countdown gets its own style, Timer (40/57), and Glance value is 28/30 on both platforms. On the desktop, Field label, Read-only label and Section title are 14/18 (they were 12/14) and Initials 16/20 (it was 14/18). [Typography](#/foundations/typography)
 - **TV boards get three text styles of their own:** TV label (SemiBold 32/40), TV value (Medium 64/72) and TV hero (Medium 128/136). They are only for TV boards and have the same size on every platform. [Typography](#/foundations/typography)
 - **Icons: one set for the tablet and the desktop.** Five icons join it: `grid_view`, `history`, `drag_indicator`, `call_split` and `upload_file`. `drag_indicator` picks up a card to move it anywhere; `drag_handle` still reorders a list row up or down. Every icon inside a lozenge or chip is Small 16, so the Filter chip's icons are 16 (they were 19). [Icons](#/foundations/icons)
