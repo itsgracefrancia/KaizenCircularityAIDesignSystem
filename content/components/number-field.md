@@ -100,12 +100,12 @@ The value it replaces, struck through, before the new one.
 
 ```tree
 Label row     Field label, text/primary; a red * when required
-   5
+   6
 Field         39 high (Default) or 31 (Compact); background/input, 1 px border/default, radius 5
-  Value area  fills, padding 0/15, gap 10, right-aligned
+  Value area  fills, padding 0/16 and gap 10 (Compact 0/10 and 6), right-aligned
     Previous  optional, Body strikethrough, text/ai
     Value     Body; placeholder text/placeholder
-  Unit        optional, padding 0/15, background/chip, a 1 px border/default at the left; text/primary
+  Unit        optional, padding 0/16 (Compact 0/10), background/chip, a 1 px border/default at the left; text/primary
   Stepper     instead of the unit: − and + boxes, 39 wide (31 Compact), background/chip, icons 19 (16 Compact)
 Message       optional, Body, text/secondary
 ```
@@ -165,6 +165,7 @@ The library's Default field is 280 wide; in a form it fills its column.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Padding 0/16 in the value area and the unit (was 0/15); Compact 0/10 with a 6 gap. The label sits 6 above the field (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 14 Dec 2026 | The previous value is `text/ai`, which meets 4.5:1 in both modes (it was 3.9:1 in dark) |
 | 4 Dec 2026 | Full page: an example of each state and option, specs, usage and accessibility. The unit box now matches the library |

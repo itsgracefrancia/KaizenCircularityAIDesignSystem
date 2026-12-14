@@ -45,13 +45,13 @@
     },
     {
       "slug": "segmented-control", "name": "Segmented control", "group": "Forms and input", "status": "draft", "doc": "components/segmented-control.md",
-      "variants": "Segments 1 / 2 / 3.",
-      "use": "A segmented choice of two or three options, such as Theme: System, Light, Dark.",
+      "variants": "Segments 2 / 3 / 4 / 5 × Spacing Default (39) / Compact (31) × Width Hug / Fill.",
+      "use": "A segmented choice of a few options, such as a view or a zoom level.",
       "thumb": "<span class=\"tabsw\"><span class=\"ds-btn ds-btn--compact\" style=\"background:var(--background-control-raised);border-color:var(--border-tab-selected)\">System</span><span class=\"ds-btn ds-btn--compact ds-btn--subtle\" style=\"color:var(--text-secondary);padding:0 10px\">Light</span><span class=\"ds-btn ds-btn--compact ds-btn--subtle\" style=\"color:var(--text-secondary);padding:0 10px\">Dark</span></span>"
     },
     {
       "slug": "segment", "name": "Segment", "group": "Forms and input", "status": "draft", "doc": "components/segment.md",
-      "variants": "Selected. Properties: Label, Show Badge, Icon. The count is a Neutral [Badge](#/components/badge).",
+      "variants": "Selected. Properties: Label, Show live dot, Show icon, Icon, Show badge. The count is a Neutral [Badge](#/components/badge).",
       "use": "Only inside a Segmented control.",
       "thumb": "<span class=\"ds-segmented\"><span class=\"ds-segment is-selected\"><i class=\"i\" data-i=\"light_mode\"></i>Light</span><span class=\"ds-segment\"><i class=\"i\" data-i=\"dark_mode\"></i>Dark</span></span>"
     },
@@ -93,8 +93,8 @@
     },
     {
       "slug": "select", "name": "Select", "group": "Forms and input", "status": "draft", "doc": "components/select.md",
-      "variants": "Shows a value or a Tag (Show Value off, Show Tag on); `expand_more` at the end.",
-      "use": "A choice in a form or settings row.",
+      "variants": "State × Spacing Default (39) / Compact (31) × Multiple. Shows a value, a Tag, or several Tags then +N; `expand_more` at the end.",
+      "use": "One choice, or several, in a form or a settings row.",
       "thumb": "<span class=\"ds-input\" style=\"width:170px\">Weekly<i class=\"i ds-input__after\" data-i=\"expand_more\"></i></span>"
     },
     {
@@ -105,8 +105,8 @@
     },
     {
       "slug": "date-picker", "name": "Date picker", "group": "Forms and input", "status": "draft", "doc": "components/date-picker.md",
-      "variants": "States Placeholder, Filled, Focused, Disabled, Invalid × Spacing Default (39) / Compact (31). A Text field with `calendar_month` after the value; label, value, required mark and message as in Text field.",
-      "use": "One date: typed as MM/DD/YY or picked from a one-month Calendar.",
+      "variants": "States Placeholder, Filled, Focused, Disabled, Invalid × Spacing Default (39) / Compact (31). A Text field with `calendar_month` after the value; label, value, required mark and message as in Text field. A week or a month reads in words.",
+      "use": "One date, typed as MM/DD/YY or picked from a one-month Calendar; or a week or a month, picked.",
       "thumb": "<span class=\"ds-input\" style=\"width:170px\"><span>12/18/26</span><i class=\"i ds-input__after\" data-i=\"calendar_month\"></i></span>"
     },
     {

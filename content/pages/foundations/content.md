@@ -50,6 +50,7 @@ Numbers in fields; words in text. {{decision:14 Dec 2026}}
 
 - Months in charts and month columns read Feb ’25 (with a right single quote).
 - The app-bar clock keeps its own format.
+- A week or a month picked in a [Date picker](#/components/date-picker) reads in words, since it isn't typed: Jan 11–17, 2027; January 2027. {{decision:14 Dec 2026}}
 
 :::caution Being updated
 Some component and pattern pages still show field dates, such as 02/23/25, in tables and text. Each page moves when its group is updated.

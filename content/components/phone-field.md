@@ -70,7 +70,7 @@ The prefix shows the country's flag and dial code. Picking a country changes bot
 
 ## Country menu
 
-Opens 5 below the field. The current country has a check; the others keep its space so the dial codes line up.
+Opens 6 below the field. The current country has a check; the others keep its space so the dial codes line up.
 
 ```example Country menu
 <span class="ds-anchor">
@@ -90,14 +90,15 @@ Opens 5 below the field. The current country has a check; the others keep its sp
 
 ```tree
 Label row         Field label; a red * when required
-Field             39 high (Default) or 31 (Compact), padding 0/15/0/0, gap 15
+Field             39 high (Default): padding 0/16/0/0, gap 16
+                  31 high (Compact): padding 0/10/0/0, gap 10
                   background/input, 1 px border/default, radius 5
   Country prefix  padding 0/10/0/12, gap 6; background/chip, a 1 px border/default at the right
     Flag          20 × 14, radius 2
     Dial code     Body, text/primary
     Chevron       expand_more, 16
   Number          Body; placeholder text/placeholder
-  Icon after      optional, 19
+  Icon after      optional, 19 (16 Compact)
 Message           optional, Body, text/secondary
 ```
 
@@ -105,7 +106,7 @@ Message           optional, Body, text/secondary
 
 | Part | Value |
 |---|---|
-| Menu | 280 wide; a [Dropdown menu](#/components/dropdown-menu) surface, 5 below the field |
+| Menu | 280 wide; a [Dropdown menu](#/components/dropdown-menu) surface, 6 below the field |
 | Row | 38 high, padding 0/15, gap 10: flag, name (`Body`), dial code (`text/secondary`), check |
 | Hover | `background/hover` |
 | Selected | `background/menu-selected`, name in `Body strong`, a check. Other rows keep the check's space |
@@ -154,6 +155,7 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Padding 0/16/0/0 and gap 16 (were 15); Compact 0/10/0/0 and gap 10, with 16 icons. The menu opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, the countries and the country menu; specs, usage and accessibility |
 | 4 Dec 2026 | The country flag part is now called Country flag, so the name doesn't clash with the Flag component |

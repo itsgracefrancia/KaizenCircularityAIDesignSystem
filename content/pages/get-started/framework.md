@@ -52,4 +52,4 @@ Not yet: redirects for moved pages.
 2. Add the desktop's values beside the tablet's.
 3. Give every component its full page: an example of each variant, state and size, specs, and usage with accessibility notes.
 4. Write Accessibility, Voice and tone, and Designing messages.
-5. Add the parts still missing, such as Popup, Tabs, Banner and a multi-select Select.
+5. Add the parts still missing, such as Popup, Tabs and Banner.

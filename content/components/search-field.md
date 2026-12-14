@@ -61,9 +61,10 @@ On its own row, 10 below the filter chips, at full width.
 
 ```tree
 Label row   optional (off by default), Field label
-Field       39 high (Default) or 31 (Compact), padding 0/15, gap 10
+Field       39 high (Default): padding 0/16, gap 10
+            31 high (Compact): padding 0/10, gap 6
             background/input, 1 px border/default, radius 5
-  Icon      search, 19, icon/default
+  Icon      search, 19 (16 Compact), icon/default
   Text      Body; placeholder text/placeholder
   Clear     Filled and Focused only: cancel, 19 (16 Compact), icon/default
 ```
@@ -117,6 +118,7 @@ There's no Invalid or Inactive state.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and a 16 icon |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Search |

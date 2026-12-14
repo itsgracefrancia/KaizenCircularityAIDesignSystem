@@ -65,8 +65,8 @@ The field is 69 high by default. Make it taller for longer text.
 
 ```tree
 Label row     Field label, text/primary; a red * when required
-   5
-Field         69 high, padding 10/15; background/input, 1 px border/default, radius 5
+   6
+Field         69 high, padding 10/16; background/input, 1 px border/default, radius 5
   Value       Body, wraps; placeholder text/placeholder
   Resize grip two short lines at the bottom-right corner, border/default
 Message       optional, Body, text/secondary
@@ -112,6 +112,7 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Padding 10/16 (was 10/15); the label sits 6 above the field (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue; Error is now Invalid |

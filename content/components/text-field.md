@@ -83,7 +83,7 @@ For a field in a table, where the column names it.
 
 ## Icons
 
-Icons are Default size (19) in `icon/default`.
+Icons are Default size (19) in `icon/default`; Small (16) in a Compact field.
 
 ### Icon before
 
@@ -111,15 +111,15 @@ Icons are Default size (19) in `icon/default`.
 
 ```tree
 Label row   Field label, text/primary; a red * when required, 2 after it
-   5
-Field       39 high (Default) or 31 (Compact), padding 0/15, gap 10
-            background/input, 1 px border/default, radius 5
-            icons Default (19), icon/default; value Body
-   5
+   6
+Field       39 high (Default): padding 0/16, gap 10, icons Default (19)
+            31 high (Compact): padding 0/10, gap 6, icons Small (16)
+            background/input, 1 px border/default, radius 5; icons icon/default; value Body
+   6
 Message     Body, text/secondary; text/danger when Invalid
 ```
 
-The library's field is 280 wide; in a form it fills its column. With its label, a Default field is 63 high and a Compact one 55.
+The library's field is 280 wide; in a form it fills its column. With its label, a Default field is 64 high and a Compact one 56 on the tablet; 63 and 55 on the desktop.
 
 ## States
 
@@ -173,6 +173,7 @@ The library's field is 280 wide; in a form it fills its column. With its label, 
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | One field for the tablet and the desktop. Padding 0/16 (was 0/15), and Compact fields are smaller inside: padding 0/10, gap 6, icons 16. The label and the message sit 6 from the field (were 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: every state at both sizes, Inactive, labels, icons and messages, Properties and Accessibility |
 | 3 Dec 2026 | Renamed from Text Input: the Error state is now Invalid, and Size is now Compact |

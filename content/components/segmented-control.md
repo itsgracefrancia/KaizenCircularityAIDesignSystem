@@ -1,5 +1,5 @@
 ---
-lead: A choice of two or three options in one strip, such as a theme or a view.
+lead: A choice of a few options in one strip, such as a view, a theme or a zoom level.
 ---
 # Examples
 
@@ -15,12 +15,20 @@ lead: A choice of two or three options in one strip, such as a theme or a view.
 <span class="ds-segmented" role="radiogroup" aria-label="Theme"><span class="ds-segment is-selected" role="radio" aria-checked="true">System</span><span class="ds-segment" role="radio" aria-checked="false">Light</span><span class="ds-segment" role="radio" aria-checked="false">Dark</span></span>
 ```
 
-## One segment
+## More segments
 
-The library's one-segment variant is a building block. Don't ship a control with one option.
+As many segments as fit. {{decision:14 Dec 2026}}
 
-```example One segment
-<span class="ds-segmented"><span class="ds-segment is-selected">All</span></span>
+```example Five segments
+<span class="ds-segmented" role="radiogroup" aria-label="Zoom"><span class="ds-segment is-selected" role="radio" aria-checked="true">Day</span><span class="ds-segment" role="radio" aria-checked="false">Week</span><span class="ds-segment" role="radio" aria-checked="false">Month</span><span class="ds-segment" role="radio" aria-checked="false">Quarter</span><span class="ds-segment" role="radio" aria-checked="false">Year</span></span>
+```
+
+## Compact
+
+31 high, the Compact button's height. {{decision:14 Dec 2026}}
+
+```example Compact
+<span class="ds-segmented ds-segmented--compact" role="radiogroup" aria-label="View"><span class="ds-segment is-selected" role="radio" aria-checked="true">Day</span><span class="ds-segment" role="radio" aria-checked="false">Week</span><span class="ds-segment" role="radio" aria-checked="false">Month</span></span>
 ```
 
 ## With counts
@@ -50,8 +58,9 @@ Set the control to fill its container; the segments share the width.
 ## Anatomy
 
 ```tree
-Segmented control   hugs its segments; background/tab-strip, radius 8, padding 1, gap 2; 32 high
-  Segment           30 high, padding 4/10, gap 6, radius 7
+Segmented control   39 high (Default) or 31 (Compact): the button heights
+                    hugs its segments; background/tab-strip, radius 8, padding 1, gap 2
+  Segment           fills the height, 37 or 29; padding 4/10, gap 6, radius 7
 ```
 
 See [Segment](#/components/segment) for the segment's states.
@@ -60,13 +69,20 @@ See [Segment](#/components/segment) for the segment's states.
 
 | Property | Values |
 |---|---|
-| Segments | 1 (default), 2, 3. Set each nested Segment: Label, Selected, Show Badge, Icon |
+| Segments | 2 (default), 3, 4, 5. Set each nested Segment: Label, Selected, Show live dot, Show icon, Show badge |
+| Spacing | Default (default), Compact |
+| Width | Hug (default); Fill: the segments stretch to fill the width you set |
 
 # Usage
 
+:::decision 14 Dec 2026
+A segmented control takes as many segments as fit (it was two or three). Its heights are the buttons': Default 39 and Compact 31 (the tablet's was 32).
+:::
+
 ## Usage
 
-- Use a segmented control for two or three options that switch a view or a mode, and take effect at once.
+- Use a segmented control for a few options that switch a view or a mode, and take effect at once.
+- Give it the height of the buttons beside it: Default or Compact.
 - One segment is always selected.
 - Keep labels to one or two words, and about the same length.
 - For more options, or for a choice that's saved with a form, use a [Select](#/components/select) or [Radio cards](#/components/radio-card).
@@ -86,6 +102,7 @@ See [Segment](#/components/segment) for the segment's states.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | One segmented control for the tablet and the desktop: as many segments as fit (was 1 to 3), and Default 39 and Compact 31 high, the button heights (was 32). The library's one-segment building block is gone |
 | 14 Dec 2026 | Counts follow the Badge: SemiBold (they were Regular) |
 | 4 Dec 2026 | System uses `computer`, from the icon set (was `devices`) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |

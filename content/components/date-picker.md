@@ -1,5 +1,5 @@
 ---
-lead: A field for one date. Type it, or pick it from a one-month calendar.
+lead: A field for one date, typed or picked from a one-month calendar. It can also hold a week or a month.
 ---
 # Examples
 
@@ -15,6 +15,20 @@ A sample date in the placeholder colour.
 
 ```example Filled
 <span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+```
+
+## A week
+
+Picked from the calendar, a week reads in words. {{decision:14 Dec 2026}}
+
+```example A week
+<span class="ds-field"><span class="ds-field__label">Week</span><span class="ds-input"><span>Jan 11–17, 2027</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
+```
+
+## A month
+
+```example A month
+<span class="ds-field"><span class="ds-field__label">Month</span><span class="ds-input"><span>January 2027</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
 ```
 
 ## Focused
@@ -39,10 +53,10 @@ A 2 px red border and a message that says how to fix it.
 
 ## Open
 
-The calendar opens 5 below the field on the chosen date's month, or on today's. Picking a day sets the date and closes it.
+The calendar opens 6 below the field on the chosen date's month, or on today's. Picking a day sets the date and closes it.
 
 ```example Calendar open
-<div style="display:flex;flex-direction:column;gap:5px">
+<div style="display:flex;flex-direction:column;gap:6px">
 <span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input is-focused"><span>12/18/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
 <div class="ds-calendar">
   <div class="ds-calendar__head"><i class="i" data-i="chevron_left"></i><span>December 2026</span><i class="i" data-i="chevron_right"></i></div>
@@ -60,7 +74,7 @@ The calendar opens 5 below the field on the chosen date's month, or on today's. 
 
 ## Compact
 
-31 high, for tables. Every state works at this size.
+31 high, with padding 0/10, a 6 gap and a 16 icon. Every state works at this size.
 
 ```example Compact
 <span class="ds-field"><span class="ds-field__label">Due date</span><span class="ds-input ds-input--compact"><span class="ph">01/01/26</span><i class="i ds-input__after" data-i="calendar_month"></i></span></span>
@@ -79,10 +93,10 @@ A [Text field](#/components/text-field) with an icon after the value; its label,
 | Part | Value |
 |---|---|
 | Height | 39; Compact 31 |
-| Padding | 0/15, radius 5 |
-| Value | MM/DD/YY, `Body` |
+| Padding | 0/16, gap 10; Compact 0/10, gap 6. Radius 5 |
+| Value | MM/DD/YY; a week as Jan 11–17, 2027; a month as January 2027. `Body` |
 | Placeholder | A sample date, `text/placeholder` |
-| Icon after | `calendar_month`, Default 19, `icon/default` |
+| Icon after | `calendar_month`, Default 19 (Small 16 when Compact), `icon/default` |
 | States | Placeholder, Filled, Focused, Disabled, Invalid |
 
 ## Calendar
@@ -90,7 +104,7 @@ A [Text field](#/components/text-field) with an icon after the value; its label,
 | Part | Value |
 |---|---|
 | Container | `background/panel`, 1 px `border/default`, radius 5, `elevation/floating`, padding 15 |
-| Position | 5 below the field, with no scrim |
+| Position | 6 below the field, with no scrim |
 | Header | 31 high: previous month, the month and year in `Subheading`, next month |
 | Weekdays | Su to Sa, 20 high, `Label`, `text/tertiary` |
 | Day | 39 × 39, `Body` |
@@ -104,9 +118,15 @@ A [Text field](#/components/text-field) with an icon after the value; its label,
 |---|---|
 | State | Placeholder (default), Filled, Focused, Disabled, Invalid |
 | Spacing | Default (default), Compact |
-| Label, Value, Required, Message | From the [Text field](#/components/text-field) it's built on |
+| Label, Show label, Required | As in the [Text field](#/components/text-field) |
+| Value, Placeholder | “12/18/26” and “01/01/26” by default; a week or a month goes in Value |
+| Show message, Message | Off by default |
 
 # Usage
+
+:::decision 14 Dec 2026
+A Date picker can hold a week or a month, picked from the calendar. They read in words, since they aren't typed: Jan 11–17, 2027 and January 2027. One date stays MM/DD/YY.
+:::
 
 :::decision 4 Dec 2026
 Three pickers for dates and times: Date picker, Time picker and Date time picker. The Date picker opens one month; picking a day sets it and closes the calendar, so there's no footer.
@@ -116,6 +136,7 @@ Three pickers for dates and times: Date picker, Time picker and Date time picker
 
 - Use a Date picker for one date. For a date and a time, use the [Date time picker](#/components/date-time-picker); for a range, the [Date range picker](#/components/date-range-picker).
 - The date can be typed or picked. The calendar is a shortcut, not the only way in.
+- A week or a month is picked from the calendar, and the field shows it in words.
 - Disable days that can't be chosen, such as dates in the past for a due date.
 - Check a typed date when the field loses focus, and say how to fix it on the field.
 
@@ -127,7 +148,7 @@ Show dates as MM/DD/YY.
 :::dont
 <span class="ds-input" style="width:170px"><span>December 18th, 2026</span><i class="i ds-input__after" data-i="calendar_month"></i></span>
 ---
-Don't spell a date out in a field.
+Don't spell a single date out in a field.
 :::
 
 ## Accessibility
@@ -140,6 +161,7 @@ Don't spell a date out in a field.
 
 - The label names the date: Due date, Starts, Ends.
 - An error says how to fix it: “Enter a date as MM/DD/YY”.
+- A week reads Jan 11–17, 2027; a month, January 2027.
 - Dates follow [Copy and content](#/foundations/content).
 
 ## Related
@@ -154,6 +176,7 @@ Don't spell a date out in a field.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | A week or a month as the value, in words: Jan 11–17, 2027; January 2027. Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and a 16 icon. The calendar opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, every state at Compact, Properties and Accessibility |
 | 4 Dec 2026 | First version, with the one-month Calendar |

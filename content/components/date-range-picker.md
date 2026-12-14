@@ -73,7 +73,7 @@ Turn the preset off when only exact dates make sense.
 
 ## Preset menu
 
-Opens from the preset, 5 below the field. Each row has a short form and a name; Custom range opens the calendar.
+Opens from the preset, 6 below the field. Each row has a short form and a name; Custom range opens the calendar.
 
 ```example Preset menu
 <span class="ds-anchor">
@@ -131,9 +131,10 @@ Opens from the dates, or from Custom range. Tap a start day, then an end day; Ap
 
 ```tree
 Label row       Field label; a red * when required
-Field           39 high (Default) or 31 (Compact), padding 0/15, gap 10; 373 wide in the library
+Field           39 high (Default): padding 0/16, gap 10; 373 wide in the library
+                31 high (Compact): padding 0/10, gap 6
                 background/input, 1 px border/default, radius 5
-  Icon          calendar_month, 19
+  Icon          calendar_month, 19 (16 Compact)
   Preset        optional: the name and short form, Body; then expand_more
   Divider       1 px, full height, border/default
   Dates         start → end, Body (MM/DD/YY); then expand_more
@@ -144,7 +145,7 @@ Message         optional, Body, text/secondary
 
 | Part | Value |
 |---|---|
-| Menu | 280 wide, a [Dropdown menu](#/components/dropdown-menu) surface, 5 below the field |
+| Menu | 280 wide, a [Dropdown menu](#/components/dropdown-menu) surface, 6 below the field |
 | Groups | Recent: Last 7 days (7D), Last 30 days (30D), Last 90 days (90D). Calendar: Month to date (MTD), Quarter to date (QTD), Year to date (YTD), Last year to date (LYTD), Last year (LY). Then Custom range |
 | Row | A code and name item: the short form in a 56 column (`text/secondary`), the name; the current preset is selected |
 
@@ -196,6 +197,7 @@ The same as the [Select](#/components/select): Placeholder, Filled, Focused, Dis
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and 16 icons. The menu opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, the preset menu and the range calendar; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Date Range |

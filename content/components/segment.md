@@ -29,12 +29,22 @@ Raised, with a bold label.
 <span class="ds-segmented"><span class="ds-segment is-selected"><i class="i" data-i="light_mode"></i>Light</span><span class="ds-segment"><i class="i" data-i="dark_mode"></i>Dark</span></span>
 ```
 
+## With a live dot
+
+Marks the option that's live now, such as the current shift. {{decision:14 Dec 2026}}
+
+```example With a live dot
+<span class="ds-segmented"><span class="ds-segment is-selected"><span class="ds-segment__dot"></span>Day shift</span><span class="ds-segment">Night shift</span></span>
+```
+
 # Specs
 
 ## Anatomy
 
 ```tree
-Segment    30 high, padding 4/10, gap 6, radius 7
+Segment    fills its control's height, 37 (Default) or 29 (Compact)
+           padding 4/10, gap 6, radius 7
+  Live dot optional, 6, icon/success
   Icon     optional, 16, icon/default
   Label    Body, text/secondary; selected: Body strong, text/primary
   Badge    optional, Neutral
@@ -53,8 +63,9 @@ Segment    30 high, padding 4/10, gap 6, radius 7
 |---|---|
 | Selected | True (default), False |
 | Label | The option |
-| Show Badge | Off by default; set the count on the nested Badge |
-| Show Icon, Icon | Off by default |
+| Show live dot | Off by default |
+| Show icon, Icon | Off by default |
+| Show badge | Off by default; set the count on the nested Badge |
 
 # Usage
 
@@ -63,11 +74,14 @@ Segment    30 high, padding 4/10, gap 6, radius 7
 - Use segments only inside a [Segmented control](#/components/segmented-control).
 - Icons are optional. Use them on all the segments of a control or on none.
 - A count is a Neutral [Badge](#/components/badge).
+- A live dot marks the one option that's live now, such as the current shift.
 
 ## Accessibility
 
 - Each segment is a `role="radio"` in the control's radiogroup, named by its label.
 - An icon next to a label is decorative: hide it from screen readers.
+- The live dot isn't read out: add “live” to the segment's name, such as “Day shift, live”.
+- Known issue: the live dot is 2.2:1 on a selected segment in light mode, under the 3:1 that graphics need (5.5:1 in dark). The label carries the meaning.
 - See [Segmented control](#/components/segmented-control) for keyboard use and contrast.
 
 ## Related
@@ -78,6 +92,7 @@ Segment    30 high, padding 4/10, gap 6, radius 7
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | A live dot (Show live dot). The segment fills its control's height: 37 or 29 (was 30). Properties in sentence case: Show icon, Show badge |
 | 14 Dec 2026 | The count follows the Badge: SemiBold (it was Regular) |
 | 4 Dec 2026 | The icon example is Light and Dark, with `light_mode` and `dark_mode`: `list` and `map` aren't in the icon set |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
