@@ -8,15 +8,15 @@ lead: What this site is made of, how a component page is built, and what comes n
 |---|---|
 | Get started | Overview, Build a screen, Check before showing, Release phases, this page, Maintain this site |
 | Tokens | [All tokens](#/foundations/tokens): search, group chips, light and dark values, copy |
-| Colour | [Colour](#/foundations/colour): rules, roles, status tones, data and charts |
-| Typography | [Typography](#/foundations/typography): font, rules, 21 styles with samples |
-| Spacing and grid | [Spacing](#/foundations/spacing): the 5 · 10 · 15 · 20 rhythm. Grids are covered by [Page templates](#/patterns/page-templates) |
+| Colour | [Colour](#/foundations/colour): rules, groups, meanings and charts |
+| Typography | [Typography](#/foundations/typography): font, rules, 25 styles with tablet and desktop values |
+| Spacing and grid | [Spacing](#/foundations/spacing): one scale in steps of 2, nine spacing tokens and two control heights. Grids are covered by [Page templates](#/patterns/page-templates) |
 | Shape | [Shape and borders](#/foundations/shape), [Elevation](#/foundations/elevation) |
 | Icons, illustrations, logos | [Icons](#/foundations/icons): Google's Material Symbols; the [Logo](#/components/logo). Illustrations: not yet |
 | Motion | [Motion and interaction](#/foundations/motion) |
 | Accessibility | Planned |
 | Content | [Copy and content](#/foundations/content). Voice and tone, messages: planned |
-| Components | 48 components in 10 groups; tabs Examples, Specs, Usage, Changelog |
+| Components | 58 components in 10 groups; tabs Examples, Specs, Usage, Changelog |
 | Code library | Not needed yet: the system is documented for design first |
 | Patterns | [Patterns](#/patterns): the app shell, page templates, layout, data, overlays and flows |
 | Release phases | [Release phases](#/get-started/release-phases): Planned, Draft, In review, Ready; Caution, Deprecated |

@@ -131,7 +131,10 @@
   }
   function resolveSpace(v, depth = 0) {
     if (depth < 6 && isAlias(v)) {
-      const t = (S.tok.spacing.tokens || []).find((x) => x.name === aliasTarget(v));
+      const name = aliasTarget(v);
+      const m = name.match(/^space\/(\d+)$/);
+      if (m && (S.tok.spacing.scale || []).includes(+m[1])) return +m[1];
+      const t = (S.tok.spacing.tokens || []).find((x) => x.name === name);
       return t ? resolveSpace(t.value, depth + 1) : 0;
     }
     return parseFloat(v) || 0;
@@ -142,7 +145,10 @@
       L.push(`${cssVar(t.name)}:${cssValue(t.light)};`);
       D.push(`${cssVar(t.name)}:${cssValue(t.dark)};`);
     }));
+    (S.tok.spacing.scale || []).forEach((n) => L.push(`${cssVar('space/' + n)}:${n}px;`));
     (S.tok.spacing.tokens || []).forEach((t) => L.push(`${cssVar(t.name)}:${cssValue(t.value, 'px')};`));
+    (S.tok.spacing.sizes || []).forEach((t) => L.push(`${cssVar(t.name)}:${cssValue(t.value, 'px')};`));
+    (S.tok.radius.radii || []).forEach((r) => { if (r.name) L.push(`${cssVar(r.name)}:${cssValue(r.value, 'px')};`); });
     let st = $('#ds-tokens');
     if (!st) { st = document.createElement('style'); st.id = 'ds-tokens'; document.head.appendChild(st); }
     st.textContent = `:root{${L.join('')}}[data-theme="dark"]{${D.join('')}}`;
@@ -404,6 +410,8 @@
       case 'token-explorer': return tokenExplorer();
       case 'tokens': return tokenGroupTable(args.group);
       case 'spacing': return spacingTable();
+      case 'spacing-scale': return spacingScaleTable();
+      case 'sizes': return sizesTable();
       case 'type-styles': return typeTable();
       case 'radius': return radiusTable();
       case 'elevation': return elevationShow();
@@ -449,6 +457,14 @@
         + `<td><div class="space-bar" style="width:${px * 4}px" title="${px} px"></div></td><td>${inline(t.where)}</td></tr>`;
     }));
   }
+  function spacingScaleTable() {
+    return wrapTable(['Token', 'Value', 'Scale'], (S.tok.spacing.scale || []).map((n) => `<tr><td><span class="tok-name">space/${n}</span>${copyBtn('space/' + n)}</td>`
+      + `<td>${n}</td><td><div class="space-bar" style="width:${n * 4}px" title="${n} px"></div></td></tr>`));
+  }
+  function sizesTable() {
+    return wrapTable(['Token', 'Value', 'Where'], (S.tok.spacing.sizes || []).map((t) => `<tr><td><span class="tok-name">${esc(t.name)}</span>${copyBtn(t.name)}</td>`
+      + `<td>${esc(t.value)}</td><td>${inline(t.where)}</td></tr>`));
+  }
   const WEIGHT = { Regular: 400, Medium: 500, SemiBold: 600, Bold: 700 };
   // A style has one set of values, or one per platform (s.tablet, s.desktop); case and decoration are shared.
   const typeVals = (s, p) => (p && s[p]) || s;
@@ -470,7 +486,7 @@
       + `<td style="white-space:nowrap">${esc(typeSpec(s))}</td><td>${inline(s.use)}</td></tr>`));
   }
   function radiusTable() {
-    return wrapTable(['Radius', 'Shape', 'Where'], S.tok.radius.radii.map((r) => `<tr><td><strong>${esc(r.value)}</strong></td>`
+    return wrapTable(['Radius', 'Shape', 'Where'], S.tok.radius.radii.map((r) => `<tr><td>${r.name ? `<span class="tok-name">${esc(r.name)}</span>${copyBtn(r.name)} ` : ''}<strong>${esc(r.value)}</strong></td>`
       + `<td><div class="radius-demo" style="border-radius:${Math.min(+r.value, 22)}px"></div></td><td>${inline(r.where)}</td></tr>`));
   }
   const shadowCss = (e) => (e.colour ? `${e.x}px ${e.y}px ${e.blur}px var(${cssVar(e.colour)})` : 'none');

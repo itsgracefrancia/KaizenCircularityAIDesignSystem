@@ -1,25 +1,35 @@
 {
-  "platform": "Tablet",
+  "platform": "Tablet and desktop",
   "radii": [
     {
+      "name": "radius/default",
       "value": "5",
       "where": "Default: cards, tables, inputs, buttons, tags, badges, Chip, menus, dialogs, flags, tooltips, nav items, avatar, filter chips, skeleton shapes"
     },
     {
+      "name": "radius/pill",
       "value": "999",
-      "where": "Lozenges; progress tracks and the Progress bar"
+      "where": "Lozenges, toggles, progress tracks and the Progress bar"
     },
     {
+      "name": "radius/group",
       "value": "8",
       "where": "Progress tracker container; Segmented control strip"
     },
     {
+      "name": "radius/full-screen",
       "value": "15",
       "where": "Container of a Full-screen dialog"
     },
     {
+      "name": "radius/small",
       "value": "2",
-      "where": "Progress tracker bars; country flags"
+      "where": "Progress tracker bars; legend markers; country flags"
+    },
+    {
+      "name": "radius/swatch",
+      "value": "3",
+      "where": "Colour swatches in keys and legends"
     }
   ]
 }

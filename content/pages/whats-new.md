@@ -4,6 +4,9 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 14 Dec 2026
 
+- **Spacing in steps of 2.** One scale, 0 to 40 in steps of 2, for every padding and gap, inside parts too. Nine spacing tokens point to it: the page margin and the table column gap are now 16 (were 15), the icon-and-text gap 6 (was 5). Spacing inside components was outside the standard (14 Oct); it now follows the scale. [Spacing](#/foundations/spacing)
+- **Two control heights:** Default 39 and Compact 31. The tablet uses Default; the desktop uses Compact in panels, dialogs and tables. [Spacing](#/foundations/spacing)
+- **Named radii,** with the same values: default 5, pill 999, group 8, full-screen 15, small 2 and swatch 3. [Shape and borders](#/foundations/shape)
 - **One set of text styles for the tablet and the desktop.** 25 styles, named the desktop's way (Body, Body strong, Label caps, Heading, Title …), each with a tablet value and a desktop value for its size, line height, tracking and weight. One style per role, and the old names are listed on [Typography](#/foundations/typography). [Typography](#/foundations/typography)
 - **Field labels, read-only labels and badges are in sentence case,** as typed, on both platforms. [Typography](#/foundations/typography)
 - **One colour set for the tablet and the desktop.** Every colour token has a new name: what it colours, then what it means (`background/success-subtle`, `text/danger`, `icon/warning`, `border/information`). 121 tokens replace the tablet's 107, and the old names are listed on [All tokens](#/foundations/tokens). [Colour](#/foundations/colour)

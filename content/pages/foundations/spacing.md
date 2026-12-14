@@ -1,12 +1,17 @@
 ---
 title: Spacing
-lead: Layout spacing follows a 5 · 10 · 15 · 20 rhythm and uses nine spacing tokens.
+lead: Spacing comes from one scale in steps of 2. Nine spacing tokens name the layout values, and two heights size the controls.
 ---
 ## Rules
 
-- The rhythm is 5 · 10 · 15 · 20.
-- Use the tokens for layout spacing: screen margins, gutters, gaps between sections, columns, controls and cards.
-- Spacing inside components isn't part of the standard. {{decision:14 Oct 2026}}
+- Every padding and gap is a value on the spacing scale: 0 to 40 in steps of 2. {{decision:14 Dec 2026}}
+- Use the spacing tokens for layout: screen margins, gutters, gaps between sections, columns, controls and cards. Each token points to a scale value.
+- Inside parts, use scale values too. Odd values move to the nearest even one: 15 → 16, 5 → 6, 7.5 → 8, 9 → 10, 3 → 4. A 1 px inset beside a border stays. {{decision:14 Dec 2026}}
+- The tokens have the same values on the tablet and the desktop.
+
+:::caution Being updated
+Some component and pattern pages still show 15 and 5. Each page moves to the scale when its group is updated.
+:::
 
 ## Spacing tokens
 
@@ -14,4 +19,15 @@ lead: Layout spacing follows a 5 · 10 · 15 · 20 rhythm and uses nine spacing 
 
 ## Inside components
 
-On the tablet: control padding 10/15 (default size) and 6/10 (compact); table and menu rows 0/15; cards 10/15; dialog body 20.
+Control padding 10/16 (Default) and 6/10 (Compact); table and menu rows 0/16; cards 10/16; dialog body 20.
+
+## Spacing scale
+
+{{spacing-scale}}
+
+## Control heights
+
+- Two heights: Default 39 and Compact 31. {{decision:14 Dec 2026}}
+- The tablet uses Default. The desktop uses Compact in panels, dialogs and tables, and Default for page-level controls.
+
+{{sizes}}

@@ -12,6 +12,7 @@ lead: Four effect styles lift cards, menus, dialogs and sticky edges. Their shad
 | `elevation/sticky-edge` | The fixed first column of a wide table; the first drawer column |
 
 - Shadow colours are tokens.
+- The tablet and the desktop use the same styles.
 - No background blur. {{decision:9 Oct 2026}}
 
 ## Effect styles

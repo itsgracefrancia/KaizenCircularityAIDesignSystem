@@ -1,14 +1,15 @@
 ---
 title: Shape and borders
-lead: One corner radius for almost everything, full round for pills, and 1 px borders in the default border colour.
+lead: One corner radius for almost everything, full round for pills, and 1 px borders in the default border colour. The tablet and the desktop use the same radii.
 ---
 ## Corner radius
 
-- 5 by default: cards, tables, inputs, buttons, tags, badges, chips, menus, dialogs, flags, tooltips, nav items, avatars, filter chips, skeleton shapes.
-- Full round (999) for Lozenges, progress tracks and the Progress bar.
-- Other radii only where the platform's values list them.
+- `radius/default` (5): cards, tables, inputs, buttons, tags, badges, chips, menus, dialogs, flags, tooltips, nav items, avatars, filter chips, skeleton shapes.
+- `radius/pill` (999) for Lozenges, toggles, progress tracks and the Progress bar.
+- Other radii only where the table lists them. A corner 1 px inside a rounded container is 1 less, such as a segment inside the Segmented control (7).
+- Radii keep their values; the spacing scale's steps of 2 don't apply to corners. {{decision:14 Dec 2026}}
 
-:::platform Tablet values
+:::platform Tablet and desktop
 {{radius}}
 :::
 
