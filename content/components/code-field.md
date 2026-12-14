@@ -113,6 +113,7 @@ Message       optional, Body, text/secondary
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Digits take Key value, Medium on both platforms (they were Bold) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: examples of each length, state and digit state; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Code Input |

@@ -3,8 +3,7 @@
   "weights": [
     "Regular",
     "Medium",
-    "SemiBold",
-    "Bold"
+    "SemiBold"
   ],
   "lineHeight": "Fixed per style and platform",
   "platform": "Tablet and desktop",
@@ -43,7 +42,7 @@
     {
       "name": "Title",
       "tablet": {
-        "weight": "Bold",
+        "weight": "SemiBold",
         "size": 20,
         "lineHeight": 28
       },
@@ -73,7 +72,7 @@
     {
       "name": "Key value",
       "tablet": {
-        "weight": "Bold",
+        "weight": "Medium",
         "size": 20,
         "lineHeight": 28
       },
@@ -314,7 +313,7 @@
         "tracking": 6
       },
       "desktop": {
-        "weight": "Regular",
+        "weight": "Medium",
         "size": 12,
         "lineHeight": 14,
         "tracking": 6
@@ -326,10 +325,9 @@
     {
       "name": "Symbol",
       "tablet": {
-        "weight": "Medium",
+        "weight": "Regular",
         "size": 10,
-        "lineHeight": 14,
-        "tracking": 6
+        "lineHeight": 14
       },
       "desktop": {
         "weight": "Regular",
@@ -352,7 +350,7 @@
         "weight": "Regular",
         "size": 12,
         "lineHeight": 14,
-        "tracking": 6
+        "tracking": 4
       },
       "case": "upper",
       "use": "Tag labels",
@@ -367,19 +365,19 @@
         "tracking": 4
       },
       "desktop": {
-        "weight": "Regular",
+        "weight": "SemiBold",
         "size": 12,
         "lineHeight": 14,
-        "tracking": 6
+        "tracking": 4
       },
       "case": "upper",
       "use": "The time tag on a Timeline’s now line",
-      "sample": "10:15AM"
+      "sample": "10:15 AM"
     },
     {
       "name": "Badge",
       "tablet": {
-        "weight": "Regular",
+        "weight": "SemiBold",
         "size": 11,
         "lineHeight": 16
       },
@@ -394,7 +392,7 @@
     {
       "name": "Initials",
       "tablet": {
-        "weight": "Regular",
+        "weight": "SemiBold",
         "size": 16,
         "lineHeight": 23
       },

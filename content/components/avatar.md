@@ -88,5 +88,6 @@ Every variant: `background/avatar` fill, radius 5, initials centred.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Initials are SemiBold on both platforms (they were Regular on the tablet) |
 | 4 Dec 2026 | Full page: the three variants, the app bar and a table; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from PFP |

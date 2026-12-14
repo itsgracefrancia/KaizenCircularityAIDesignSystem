@@ -78,6 +78,7 @@ Segment    30 high, padding 4/10, gap 6, radius 7
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | The count follows the Badge: SemiBold (it was Regular) |
 | 4 Dec 2026 | The icon example is Light and Dark, with `light_mode` and `dark_mode`: `list` and `map` aren't in the icon set |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 4 Dec 2026 | The count is a nested Neutral Badge; the Badge text property was removed |

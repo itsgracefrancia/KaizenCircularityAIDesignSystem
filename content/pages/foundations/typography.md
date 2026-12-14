@@ -1,10 +1,10 @@
 ---
 title: Typography
-lead: One font family and one set of text styles for the tablet and the desktop. Each style has a tablet value and a desktop value.
+lead: One font family and one set of text styles for the tablet and the desktop. Each style has a tablet size and a desktop size.
 ---
 ## Rules
 
-- One set of text styles for every platform. Each style has a tablet value and a desktop value for its size, line height, tracking and weight; the screen's platform picks the value. {{decision:14 Dec 2026}}
+- One set of text styles for every platform. Only size differs: each style has a tablet size and a desktop size, each with its own line height, and the screen's platform picks it. Weight, letter spacing and case are the same on both. {{decision:14 Dec 2026}}
 - One style per role, even where two roles look the same on one platform. {{decision:14 Dec 2026}}
 - A style's case is the same on both platforms. Field labels, read-only labels and badges are in sentence case, as typed. {{decision:14 Dec 2026}}
 - **Type the words in sentence case** and let the style set upper case. Don't override case, weight or size on a styled text; pick the style that already has it.
@@ -14,7 +14,7 @@ lead: One font family and one set of text styles for the tablet and the desktop.
 ## Text styles
 
 :::platform Tablet and desktop
-**Source Sans 3** (Regular, Medium, SemiBold, Bold). Each value reads weight, size/line height in px, then case and tracking.
+**Source Sans 3** (Regular, Medium, SemiBold). Each value reads weight, size/line height in px, then case and letter spacing.
 :::
 
 {{type-styles}}

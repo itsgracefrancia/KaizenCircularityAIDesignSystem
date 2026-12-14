@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 14 Dec 2026
 
+- **Text styles differ by size only.** Weight and letter spacing are now the same on both platforms: Title is SemiBold, Key value Medium, Section title Medium, Symbol Regular with no letter spacing, Tag and Tag strong 4 %, Badge and Initials SemiBold. No style uses Bold. [Typography](#/foundations/typography)
 - **Sentence case everywhere,** page names and dialog titles included, on both platforms. This replaces the 3 Dec Title Case rule. [Copy and content](#/foundations/content)
 - **Dates: numbers in fields, words in text.** Pickers and typed values keep 02/23/25 and 02:30PM; tables, lists, stamps and charts read Fri Dec 4, Dec 4, 9:05 AM, 9:52 AM and 8AM. This replaces the 3 Dec date rule. [Copy and content](#/foundations/content)
 - **Spacing in steps of 2.** One scale, 0 to 40 in steps of 2, for every padding and gap, inside parts too. Nine spacing tokens point to it: the page margin and the table column gap are now 16 (were 15), the icon-and-text gap 6 (was 5). Spacing inside components was outside the standard (14 Oct); it now follows the scale. [Spacing](#/foundations/spacing)

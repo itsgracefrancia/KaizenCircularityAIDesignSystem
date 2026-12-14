@@ -109,5 +109,6 @@ KPI graph      388 × 297 in the library (fills its column; Stacked bar hugs its
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | The value takes Key value, Medium on both platforms (it was Bold) |
 | 4 Dec 2026 | Full page: an example of each type with invented data; specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue |

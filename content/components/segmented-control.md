@@ -86,6 +86,7 @@ See [Segment](#/components/segment) for the segment's states.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Counts follow the Badge: SemiBold (they were Regular) |
 | 4 Dec 2026 | System uses `computer`, from the icon set (was `devices`) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 4 Dec 2026 | The count is a Neutral Badge |
