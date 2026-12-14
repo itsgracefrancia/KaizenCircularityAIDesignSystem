@@ -61,8 +61,8 @@ A chip opens its options in a [Dropdown menu](#/components/dropdown-menu): Check
 | Size | 33 high; hugs its content |
 | Padding | 6/9; gap 5 |
 | Radius | 5 |
-| Idle | `background/input`, 1 px `border/default`; label `Body`, `text/secondary`; `expand_more` (Default 19, `icon/default`) |
-| Active | `background/accent-subtle`, no border; label `Body strong`, `text/information`; the value as an active Tag; `expand_more` in `text/information`; `close_small` (Default 19, `icon/default`) to clear it |
+| Idle | `background/input`, 1 px `border/default`; label `Body`, `text/secondary`; `expand_more` (Small 16, `icon/default`) |
+| Active | `background/accent-subtle`, no border; label `Body strong`, `text/information`; the value as an active Tag; `expand_more` in `text/information`; `close_small` (Small 16, `icon/default`) to clear it |
 
 ## Properties
 
@@ -97,4 +97,5 @@ A chip opens its options in a [Dropdown menu](#/components/dropdown-menu): Check
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Icons are Small 16 (they were Default 19), like every icon inside a lozenge or chip |
 | 4 Dec 2026 | First version: Idle and Active. On an active chip, `close_small` is `icon/default` |

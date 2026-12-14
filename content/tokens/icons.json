@@ -1,17 +1,17 @@
 {
   "set": "Material Symbols (Outlined)",
-  "platform": "Tablet",
+  "platform": "Tablet and desktop",
   "fill": "icon/default",
   "sizes": [
     {
       "name": "Small",
       "px": 16,
-      "use": "Icon-only buttons and section message close buttons"
+      "use": "Icon-only buttons, section message close buttons, the chevron in a country prefix, and every icon inside a lozenge or chip"
     },
     {
       "name": "Default",
       "px": 19,
-      "use": "Rows, nav items, filter chips and inputs"
+      "use": "Rows, nav items and inputs"
     },
     {
       "name": "Large",
@@ -42,7 +42,11 @@
     },
     {
       "icon": "drag_handle",
-      "meaning": "Reorders a list row (with `do_not_disturb_on` to remove it)"
+      "meaning": "Reorders a list row up or down (with `do_not_disturb_on` to remove it)"
+    },
+    {
+      "icon": "drag_indicator",
+      "meaning": "Picks up a card to move it anywhere"
     },
     {
       "icon": "do_not_disturb_on",
@@ -55,6 +59,22 @@
     {
       "icon": "auto_awesome",
       "meaning": "A value the AI suggests"
+    },
+    {
+      "icon": "grid_view",
+      "meaning": "An overview page, in the navigation"
+    },
+    {
+      "icon": "history",
+      "meaning": "A history page, in the navigation"
+    },
+    {
+      "icon": "call_split",
+      "meaning": "Splits an item into parts"
+    },
+    {
+      "icon": "upload_file",
+      "meaning": "Uploads a file"
     }
   ],
   "icons": [
@@ -87,9 +107,12 @@
     "edit",
     "delete_forever",
     "content_copy",
+    "call_split",
     "download",
+    "upload_file",
     "open_in_new",
     "drag_handle",
+    "drag_indicator",
     "search",
     "tune",
     "discover_tune",
@@ -111,6 +134,8 @@
     "account_box",
     "groups",
     "house",
+    "grid_view",
+    "history",
     "settings",
     "square_foot",
     "computer",

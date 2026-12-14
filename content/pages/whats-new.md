@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 14 Dec 2026
 
+- **Icons: one set for the tablet and the desktop.** Five icons join it: `grid_view`, `history`, `drag_indicator`, `call_split` and `upload_file`. `drag_indicator` picks up a card to move it anywhere; `drag_handle` still reorders a list row up or down. Every icon inside a lozenge or chip is Small 16, so the Filter chip's icons are 16 (they were 19). [Icons](#/foundations/icons)
 - **Text styles differ by size only.** Weight and letter spacing are now the same on both platforms: Title is SemiBold, Key value Medium, Section title Medium, Symbol Regular with no letter spacing, Tag and Tag strong 4 %, Badge and Initials SemiBold. No style uses Bold. [Typography](#/foundations/typography)
 - **Sentence case everywhere,** page names and dialog titles included, on both platforms. This replaces the 3 Dec Title Case rule. [Copy and content](#/foundations/content)
 - **Dates: numbers in fields, words in text.** Pickers and typed values keep 02/23/25 and 02:30PM; tables, lists, stamps and charts read Fri Dec 4, Dec 4, 9:05 AM, 9:52 AM and 8AM. This replaces the 3 Dec date rule. [Copy and content](#/foundations/content)

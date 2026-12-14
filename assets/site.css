@@ -479,7 +479,7 @@ body.no-symbols .font-warning { display: flex; }
 
 /* Filter chips */
 .ds-chip { display: inline-flex; align-items: center; gap: 5px; height: 33px; padding: 6px 9px; border-radius: 5px; background: var(--background-input); border: 1px solid var(--border-default); font: 400 12px/1 var(--font); color: var(--text-secondary); white-space: nowrap; cursor: pointer; }
-.ds-chip svg.i { font-size: 19px; color: var(--icon-default); }
+.ds-chip svg.i { font-size: 16px; color: var(--icon-default); }
 .ds-chip.is-active { background: var(--background-accent-subtle); border-color: transparent; color: var(--text-information); font-weight: 600; }
 .ds-chip.is-active svg.i { color: var(--text-information); }
 .ds-filterbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; width: 100%; flex-wrap: wrap; }
