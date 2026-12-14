@@ -9,7 +9,7 @@ lead: What this site is made of, how a component page is built, and what comes n
 | Get started | Overview, Build a screen, Check before showing, Release phases, this page, Maintain this site |
 | Tokens | [All tokens](#/foundations/tokens): search, group chips, light and dark values, copy |
 | Colour | [Colour](#/foundations/colour): rules, groups, meanings and charts |
-| Typography | [Typography](#/foundations/typography): font, rules, 25 styles with tablet and desktop values |
+| Typography | [Typography](#/foundations/typography): font, rules, 28 styles with tablet and desktop values |
 | Spacing and grid | [Spacing](#/foundations/spacing): one scale in steps of 2, nine spacing tokens and two control heights. Grids are covered by [Page templates](#/patterns/page-templates) |
 | Shape | [Shape and borders](#/foundations/shape), [Elevation](#/foundations/elevation) |
 | Icons, illustrations, logos | [Icons](#/foundations/icons): Google's Material Symbols; the [Logo](#/components/logo). Illustrations: not yet |

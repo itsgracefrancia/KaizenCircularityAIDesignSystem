@@ -7,6 +7,7 @@ lead: One font family and one set of text styles for the tablet and the desktop.
 - One set of text styles for every platform. Only size differs: each style has a tablet size and a desktop size, each with its own line height, and the screen's platform picks it. Weight, letter spacing and case are the same on both. {{decision:14 Dec 2026}}
 - One style per role, even where two roles look the same on one platform. {{decision:14 Dec 2026}}
 - A style's case is the same on both platforms. Field labels, read-only labels and badges are in sentence case, as typed. {{decision:14 Dec 2026}}
+- TV boards have three styles of their own: TV label, TV value and TV hero. They are only for TV boards and have the same size on every platform. {{decision:14 Dec 2026}}
 - **Type the words in sentence case** and let the style set upper case. Don't override case, weight or size on a styled text; pick the style that already has it.
 - A label on an input uses Field label; section and group headers use Section title. {{decision:13 Oct 2026}}
 - Line heights are fixed. On the tablet they are the heights the font's default line height gave (12 → 17, 13 → 19, 16 → 23), so tablet layouts don't move.

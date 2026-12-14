@@ -403,6 +403,51 @@
       },
       "use": "Avatar initials",
       "sample": "AB"
+    },
+    {
+      "name": "TV label",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 32,
+        "lineHeight": 40
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 32,
+        "lineHeight": 40
+      },
+      "use": "TV boards: labels, column headers and secondary facts, readable from about 3 m on a 55” TV",
+      "sample": "Arrivals"
+    },
+    {
+      "name": "TV value",
+      "tablet": {
+        "weight": "Medium",
+        "size": 64,
+        "lineHeight": 72
+      },
+      "desktop": {
+        "weight": "Medium",
+        "size": 64,
+        "lineHeight": 72
+      },
+      "use": "TV boards: the values people look for, readable from about 6 m on a 55” TV",
+      "sample": "12"
+    },
+    {
+      "name": "TV hero",
+      "tablet": {
+        "weight": "Medium",
+        "size": 128,
+        "lineHeight": 136
+      },
+      "desktop": {
+        "weight": "Medium",
+        "size": 128,
+        "lineHeight": 136
+      },
+      "use": "TV boards: the one value a screen leads with",
+      "sample": "7"
     }
   ]
 }
