@@ -80,6 +80,17 @@
       "name": "size/control-compact",
       "value": "31",
       "where": "Compact control height. The desktop uses it in panels, dialogs and tables"
+    },
+    {
+      "name": "size/lozenge",
+      "value": "19",
+      "desktop": "22",
+      "where": "Lozenge height"
+    },
+    {
+      "name": "size/lozenge-large",
+      "value": "26",
+      "where": "Large lozenge height, on both platforms"
     }
   ]
 }

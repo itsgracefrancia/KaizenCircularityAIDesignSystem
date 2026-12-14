@@ -171,13 +171,13 @@
     },
     {
       "slug": "tag", "name": "Tag", "group": "Labels", "status": "draft", "doc": "components/tag.md",
-      "variants": "Active False / True. Properties: Label.",
+      "variants": "Active False / True. Properties: Label. 20 high on the tablet, 18 on the desktop.",
       "use": "A code or category, upper case and grey. Active Tags show filter values and counts.",
-      "thumb": "<span class=\"ds-tags\"><span class=\"ds-tag\">Admin</span><span class=\"ds-tag\">Viewer</span><span class=\"ds-tag ds-tag--active\">2</span></span>"
+      "thumb": "<span class=\"ds-tags\"><span class=\"ds-tag\">Admin</span><span class=\"ds-tag\">Manager</span><span class=\"ds-tag\">Viewer</span></span>"
     },
     {
       "slug": "lozenge", "name": "Lozenge", "group": "Labels", "status": "draft", "doc": "components/lozenge.md",
-      "variants": "Appearance Success / Information / Warning / Danger / Neutral. Properties: Show LED.",
+      "variants": "Appearance Information / Success / Warning / Danger / Neutral, a bold for each tone, Category and AI × Size Default (19 tablet, 22 desktop) / Large (26) × Show LED. Properties: Label, Icon after, Icon.",
       "use": "A state, as a pill with a dot.",
       "thumb": "<span class=\"ds-lozenge ds-lozenge--success\">Complete</span><span class=\"ds-lozenge ds-lozenge--warning\">Warning</span>"
     },
@@ -285,8 +285,8 @@
     },
     {
       "slug": "badge", "name": "Badge", "group": "Status indicators", "status": "draft", "doc": "components/badge.md",
-      "variants": "Appearance Neutral / Information / Success / Warning / Danger, and bold Information / Success / Warning / Danger. Property: Value. 20 high, radius 5.",
-      "use": "A count or a short number, next to the thing it counts.",
+      "variants": "Appearance Neutral / Information / Success / Warning / Danger, and bold Information / Success / Warning / Danger. Property: Value. 20 high on the tablet, 22 on the desktop; radius 5.",
+      "use": "A count or a short value, next to what it describes.",
       "thumb": "<span class=\"ds-badge\">8</span> <span class=\"ds-badge ds-badge--information-bold\">12</span> <span class=\"ds-badge ds-badge--danger\">3</span>"
     },
     {

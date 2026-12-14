@@ -468,7 +468,7 @@
   }
   function sizesTable() {
     return wrapTable(['Token', 'Value', 'Where'], (S.tok.spacing.sizes || []).map((t) => `<tr><td><span class="tok-name">${esc(t.name)}</span>${copyBtn(t.name)}</td>`
-      + `<td>${esc(t.value)}</td><td>${inline(t.where)}</td></tr>`));
+      + `<td>${t.desktop ? `${esc(t.value)} tablet · ${esc(t.desktop)} desktop` : esc(t.value)}</td><td>${inline(t.where)}</td></tr>`));
   }
   const WEIGHT = { Regular: 400, Medium: 500, SemiBold: 600, Bold: 700 };
   // A style has one set of values, or one per platform (s.tablet, s.desktop); case and decoration are shared.

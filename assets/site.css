@@ -402,8 +402,8 @@ body.no-symbols .font-warning { display: flex; }
   background: var(--background-chip); color: var(--text-primary);
   font: 400 11px/1 var(--font); text-transform: uppercase; letter-spacing: .04em; white-space: nowrap;
 }
-.ds-tag--active { background: var(--background-accent-soft); color: var(--text-information); }
-.ds-tags { display: inline-flex; gap: 5px; flex-wrap: wrap; }
+.ds-tag--active { background: var(--background-input); color: var(--text-information); }
+.ds-tags { display: inline-flex; gap: 6px; flex-wrap: wrap; }
 
 /* Lozenge */
 .ds-lozenge {
@@ -420,6 +420,18 @@ body.no-symbols .font-warning { display: flex; }
 .ds-lozenge--fill { display: flex; width: 100%; justify-content: center; }
 .ds-lozenge--warning { --st-mark: var(--icon-warning); --st-text: var(--text-warning); --st-surface: var(--background-warning-subtle); --st-border: var(--border-warning); }
 .ds-lozenge--danger { --st-mark: var(--icon-danger); --st-text: var(--text-danger); --st-surface: var(--background-danger-subtle); --st-border: var(--border-danger); }
+/* Bold: a solid fill, the dot in the label colour, no border. */
+.ds-lozenge--information-bold { --st-mark: var(--text-on-bold); --st-text: var(--text-on-bold); --st-surface: var(--background-information-bold); --st-border: transparent; }
+.ds-lozenge--success-bold { --st-mark: var(--text-inverse); --st-text: var(--text-inverse); --st-surface: var(--background-success-bold); --st-border: transparent; }
+.ds-lozenge--warning-bold { --st-mark: var(--text-inverse); --st-text: var(--text-inverse); --st-surface: var(--background-warning-bold); --st-border: transparent; }
+.ds-lozenge--danger-bold { --st-mark: var(--text-on-bold); --st-text: var(--text-on-bold); --st-surface: var(--background-danger-bold); --st-border: transparent; }
+/* Category: Neutral with a category colour on the dot; set --st-mark to another chart/category token. */
+.ds-lozenge--category { --st-mark: var(--chart-category-1); }
+.ds-lozenge--ai { --st-mark: var(--icon-ai); --st-text: var(--text-ai); --st-surface: var(--background-ai-subtle); --st-border: var(--border-ai); }
+.ds-lozenge--large { height: 26px; padding: 0 12px 0 10px; gap: 8px; font: 500 16px/1 var(--font); }
+.ds-lozenge--large::before { width: 8px; height: 8px; }
+.ds-lozenge--large.ds-lozenge--no-led { padding: 0 12px; }
+.ds-lozenge > svg.i { flex: none; font-size: 16px; color: var(--st-text); }
 
 /* Section message */
 .ds-section-message {

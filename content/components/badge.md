@@ -1,5 +1,5 @@
 ---
-lead: A count or a short number, next to the thing it counts.
+lead: A count or a short value, next to what it describes.
 ---
 # Examples
 
@@ -67,6 +67,15 @@ Counts that need attention, such as unread items.
 <span class="ds-badge ds-badge--danger-bold">99+</span>
 ```
 
+## Short value
+
+A badge can hold a short value, such as a time. {{decision:14 Dec 2026}}
+
+```example Short value
+<span class="ds-badge ds-badge--information-bold">Due 9:05 AM</span>
+<span class="ds-badge">Due 9:05 AM</span>
+```
+
 ## In a segment
 
 ```example Segment count
@@ -77,11 +86,11 @@ Counts that need attention, such as unread items.
 
 | Part | Value |
 |---|---|
-| Height | 20 |
+| Height | 20 on the tablet, 22 on the desktop (it follows the Badge style) |
 | Padding | 2/6 |
 | Radius | 5 |
 | Text | `Badge` |
-| Value | Numbers only: an optional + or − before, d, K or M after. Over 99 shows 99+ |
+| Value | A number (an optional + or − before; d, K or M after; over 99 shows 99+) or a short value, such as a time |
 
 ## Colours
 
@@ -102,7 +111,7 @@ Counts that need attention, such as unread items.
 | Property | Values |
 |---|---|
 | Appearance | Neutral (default), Information, Success, Warning, Danger, Information bold, Success bold, Warning bold, Danger bold |
-| Value | "8" by default; numbers only |
+| Value | "8" by default; a number or a short value |
 
 # Usage
 
@@ -115,6 +124,7 @@ Badge has five appearances (Neutral, Information, Success, Warning, Danger) and 
 - Neutral by default. Colour a badge only when its number means something: green for a gain, red for a loss or for errors.
 - Bold only for counts that need attention, such as unread items. One bold badge per area.
 - Put the badge right after its label, 6 apart.
+- A badge can hold a short value, such as a time (“Due 9:05 AM”).
 - A state is a [Lozenge](#/components/lozenge); a code or category is a [Tag](#/components/tag).
 
 :::do
@@ -125,7 +135,7 @@ Use a badge for a count.
 :::dont
 <span class="ds-segment-demo">Report <span class="ds-badge ds-badge--information-bold">New</span></span>
 ---
-Don't put words in a badge: a state is a Lozenge.
+Don't put a state in a badge: a state is a Lozenge.
 :::
 
 ## Accessibility
@@ -135,7 +145,7 @@ Don't put words in a badge: a state is a Lozenge.
 
 ## Content guidelines
 
-- Numbers only. Shorten large numbers: 1.2K, 3M.
+- A number or a short value. Shorten large numbers: 1.2K, 3M.
 - Over 99, show 99+.
 
 ## Related
@@ -148,6 +158,7 @@ Don't put words in a badge: a state is a Lozenge.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | A badge can hold a short value, such as a time (it was numbers only). It's 20 high on the tablet and 22 on the desktop |
 | 14 Dec 2026 | The value is SemiBold on both platforms (it was Regular on the tablet) |
 | 14 Dec 2026 | The value takes the Badge text style, with no extra tracking |
 | 14 Dec 2026 | Colours follow the merged colour set: Warning and Danger meet 4.5:1, Warning bold fills with the darker `text/warning`, and Danger bold with `background/danger-bold`, #e0202a in both modes (4.8:1) |

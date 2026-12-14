@@ -25,9 +25,10 @@ Control padding 10/16 (Default) and 6/10 (Compact); table and menu rows 0/16; ca
 
 {{spacing-scale}}
 
-## Control heights
+## Heights
 
-- Two heights: Default 39 and Compact 31. {{decision:14 Dec 2026}}
+- Two control heights: Default 39 and Compact 31. {{decision:14 Dec 2026}}
 - The tablet uses Default. The desktop uses Compact in panels, dialogs and tables, and Default for page-level controls.
+- Lozenges have their own heights: 19 on the tablet and 22 on the desktop, and 26 for Large on both. {{decision:14 Dec 2026}}
 
 {{sizes}}

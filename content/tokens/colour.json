@@ -55,7 +55,7 @@
           "name": "background/input",
           "light": "#ffffff",
           "dark": "#282828",
-          "use": "Inputs, selects, search fields, idle filter chips, Context selector"
+          "use": "Inputs, selects, search fields, idle filter chips, Context selector, the active Tag"
         },
         {
           "name": "background/chip",
@@ -258,7 +258,7 @@
           "name": "background/accent-soft",
           "light": "#9aceff a0.71",
           "dark": "#0091ff a0.3",
-          "use": "The active Tag"
+          "use": "No component uses it: the active Tag moved to `background/input` on 14 Dec 2026"
         },
         {
           "name": "background/track",
@@ -360,7 +360,7 @@
           "name": "text/information",
           "light": "#005fb2",
           "dark": "#64b4ff",
-          "use": "Information text; text on accent tints (active filter label, active Tag)"
+          "use": "Information text; text on accent tints (the active filter label); the active Tag"
         },
         {
           "name": "text/low",
