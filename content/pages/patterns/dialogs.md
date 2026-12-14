@@ -16,7 +16,7 @@ In all three: the close button at the far right of the header; Cancel at the lef
 
 ```example Default dialog {block}
 <div class="ds-modal ds-modal--md">
-  <div class="ds-modal__head"><span>Add User</span><button class="ds-btn ds-btn--icon" aria-label="Close"><i class="i" data-i="close"></i></button></div>
+  <div class="ds-modal__head"><span>Add user</span><button class="ds-btn ds-btn--icon" aria-label="Close"><i class="i" data-i="close"></i></button></div>
   <div class="ds-modal__body">
     <label class="ds-field" style="width:100%"><span class="ds-field__label">Email <b>*</b></span><span class="ds-input"><span class="ph">[Placeholder]</span></span></label>
   </div>

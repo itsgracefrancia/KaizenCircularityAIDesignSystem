@@ -4,12 +4,11 @@ lead: The rules for case, unwritten copy, placeholder values, units and dates, a
 ---
 ## Case
 
-- **Title Case** for page names (drawer items, the app-bar title, side nav items) and every dialog title: Add User, Set Up Authentication App, Change Email. Minor words such as to, of and and stay lower case.
-- **Sentence case** for everything else: buttons, field labels, menu rows, progress tracker steps, table text, messages. For example: Clear all, Generate new, Save changes.
+- **Sentence case** for everything: page names (drawer items, the app-bar title, side nav items), dialog titles, buttons, field labels, menu rows, progress tracker steps, table text and messages. For example: Account settings, Add user, Change email, Clear all, Save changes.
 - Proper names, report names and file names keep their own case. Upper case comes only from the text style.
 
-:::decision 3 Dec 2026
-Title Case for page names and dialog titles; sentence case for everything else.
+:::decision 14 Dec 2026
+Sentence case everywhere, on the tablet and the desktop. This replaces the 3 Dec 2026 rule of Title Case for page names and dialog titles.
 :::
 
 :::do
@@ -39,14 +38,22 @@ Placeholders keep the format and width of the real value: `XX.X`, `X.XX`, `XX%`,
 
 ## Dates and times
 
-| What | Format |
-|---|---|
-| A date and time | `02/23/25 at 02:30PM` |
-| A date alone | `02/23/25` |
-| A time alone | `02:30PM` |
-| Exceptions | The app-bar clock keeps its own format; month labels in charts and month columns read Feb ’25 (with a right single quote) |
+Numbers in fields; words in text. {{decision:14 Dec 2026}}
 
-Component defaults follow the rule too. {{decision:3 Dec 2026}}
+| What | In a field (pickers and typed values) | In text (tables, lists, stamps, charts) |
+|---|---|---|
+| A date | `02/23/25` | Fri Dec 4 |
+| A date and time | A date field and a time field | Dec 4, 9:05 AM |
+| A time | `02:30PM` | 9:52 AM |
+| A date range | `11/09/26` → `12/01/26` | Jan 11–17, 2027 |
+| Hours on a chart axis | — | 8AM |
+
+- Months in charts and month columns read Feb ’25 (with a right single quote).
+- The app-bar clock keeps its own format.
+
+:::caution Being updated
+Some component and pattern pages still show field dates, such as 02/23/25, in tables and text. Each page moves when its group is updated.
+:::
 
 ## Sample data
 

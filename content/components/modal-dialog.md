@@ -150,7 +150,7 @@ Loading        hugs its content, centred; padding 35/40, gap 15
 | Property | Values |
 |---|---|
 | Type | Small (default), Medium, Large, X-large, Full-screen, Loading |
-| Title | The dialog's title, in Title Case |
+| Title | The dialog's title, in sentence case |
 | Show close | True (default), False |
 | Show footer | True (default), False |
 
@@ -205,4 +205,5 @@ Don't confirm a finished action with a dialog: show a Flag.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | The title is in sentence case (it was Title Case) |
 | 4 Dec 2026 | First version: Small, Medium, Large and X-large, Full-screen and Loading |

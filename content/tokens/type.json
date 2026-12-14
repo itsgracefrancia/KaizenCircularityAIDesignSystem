@@ -98,7 +98,7 @@
         "lineHeight": 20
       },
       "use": "App-bar Chip and Context selector; dialog titles; Empty state titles; KPI tile value; Loading title",
-      "sample": "Add User"
+      "sample": "Add user"
     },
     {
       "name": "Subheading",
