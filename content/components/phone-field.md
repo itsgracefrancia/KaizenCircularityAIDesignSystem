@@ -91,8 +91,8 @@ Opens 5 below the field. The current country has a check; the others keep its sp
 ```tree
 Label row         label/default; a red * when required
 Field             39 high (Default) or 31 (Compact), padding 0/15/0/0, gap 15
-                  surface/input, 1 px border/default, radius 5
-  Country prefix  padding 0/10/0/12, gap 6; surface/input-unit, a 1 px border/default at the right
+                  background/input, 1 px border/default, radius 5
+  Country prefix  padding 0/10/0/12, gap 6; background/chip, a 1 px border/default at the right
     Flag          20 × 14, radius 2
     Dial code     body/default, text/primary
     Chevron       expand_more, 16
@@ -107,14 +107,14 @@ Message           optional, body/default, text/secondary
 |---|---|
 | Menu | 280 wide; a [Dropdown menu](#/components/dropdown-menu) surface, 5 below the field |
 | Row | 38 high, padding 0/15, gap 10: flag, name (`body/default`), dial code (`text/secondary`), check |
-| Hover | `surface/menu-hover` |
-| Selected | `surface/menu-selected`, name in `body/strong`, a check. Other rows keep the check's space |
+| Hover | `background/hover` |
+| Selected | `background/menu-selected`, name in `body/strong`, a check. Other rows keep the check's space |
 
 Countries: United States +1 (default), Canada +1, Mexico +52, United Kingdom +44.
 
 ## States
 
-The same as the [Text field](#/components/text-field): Placeholder, Filled, Focused, Disabled, Invalid and Inactive. When Inactive, the prefix turns `surface/disabled-row` with a `border/subtle` edge.
+The same as the [Text field](#/components/text-field): Placeholder, Filled, Focused, Disabled, Invalid and Inactive. When Inactive, the prefix turns `background/disabled-row` with a `border/subtle` edge.
 
 ## Properties
 

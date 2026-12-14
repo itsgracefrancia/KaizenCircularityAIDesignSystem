@@ -31,12 +31,12 @@ In all three: the close button at the far right of the header; Cancel at the lef
 ```tree
 Scrim          1194 × 834, black 50 %, pad 5, centres the dialog
 Dialog         Small 400, Medium 600, Large 800 or X-large 968 wide (today's 504-wide dialogs move to 600)
-               V, surface/overlay-form, 1 px border/default, r5, elevation/dialog
+               V, background/panel, 1 px border/default, r5, elevation/dialog
                hugs its height: as tall as its form
-├ Header       70 high, pad 20/20/10/20, surface/header, bottom 1 px border/default
+├ Header       70 high, pad 20/20/10/20, background/panel, bottom 1 px border/default
 │              title heading/h2 · close (Default, icon only) at the right
 ├ Body         pad 20, gap 20, hugs: the form
-└ Footer       70 high, pad 10/20/20/20, surface/footer, top 1 px border/default, space-between
+└ Footer       70 high, pad 10/20/20/20, background/footer, top 1 px border/default, space-between
                Cancel (Default) · primary (hugs its label: "Save")
 ```
 
@@ -44,7 +44,7 @@ Dialog         Small 400, Medium 600, Large 800 or X-large 968 wide (today's 504
 
 ```tree
 Scrim          1194 × 834, pad 5 (keeps a 5 px margin on every side)
-Container      1184 × 824, surface/page, 1 px border/default, r15
+Container      1184 × 824, background/page, 1 px border/default, r15
 ├ Header       the app-bar layout: 69 high, pad 20/0/10/0, inner pad 0/15
 │              title heading/h2 · actions at the right: [Danger "Delete" with icon on Edit] · close
 ├ Body         pad 10/20/20/20, sections 20 apart
@@ -55,7 +55,7 @@ Container      1184 × 824, surface/page, 1 px border/default, r15
 ### Loading
 
 ```tree
-Dialog  centred, hugs (≈264), V, pad 35/40, gap 15, surface/overlay, 1 px border/default, r5, elevation/dialog
-        spinner 61 (track 3 px border/default, arc 3 px accent/primary)
+Dialog  centred, hugs (≈264), V, pad 35/40, gap 15, background/panel, 1 px border/default, r5, elevation/dialog
+        spinner 61 (track 3 px border/default, arc 3 px border/accent)
         title heading/h2 · message body/default text/secondary · context lines body/default text/secondary
 ```

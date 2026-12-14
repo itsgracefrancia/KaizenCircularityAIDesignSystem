@@ -53,10 +53,10 @@ Section message  padding 10/15, gap 5, radius 5
 
 | Appearance | Label | Fill | Border |
 |---|---|---|---|
-| Warning | `status/warning-text` | `status/warning-surface` | `status/warning-border` |
-| Error | `text/destructive` | `status/error-surface` | `status/error-border` |
-| Success | `status/complete-text` | `status/complete-surface` | `status/complete-border` |
-| Information | `accent/primary-deep` | `status/info-surface` | `status/info-border` |
+| Warning | `text/warning` | `background/warning-subtle` | `border/warning` |
+| Error | `text/danger` | `background/danger-subtle` | `border/danger` |
+| Success | `text/success` | `background/success-subtle` | `border/success` |
+| Information | `text/information` | `background/information-subtle` | `border/information` |
 
 ## Properties
 
@@ -78,7 +78,7 @@ Section message  padding 10/15, gap 5, radius 5
 
 - **Screen reader:** the label says what kind of message it is, so it doesn't rely on colour. A message that appears after something happens goes in a live region: `role="status"`, or `role="alert"` for an error. Name the close button, such as "Dismiss".
 - **Keyboard:** the close button is in the tab order. After it closes, move focus to the next part of the task.
-- **Contrast:** titles and messages meet 4.5:1, and the close icon 3:1. Known issues: the Warning label is 2.9:1 in light mode and the Error label 3.8:1 in dark.
+- **Contrast:** titles, messages and labels meet 4.5:1 (the Warning label is 4.7:1 in light mode and the Error label 4.9:1 on a card in dark), and the close icon 3:1.
 
 ## Related
 
@@ -90,6 +90,7 @@ Section message  padding 10/15, gap 5, radius 5
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Colours follow the merged colour set: every tint is 15 %; the Warning and Error labels meet 4.5:1 |
 | 4 Dec 2026 | Full page: without a title, without the close, anatomy, colours, Properties and Accessibility. The close is the Small `close` icon, as in the library (it was `close_small`) |
 | 3 Dec 2026 | Renamed from Callout; Type is now Appearance |
 | 3 Dec 2026 | First version |

@@ -20,7 +20,7 @@ Table rows stacked in a card, the Header row first. The last row has no bottom l
 
 ### Header
 
-The column labels, on `surface/table-header`.
+The column labels, on `background/table-header`.
 
 ```example Header row {block}
 <div class="ds-table">
@@ -148,7 +148,7 @@ Selects rows for the [Bulk action bar](#/components/bulk-action-bar).
 Table          a card: 1 px border/default, radius 5, elevation/card; full width
 ├ Table row    39 high, padding 0/15, cells 15 apart (space/table-column-gap)
 │              a 1 px border/default line at the bottom; the last row has none
-│              Header surface/table-header · Default surface/row · Selected accent/primary-surface
+│              Header background/table-header · Default background/card · Selected background/accent-subtle
 └ Table cell   at least 39 high, as wide as its column
 ```
 
@@ -163,7 +163,7 @@ Table          a card: 1 px border/default, radius 5, elevation/card; full width
 | Tag | A [Tag](#/components/tag), for a category |
 | Lozenge | A [Lozenge](#/components/lozenge), for a status |
 | Avatar | A 20 × 20 avatar and the name, 10 apart |
-| Link | “View” in `accent/primary` and a Small `open_in_new` in `accent/primary`, 5 apart |
+| Link | “View” in `text/accent` and a Small `open_in_new` in `text/accent`, 5 apart |
 | Row menu | `more_horiz` (Default 19, `icon/default`) and a 1 px `border/default` divider the height of the row, 15 apart: 35 wide |
 | Checkbox | A [Checkbox](#/components/checkbox), 19 |
 

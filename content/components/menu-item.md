@@ -60,7 +60,7 @@ Groups of items under overline labels, 10 apart. Sign out is in destructive text
 Menu item    238 wide (fills the drawer column), padding 10, gap 10, radius 5
              39 high with an icon, 43 with a text icon; Compact 31 (padding 6/10)
   Icon       19 (16 Compact), or
-  Text icon  heading/h2 (body/strong Compact); text/secondary, accent/primary-deep when selected
+  Text icon  heading/h2 (body/strong Compact); text/secondary, text/information when selected
   Label      body/default, text/primary
 ```
 
@@ -68,7 +68,7 @@ Menu item    238 wide (fills the drawer column), padding 10, gap 10, radius 5
 
 | State | Fill | Label |
 |---|---|---|
-| Selected | `surface/navigation-selected` | `body/strong`, `text/navigation-selected` |
+| Selected | `background/selected` | `body/strong`, `text/selected` |
 | Unselected | None | `body/default`, `text/primary` |
 
 ## Properties

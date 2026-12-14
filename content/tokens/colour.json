@@ -1,5 +1,5 @@
 {
-  "platform": "Tablet",
+  "platform": "Tablet and desktop",
   "modes": [
     "Light",
     "Dark"
@@ -7,267 +7,270 @@
   "format": "Values are hex; \"#rrggbb a0.6\" means alpha 60 %; \"→ name\" points to another token.",
   "groups": [
     {
-      "name": "Surfaces",
+      "name": "Backgrounds",
       "tokens": [
         {
-          "name": "surface/page",
+          "name": "background/page",
           "light": "#ffffff",
           "dark": "#191919",
           "use": "Screen background behind cards, tables and panels"
         },
         {
-          "name": "surface/header",
+          "name": "background/panel",
           "light": "#ffffff",
           "dark": "#202020",
-          "use": "App bar; dialog and panel header bands"
+          "use": "App bar, navigation drawer and side navs; dialogs and their headers, side panels, menus, Flags"
         },
         {
-          "name": "surface/navigation",
-          "light": "#ffffff",
-          "dark": "#202020",
-          "use": "Navigation drawer; side navs"
-        },
-        {
-          "name": "surface/navigation-selected",
-          "light": "#e8f3ff",
-          "dark": "#38383a",
-          "use": "Selected nav item and selected list option"
-        },
-        {
-          "name": "surface/overlay",
-          "light": "#ffffff",
-          "dark": "#202020",
-          "use": "Dialogs, list and filter panels, side panels (Panel), Flags, Loading dialog"
-        },
-        {
-          "name": "surface/overlay-form",
-          "light": "#ffffff",
-          "dark": "#202020",
-          "use": "Form dialogs whose fields sit on the dialog; menus; the Date picker's calendar"
-        },
-        {
-          "name": "surface/footer",
-          "light": "#fafafa",
-          "dark": "#262626",
-          "use": "Dialog and panel footer bands"
-        },
-        {
-          "name": "surface/card",
+          "name": "background/card",
           "light": "#ffffff",
           "dark": "#2a2a2a",
-          "use": "Cards, KPI tiles and graphs"
+          "use": "Cards, KPI tiles, graphs, table rows, panel toolbars and tab bars"
         },
         {
-          "name": "surface/card-nested",
+          "name": "background/card-nested",
           "light": "#ffffff",
           "dark": "#303030",
           "use": "A card inside a filled container"
         },
         {
-          "name": "surface/card-unselected",
+          "name": "background/card-unselected",
           "light": "#fafafa",
           "dark": "#202020",
           "use": "Cards in a list other than the selected one"
         },
         {
-          "name": "surface/table-header",
+          "name": "background/table-header",
           "light": "#fafafa",
           "dark": "#303030",
           "use": "Table header band and table title rows"
         },
         {
-          "name": "surface/row",
-          "light": "#ffffff",
-          "dark": "#2a2a2a",
-          "use": "Table rows"
+          "name": "background/footer",
+          "light": "#fafafa",
+          "dark": "#262626",
+          "use": "Dialog and panel footer bands"
         },
         {
-          "name": "surface/toolbar",
-          "light": "#ffffff",
-          "dark": "#2a2a2a",
-          "use": "Panel toolbars and tab bars (Upper Bar)"
-        },
-        {
-          "name": "surface/input",
+          "name": "background/input",
           "light": "#ffffff",
           "dark": "#282828",
           "use": "Inputs, selects, search fields, idle filter chips, Context selector"
         },
         {
-          "name": "surface/input-unit",
+          "name": "background/chip",
           "light": "#f4f4f5",
           "dark": "#3c3c3c",
-          "use": "Unit box at the end of a field; app-bar Chip; Context selector code box"
+          "use": "Tags; the unit box at the end of a field; the app-bar Chip; a Progress tracker inside a dialog"
         },
         {
-          "name": "surface/input-disabled",
+          "name": "background/input-disabled",
           "light": "#f4f4f5",
           "dark": "#202020",
           "use": "Disabled inputs, selects and buttons"
         },
         {
-          "name": "surface/button",
+          "name": "background/control",
           "light": "#ffffff",
           "dark": "#2c2c2e",
-          "use": "Default and icon-only buttons (flat fill)"
+          "use": "Flat Default and icon-only buttons; radio and checkbox interiors, option rows; the floating action panel"
         },
         {
-          "name": "surface/control",
-          "light": "#ffffff",
-          "dark": "#2c2c2e",
-          "use": "Radio and checkbox interiors, option rows"
-        },
-        {
-          "name": "surface/control-raised",
+          "name": "background/control-raised",
           "light": "#ffffff",
           "dark": "#3c3c3c",
-          "use": "Checked Radio card; Toggle rows; controls on a dialog"
+          "use": "Checked Radio card, Toggle rows, controls on a dialog; the selected tab and current page"
         },
         {
-          "name": "surface/control-selected",
+          "name": "background/control-selected",
           "light": "#ffffff",
           "dark": "#0091ff a0.18",
           "use": "Selected option row in floating panels"
         },
         {
-          "name": "surface/menu-selected",
-          "light": "→ surface/navigation-selected",
-          "dark": "→ surface/control-raised",
-          "use": "Selected row in a single-select menu"
-        },
-        {
-          "name": "surface/menu-hover",
+          "name": "background/hover",
           "light": "#f4f4f5",
           "dark": "#2c2c2e",
-          "use": "Hover on menu rows: Dropdown item, Code and name item, Country menu item"
+          "use": "Hover on menu rows; the lighter colour of the Skeleton shimmer"
         },
         {
-          "name": "surface/hover",
-          "light": "#ffffff",
-          "dark": "#2c2c2e",
-          "use": "Floating action panel"
-        },
-        {
-          "name": "surface/tab-strip",
+          "name": "background/tab-strip",
           "light": "#f4f4f5",
           "dark": "#303030",
           "use": "Container of a Segmented control"
         },
         {
-          "name": "surface/tab-selected",
-          "light": "#ffffff",
-          "dark": "#3c3c3c",
-          "use": "Selected tab; current page in Pagination"
-        },
-        {
-          "name": "surface/stepper",
+          "name": "background/stepper",
           "light": "#f4f4f5",
           "dark": "#2a2a2a",
           "use": "Progress tracker container"
         },
         {
-          "name": "surface/stepper-nested",
-          "light": "#f4f4f5",
-          "dark": "#3c3c3c",
-          "use": "Progress tracker inside a dialog"
-        },
-        {
-          "name": "surface/tag",
-          "light": "#f4f4f5",
-          "dark": "#3c3c3c",
-          "use": "Tag background"
-        },
-        {
-          "name": "surface/badge",
+          "name": "background/neutral-subtle",
           "light": "#eff0f1",
           "dark": "#38383a",
-          "use": "Neutral Badge; Neutral Lozenge"
+          "use": "Neutral Badge and Neutral Lozenge"
         },
         {
-          "name": "surface/skeleton",
+          "name": "background/skeleton",
           "light": "#ecedef",
           "dark": "#38383a",
-          "use": "Skeleton shapes while content loads; the start colour of the shimmer"
+          "use": "Skeleton shapes; 1 px rule rectangles (panel section rules, column divider in full-screen forms)"
         },
         {
-          "name": "surface/skeleton-subtle",
-          "light": "#f4f4f5",
-          "dark": "#2c2c2e",
-          "use": "The lighter colour the Skeleton shimmer moves through"
-        },
-        {
-          "name": "surface/sunken",
+          "name": "background/sunken",
           "light": "#f4f4f5",
           "dark": "#000000",
           "use": "Recessed areas"
         },
         {
-          "name": "surface/rule",
-          "light": "#ecedef",
-          "dark": "#38383a",
-          "use": "1 px rule rectangles: panel section rules, column divider in full-screen forms"
-        },
-        {
-          "name": "surface/disabled",
+          "name": "background/disabled",
           "light": "#ecedef",
           "dark": "#191919",
           "use": "Header bands of inactive tables"
         },
         {
-          "name": "surface/disabled-row",
+          "name": "background/disabled-row",
           "light": "#f4f4f5",
           "dark": "#191919",
           "use": "Rows, tags and unit boxes in inactive tables"
         },
         {
-          "name": "surface/inverse",
+          "name": "background/selected",
+          "light": "#e8f3ff",
+          "dark": "#38383a",
+          "use": "Selected nav item and selected list option"
+        },
+        {
+          "name": "background/menu-selected",
+          "light": "→ background/selected",
+          "dark": "→ background/control-raised",
+          "use": "Selected row in a single-select menu"
+        },
+        {
+          "name": "background/inverse",
           "light": "#191b1f",
           "dark": "#ffffff",
           "use": "Tooltips; high-emphasis inverted surfaces"
         },
         {
-          "name": "surface/header-chip",
-          "light": "#191b1f",
-          "dark": "#000000",
-          "use": "Meant for a dark chip in the app bar; the Chip component uses `surface/input-unit`",
-          "status": "caution"
-        },
-        {
-          "name": "surface/avatar",
+          "name": "background/avatar",
           "light": "#6ab7d6",
           "dark": "#5aa9c9",
           "use": "Avatar with initials"
         },
         {
-          "name": "surface/avatar-overlay",
+          "name": "background/avatar-overlay",
           "light": "#000000 a0.4",
           "dark": "#000000 a0.4",
-          "use": "Wash over an avatar in its Edit state"
+          "use": "Wash over an avatar in its Edit state; the Inverse progress track"
         },
         {
-          "name": "surface/scrim",
+          "name": "background/wash",
           "light": "#ffffff a0.6",
           "dark": "#2a2a2a a0.6",
           "use": "Light wash, such as the ring around a chart marker"
         },
         {
-          "name": "surface/veil",
-          "light": "#eff0f1 a0.6",
-          "dark": "#000000 a0",
-          "use": "No use defined yet",
-          "status": "caution"
-        },
-        {
-          "name": "selection",
-          "light": "#fdfdfe",
-          "dark": "#2c2c2e",
-          "use": "No use defined yet",
-          "status": "caution"
+          "name": "background/scrim",
+          "light": "#000000 a0.5",
+          "dark": "#000000 a0.5",
+          "use": "The dim behind dialogs and the navigation drawer"
         }
       ]
     },
     {
-      "name": "Text and icons",
+      "name": "Status, accent and AI",
+      "tokens": [
+        {
+          "name": "background/success-subtle",
+          "light": "#34c759 a0.15",
+          "dark": "#30d158 a0.15",
+          "use": "Success Lozenge, Badge and value box; tinted table cells"
+        },
+        {
+          "name": "background/success-bold",
+          "light": "→ text/success",
+          "dark": "→ text/success",
+          "use": "Success bold Badge"
+        },
+        {
+          "name": "background/warning-subtle",
+          "light": "#ffaa33 a0.15",
+          "dark": "#ff9230 a0.15",
+          "use": "Warning Lozenge, Badge and value box; tinted table cells"
+        },
+        {
+          "name": "background/warning-bold",
+          "light": "→ text/warning",
+          "dark": "→ text/warning",
+          "use": "Warning bold Badge"
+        },
+        {
+          "name": "background/danger-subtle",
+          "light": "#ff383c a0.15",
+          "dark": "#ff4245 a0.15",
+          "use": "Danger Lozenge, Badge and value box; tinted table cells"
+        },
+        {
+          "name": "background/danger-bold",
+          "light": "#e0202a",
+          "dark": "#e0202a",
+          "use": "Every filled red that carries text or an icon: the filled Danger button, Bold lozenge, off-target value box, chips, icon button, Danger bold Badge"
+        },
+        {
+          "name": "background/information-subtle",
+          "light": "#0088ff a0.15",
+          "dark": "#0091ff a0.15",
+          "use": "Information Lozenge, Badge and value box; the open decision card"
+        },
+        {
+          "name": "background/information-bold",
+          "light": "→ background/accent",
+          "dark": "→ background/accent",
+          "use": "Information bold Badge, including a time shown in a Badge"
+        },
+        {
+          "name": "background/low-subtle",
+          "light": "#3db0f0 a0.15",
+          "dark": "#3db0f0 a0.15",
+          "use": "Below range: the soft box behind a value"
+        },
+        {
+          "name": "background/ai-subtle",
+          "light": "#6558f5 a0.15",
+          "dark": "#7d6fff a0.15",
+          "use": "AI chip; AI Lozenge"
+        },
+        {
+          "name": "background/accent",
+          "light": "#0088ff",
+          "dark": "#0091ff",
+          "use": "Checked boxes, radios and toggles, progress fills, slider, selected marks"
+        },
+        {
+          "name": "background/accent-subtle",
+          "light": "#e8f3ff",
+          "dark": "#182f42",
+          "use": "Active filter chip"
+        },
+        {
+          "name": "background/accent-soft",
+          "light": "#9aceff a0.71",
+          "dark": "#0091ff a0.3",
+          "use": "The active Tag"
+        },
+        {
+          "name": "background/track",
+          "light": "#c4c7cb",
+          "dark": "#48484a",
+          "use": "Progress and gauge tracks; planned bars on a timeline"
+        }
+      ],
+      "note": "Each meaning has a subtle tint (15 %) and a bold fill here; its text is in Text, its mark in Icons and its 43 % border in Borders."
+    },
+    {
+      "name": "Text",
       "tokens": [
         {
           "name": "text/primary",
@@ -300,25 +303,19 @@
           "use": "Text in disabled controls and inactive tables"
         },
         {
-          "name": "text/on-color",
+          "name": "text/on-bold",
           "light": "#ffffff",
           "dark": "#ffffff",
-          "use": "On Primary buttons, avatars, toggle knobs"
+          "use": "On Primary and Danger buttons, bold Badges, avatars, toggle knobs"
         },
         {
-          "name": "text/on-inverse",
+          "name": "text/inverse",
           "light": "#ffffff",
           "dark": "#1c1c1e",
-          "use": "On `surface/inverse`: tooltip text; Inverse buttons"
+          "use": "On background/inverse (tooltips); Inverse buttons; Success and Warning bold Badges"
         },
         {
-          "name": "text/on-header-chip",
-          "light": "#ffffff",
-          "dark": "#ffffff",
-          "use": "On `surface/header-chip`"
-        },
-        {
-          "name": "text/navigation-selected",
+          "name": "text/selected",
           "light": "#005fb2",
           "dark": "#ffffff",
           "use": "Label and icon of the selected nav item"
@@ -330,22 +327,111 @@
           "use": "Labels and icons on raised controls in floating panels"
         },
         {
-          "name": "text/destructive",
-          "light": "#c1031b",
-          "dark": "#ff6961",
-          "use": "Delete, Disable, Sign out"
-        },
-        {
           "name": "text/divider",
           "light": "#e7e7e8",
           "dark": "#98989f",
           "use": "“or” inside a divider"
         },
         {
+          "name": "text/accent",
+          "light": "#0088ff",
+          "dark": "#0091ff",
+          "use": "Links and link-style buttons, and their icons"
+        },
+        {
+          "name": "text/success",
+          "light": "#006e27",
+          "dark": "#30d158",
+          "use": "Success text and values"
+        },
+        {
+          "name": "text/warning",
+          "light": "#9f5d00",
+          "dark": "#ffa040",
+          "use": "Warning text and values"
+        },
+        {
+          "name": "text/danger",
+          "light": "#c1031b",
+          "dark": "#ff7b74",
+          "use": "Danger text: Delete, Disable, Sign out; out-of-spec values"
+        },
+        {
+          "name": "text/information",
+          "light": "#005fb2",
+          "dark": "#64b4ff",
+          "use": "Information text; text on accent tints (active filter label, active Tag)"
+        },
+        {
+          "name": "text/low",
+          "light": "#0071b0",
+          "dark": "#3db0f0",
+          "use": "Below range: values and symbols"
+        },
+        {
+          "name": "text/ai",
+          "light": "#5e55d6",
+          "dark": "#a79fff",
+          "use": "AI text: suggested values, the AI Lozenge"
+        }
+      ]
+    },
+    {
+      "name": "Icons",
+      "tokens": [
+        {
           "name": "icon/default",
           "light": "#686c72",
           "dark": "#98989f",
-          "use": "Every icon"
+          "use": "Every icon unless another token is named"
+        },
+        {
+          "name": "icon/primary",
+          "light": "→ text/primary",
+          "dark": "→ text/primary",
+          "use": "Icons that need full emphasis"
+        },
+        {
+          "name": "icon/on-bold",
+          "light": "→ text/on-bold",
+          "dark": "→ text/on-bold",
+          "use": "Icons on bold fills (Primary, Danger, bold lozenges)"
+        },
+        {
+          "name": "icon/success",
+          "light": "#34c759",
+          "dark": "#30d158",
+          "use": "Success marks: dots, icons, chart marks"
+        },
+        {
+          "name": "icon/warning",
+          "light": "#ffaa33",
+          "dark": "#ff9230",
+          "use": "Warning marks"
+        },
+        {
+          "name": "icon/danger",
+          "light": "#ff383c",
+          "dark": "#ff4245",
+          "use": "Danger marks with nothing on them: dots, markers, swatches, bars and boxes"
+        },
+        {
+          "name": "icon/information",
+          "light": "→ background/accent",
+          "dark": "→ background/accent",
+          "use": "Information marks"
+        },
+        {
+          "name": "icon/low",
+          "light": "#3db0f0",
+          "dark": "#3db0f0",
+          "use": "Below range: dots and marks"
+        },
+        {
+          "name": "icon/ai",
+          "light": "#6558f5",
+          "dark": "#7d6fff",
+          "use": "auto_awesome and other AI marks; optimized values in charts"
         }
       ]
     },
@@ -356,7 +442,7 @@
           "name": "border/default",
           "light": "#e1e3e5",
           "dark": "#38383a",
-          "use": "Cards, tables, table rows, inputs, buttons, dialogs, app-bar bottom edge, side panel edge"
+          "use": "Cards, tables, rows, inputs, buttons, dialogs, side panels and the bottom edge of the app bar"
         },
         {
           "name": "border/subtle",
@@ -389,7 +475,7 @@
           "use": "Focused input, 2 px"
         },
         {
-          "name": "border/error",
+          "name": "border/invalid",
           "light": "#ff383c a0.5",
           "dark": "#ff4245 a0.55",
           "use": "Input in error, 2 px"
@@ -399,166 +485,65 @@
           "light": "transparent",
           "dark": "#38383a",
           "use": "Disabled input outline"
-        }
-      ]
-    },
-    {
-      "name": "Accent",
-      "tokens": [
-        {
-          "name": "accent/primary",
-          "light": "#0088ff",
-          "dark": "#0091ff",
-          "use": "Primary actions, link buttons, progress, selected marks"
         },
         {
-          "name": "accent/primary-deep",
-          "light": "#005fb2",
-          "dark": "#64b4ff",
-          "use": "Text on accent tints: active filter label, active Tag, Information section message label"
+          "name": "border/accent",
+          "light": "→ background/accent",
+          "dark": "→ background/accent",
+          "use": "Selected outlines (a selected compact button, a checked control)"
         },
         {
-          "name": "accent/primary-surface",
-          "light": "#e8f3ff",
-          "dark": "#182f42",
-          "use": "Active filter chip"
-        },
-        {
-          "name": "accent/primary-soft",
-          "light": "#9aceff a0.71",
-          "dark": "#0091ff a0.3",
-          "use": "Tag Active=True (filter counts and values)"
-        },
-        {
-          "name": "accent/neutral",
-          "light": "#878a90",
-          "dark": "#98989f",
-          "use": "Target lines in charts and sparklines"
-        }
-      ]
-    },
-    {
-      "name": "Status",
-      "note": "Each status has four tones: a solid mark, a darker text tone, a translucent surface (15–25 %) and a 43 % border. Lozenges and section messages are built from them.",
-      "tokens": [
-        {
-          "name": "status/complete",
-          "light": "#34c759",
-          "dark": "#30d158",
-          "use": "Complete: mark"
-        },
-        {
-          "name": "status/complete-text",
-          "light": "#006e27",
-          "dark": "#30d158",
-          "use": "Complete: text tone"
-        },
-        {
-          "name": "status/complete-surface",
-          "light": "#34c759 a0.21",
-          "dark": "#30d158 a0.21",
-          "use": "Complete: surface"
-        },
-        {
-          "name": "status/complete-border",
+          "name": "border/success",
           "light": "#34c759 a0.43",
           "dark": "#30d158 a0.43",
-          "use": "Complete: border"
+          "use": "Tone border on Success lozenges and badges"
         },
         {
-          "name": "status/warning",
-          "light": "#ffaa33",
-          "dark": "#ff9230",
-          "use": "Warning: mark"
-        },
-        {
-          "name": "status/warning-text",
-          "light": "#d47c00",
-          "dark": "#ffa040",
-          "use": "Warning: text tone"
-        },
-        {
-          "name": "status/warning-surface",
-          "light": "#ffaa33 a0.15",
-          "dark": "#ff9230 a0.15",
-          "use": "Warning: surface"
-        },
-        {
-          "name": "status/warning-border",
+          "name": "border/warning",
           "light": "#ffaa33 a0.43",
           "dark": "#ff9230 a0.43",
-          "use": "Warning: border"
+          "use": "Tone border, Warning"
         },
         {
-          "name": "status/error",
-          "light": "#ff383c",
-          "dark": "#ff4245",
-          "use": "Error: mark"
-        },
-        {
-          "name": "status/error-surface",
-          "light": "#ff383c a0.25",
-          "dark": "#ff4245 a0.25",
-          "use": "Error: surface"
-        },
-        {
-          "name": "status/error-border",
+          "name": "border/danger",
           "light": "#ff383c a0.43",
           "dark": "#ff4245 a0.43",
-          "use": "Error: border"
+          "use": "Tone border, Danger"
         },
         {
-          "name": "status/info-surface",
-          "light": "#0088ff a0.15",
-          "dark": "#0091ff a0.15",
-          "use": "Information: surface"
-        },
-        {
-          "name": "status/info-border",
-          "light": "#0088ff a0.43",
-          "dark": "#0091ff a0.43",
-          "use": "Information: border"
-        },
-        {
-          "name": "status/neutral-border",
-          "light": "#686c72 a0.43",
-          "dark": "#98989f a0.43",
-          "use": "Neutral: border"
-        }
-      ]
-    },
-    {
-      "name": "Data and charts",
-      "tokens": [
-        {
-          "name": "data/predicted",
-          "light": "#00bcff",
-          "dark": "#3cd3fe",
-          "use": "Predicted values, lines and tags"
-        },
-        {
-          "name": "data/optimized",
-          "light": "#6558f5",
-          "dark": "#7d6fff",
-          "use": "Optimized values, lines and tags"
-        },
-        {
-          "name": "data/out-of-spec",
-          "light": "#ff383c",
-          "dark": "#ff4245",
-          "use": "Out-of-spec values and marks"
-        },
-        {
-          "name": "data/out-of-spec-border",
+          "name": "border/danger-bold",
           "light": "#ff383c",
           "dark": "#ff4245",
           "use": "Outline of out-of-spec cards"
         },
         {
+          "name": "border/information",
+          "light": "#0088ff a0.43",
+          "dark": "#0091ff a0.43",
+          "use": "Tone border, Information; the open decision card"
+        },
+        {
+          "name": "border/neutral",
+          "light": "#686c72 a0.43",
+          "dark": "#98989f a0.43",
+          "use": "Tone border, Neutral"
+        },
+        {
+          "name": "border/ai",
+          "light": "→ icon/ai",
+          "dark": "→ icon/ai",
+          "use": "AI chip and the outline round a cell the AI changes; the AI Lozenge"
+        }
+      ]
+    },
+    {
+      "name": "Charts",
+      "tokens": [
+        {
           "name": "chart/category-1",
-          "light": "→ accent/primary",
-          "dark": "→ accent/primary",
-          "use": "Categorical slot 1 (blue); always use slots in order 1 → 4"
+          "light": "→ background/accent",
+          "dark": "→ background/accent",
+          "use": "Categorical slot 1 (blue); use slots in order"
         },
         {
           "name": "chart/category-2",
@@ -568,20 +553,105 @@
         },
         {
           "name": "chart/category-3",
-          "light": "#6558f5",
-          "dark": "#7d6fff",
-          "use": "Slot 3 (violet). Same value as `data/optimized`: never both in one chart"
+          "light": "→ icon/ai",
+          "dark": "→ icon/ai",
+          "use": "Slot 3 (violet). Same value as icon/ai: never both in one chart"
         },
         {
           "name": "chart/category-4",
           "light": "#0d9488",
           "dark": "#14a89e",
           "use": "Slot 4 (teal)"
+        },
+        {
+          "name": "chart/category-5",
+          "light": "#00b0f0",
+          "dark": "#00b0f0",
+          "use": "Slot 5 (cyan)"
+        },
+        {
+          "name": "chart/category-6",
+          "light": "#e97132",
+          "dark": "#e97132",
+          "use": "Slot 6 (orange)"
+        },
+        {
+          "name": "chart/category-7",
+          "light": "#92d050",
+          "dark": "#92d050",
+          "use": "Slot 7 (green)"
+        },
+        {
+          "name": "chart/category-8",
+          "light": "#7f7f7f",
+          "dark": "#7f7f7f",
+          "use": "Slot 8 (grey)"
+        },
+        {
+          "name": "chart/category-9",
+          "light": "#529ddd",
+          "dark": "#529ddd",
+          "use": "Slot 9 (blue)"
+        },
+        {
+          "name": "chart/category-10",
+          "light": "#a9a6a4",
+          "dark": "#a9a6a4",
+          "use": "Slot 10 (light grey)"
+        },
+        {
+          "name": "chart/category-11",
+          "light": "#fdc001",
+          "dark": "#fdc001",
+          "use": "Slot 11 (yellow)"
+        },
+        {
+          "name": "chart/category-12",
+          "light": "#6525ac",
+          "dark": "#6525ac",
+          "use": "Slot 12 (purple)"
+        },
+        {
+          "name": "chart/predicted",
+          "light": "#00bcff",
+          "dark": "#3cd3fe",
+          "use": "Predicted values and lines"
+        },
+        {
+          "name": "chart/target",
+          "light": "#878a90",
+          "dark": "#98989f",
+          "use": "Target lines in charts and sparklines"
+        },
+        {
+          "name": "chart/below-plan",
+          "light": "→ icon/warning",
+          "dark": "→ icon/warning",
+          "use": "Data below its plan or goal line"
+        },
+        {
+          "name": "chart/far-below",
+          "light": "→ icon/danger",
+          "dark": "→ icon/danger",
+          "use": "Data far below its plan or goal"
+        },
+        {
+          "name": "chart/delay",
+          "light": "#ff383c a0.5",
+          "dark": "#ff4245 a0.5",
+          "use": "Striped delay on a timeline bar"
+        },
+        {
+          "name": "chart/hour-shade",
+          "light": "#191b1f a0.04",
+          "dark": "#ffffff a0.06",
+          "use": "Alternate hour shading on a timeline"
         }
-      ]
+      ],
+      "note": "Use the categories in order, from 1."
     },
     {
-      "name": "Buttons, controls and shadows",
+      "name": "Buttons and controls",
       "tokens": [
         {
           "name": "button/primary-top",
@@ -596,16 +666,16 @@
           "use": "Primary button gradient, bottom"
         },
         {
-          "name": "button/secondary-top",
+          "name": "button/default-top",
           "light": "#ffffff",
           "dark": "#333336",
-          "use": "Default and Danger button gradient, top"
+          "use": "Default and red-label Danger gradient, top"
         },
         {
-          "name": "button/secondary-bottom",
+          "name": "button/default-bottom",
           "light": "#f4f4f5",
           "dark": "#28282a",
-          "use": "Default and Danger button gradient, bottom"
+          "use": "Default and red-label Danger gradient, bottom"
         },
         {
           "name": "button/inverse-top",
@@ -620,34 +690,51 @@
           "use": "Inverse button gradient, bottom"
         },
         {
-          "name": "switch/track-off",
+          "name": "button/danger-top",
+          "light": "#e0202a",
+          "dark": "#e0202a",
+          "use": "Filled Danger button gradient, top"
+        },
+        {
+          "name": "button/danger-bottom",
+          "light": "#d31e27",
+          "dark": "#d31e27",
+          "use": "Filled Danger button gradient, bottom"
+        },
+        {
+          "name": "background/toggle-off",
           "light": "#e1e3e5",
           "dark": "#636366",
           "use": "Toggle track when off"
         },
         {
-          "name": "radio/dot",
+          "name": "background/radio-dot",
           "light": "#0088ff",
           "dark": "#ffffff",
           "use": "Centre dot of a selected radio"
         },
         {
-          "name": "radio/dot-ring",
+          "name": "background/radio-ring",
           "light": "#ffffff",
           "dark": "#0091ff",
           "use": "Ring around that dot"
         },
         {
-          "name": "scrollbar/thumb",
+          "name": "background/scrollbar",
           "light": "#878a90",
           "dark": "#98989f",
-          "use": "Scrollbars in lists and menus"
-        },
+          "use": "Scrollbar thumbs in lists, menus and tables"
+        }
+      ]
+    },
+    {
+      "name": "Shadows and logo",
+      "tokens": [
         {
           "name": "shadow/card",
           "light": "#000000 a0.05",
           "dark": "#000000 a0.3",
-          "use": "Effect colour: elevation/card, sticky-edge"
+          "use": "Effect colour: elevation/card, sticky edge"
         },
         {
           "name": "shadow/raised",
@@ -659,14 +746,8 @@
           "name": "shadow/overlay",
           "light": "#000000 a0.1",
           "dark": "#000000 a0.5",
-          "use": "Effect colour: elevation/floating, dialog"
-        }
-      ]
-    },
-    {
-      "name": "Logo",
-      "note": "Brand artwork keeps the same value in both modes on purpose, except `logo/text`.",
-      "tokens": [
+          "use": "Effect colour: elevation/floating and dialog"
+        },
         {
           "name": "logo/text",
           "light": "#111111",

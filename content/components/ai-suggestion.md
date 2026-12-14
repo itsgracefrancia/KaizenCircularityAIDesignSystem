@@ -44,7 +44,7 @@ In the cell it changes, with its actions in that row.
 ```tree
 AI suggestion   H, gap 10; hugs
 ├ Suggestion    H, gap 5
-│  ├ Mark       auto_awesome, Small 16, filled, data/optimized
+│  ├ Mark       auto_awesome, Small 16, filled, icon/ai
 │  └ Value      body/default, text/primary
 └ Actions       H, gap 5: Approve (check), Modify (edit), Reject (close)
                 Default Compact icon-only buttons, 36 × 31

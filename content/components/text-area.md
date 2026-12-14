@@ -66,7 +66,7 @@ The field is 69 high by default. Make it taller for longer text.
 ```tree
 Label row     label/default, text/primary; a red * when required
    5
-Field         69 high, padding 10/15; surface/input, 1 px border/default, radius 5
+Field         69 high, padding 10/15; background/input, 1 px border/default, radius 5
   Value       body/default, wraps; placeholder text/placeholder
   Resize grip two short lines at the bottom-right corner, border/default
 Message       optional, body/default, text/secondary
@@ -74,7 +74,7 @@ Message       optional, body/default, text/secondary
 
 ## States
 
-The same as the [Text field](#/components/text-field): Placeholder, Filled, Focused (2 px `border/focus`), Disabled, Invalid (2 px `border/error` and a red message) and Inactive (no fill, `border/subtle`, `text/disabled`).
+The same as the [Text field](#/components/text-field): Placeholder, Filled, Focused (2 px `border/focus`), Disabled, Invalid (2 px `border/invalid` and a red message) and Inactive (no fill, `border/subtle`, `text/disabled`).
 
 ## Properties
 

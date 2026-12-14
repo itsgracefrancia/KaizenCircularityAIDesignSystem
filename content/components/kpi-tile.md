@@ -29,7 +29,7 @@ Tiles sit 10 apart, each with an equal share of the row.
 
 ```tree
 KPI tile   fills its share of the row (221 in the library), 69 high, padding 10/15, gap 5
-           surface/card, 1 px border/default, radius 5, elevation/card
+           background/card, 1 px border/default, radius 5, elevation/card
   Label    label/header (upper case), text/secondary
   Value    heading/h2, text/primary; the unit after the number
 ```

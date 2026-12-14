@@ -11,6 +11,6 @@ lead: A panel beside the content with grouped options or faceted filters.
 ## Tablet
 
 - Group: a toggle row (`arrow_drop_down` + title `heading/h3` + count `body/small` `text/tertiary` at the right) over options.
-- Option: 31 high, padding 6/0/6/24, radius 5; selected `surface/navigation-selected`.
+- Option: 31 high, padding 6/0/6/24, radius 5; selected `background/selected`.
 - Faceted filter: nested options indented 78 at the left with a 1 px `border/default` guide line; options with 0 matches use the disabled Checkbox.
-- Section rules (1 px `surface/rule`) separate the groups.
+- Section rules (1 px `background/skeleton`) separate the groups.

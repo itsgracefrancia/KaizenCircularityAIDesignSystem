@@ -104,11 +104,11 @@ Boxed          the appearance's fill and a 1 px border, radius 5; as tall as a p
 
 | Appearance | Value | Boxed fill | Boxed border |
 |---|---|---|---|
-| Neutral | `text/primary` | `surface/badge` | `status/neutral-border` |
-| Information | `accent/primary-deep` | `accent/primary-soft` | `status/info-border` |
-| Success | `status/complete-text` | `status/complete-surface` | `status/complete-border` |
-| Warning | `status/warning-text` | `status/warning-surface` | `status/warning-border` |
-| Danger | `text/destructive` | `status/error-surface` | `status/error-border` |
+| Neutral | `text/primary` | `background/neutral-subtle` | `border/neutral` |
+| Information | `text/information` | `background/information-subtle` | `border/information` |
+| Success | `text/success` | `background/success-subtle` | `border/success` |
+| Warning | `text/warning` | `background/warning-subtle` | `border/warning` |
+| Danger | `text/danger` | `background/danger-subtle` | `border/danger` |
 
 ## Properties
 
@@ -142,7 +142,7 @@ Don't rely on the colour alone to say a value is out of range.
 ## Accessibility
 
 - **Screen reader:** read the value and its unit together, such as “1,250 lb”, and the words that give its state.
-- **Contrast:** on a card, Neutral is 17.2:1 in light mode and 14.4:1 in dark; Information, Success and Danger are 6.4:1 in light mode and 5.1:1 or more in dark; the unit 4.9:1 and 7.9:1. Known issues: the Warning value is 3.1:1 in light mode. Boxed, in light mode: Warning is 2.9:1, Information 4.49:1, and the unit 3.4:1 to 4.4:1; in dark mode, Information is 4.3:1 and Danger 3.8:1.
+- **Contrast:** on a card, Neutral is 17.2:1 in light mode and 14.4:1 in dark; Information, Success and Danger are 6.4:1 in light mode and 5.7:1 or more in dark; Warning 5.2:1 and 7.1:1; the unit 4.9:1 and 7.9:1. Boxed, every value meets 4.5:1 (4.7:1 or more). Known issue: boxed, the unit is 4.0:1 to 4.4:1 in light mode.
 
 ## Related
 
@@ -155,4 +155,5 @@ Don't rely on the colour alone to say a value is out of range.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Colours follow the merged colour set: every boxed tint is 15 %, and Warning text is darker, so every value meets 4.5:1 |
 | 4 Dec 2026 | First version: five appearances, plain or boxed |

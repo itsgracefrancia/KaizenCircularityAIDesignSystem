@@ -13,7 +13,7 @@ The panel opens at the right edge, below the app bar. The content narrows to mak
     <div class="ds-section-title">Tasks</div>
     <div class="ds-table">
       <div class="ds-row ds-row--head"><span class="ds-cell" style="flex:2">Task</span><span class="ds-cell" style="flex:1">Owner</span></div>
-      <div class="ds-row" style="background:var(--surface-menu-selected)"><span class="ds-cell" style="flex:2">Update the Q3 report</span><span class="ds-cell" style="flex:1">Ana Lima</span></div>
+      <div class="ds-row" style="background:var(--background-menu-selected)"><span class="ds-cell" style="flex:2">Update the Q3 report</span><span class="ds-cell" style="flex:1">Ana Lima</span></div>
       <div class="ds-row"><span class="ds-cell" style="flex:2">Book the review</span><span class="ds-cell" style="flex:1">Ben Ortiz</span></div>
       <div class="ds-row"><span class="ds-cell" style="flex:2">Share the slides</span><span class="ds-cell" style="flex:1">Chloe Park</span></div>
     </div>
@@ -63,17 +63,17 @@ When there isn't room for 320 of content beside a 320 panel, the panel opens ove
 | Width | 400 by default, 320 at least. Its left edge resizes it |
 | Inline | Beside the content, which narrows; no scrim |
 | Overlay | Over the content when there isn't room for 320 of content and a 320 panel; `elevation/dialog` |
-| Fill and border | `surface/overlay`, a 1 px `border/default` rule at the left |
+| Fill and border | `background/panel`, a 1 px `border/default` rule at the left |
 
 ## Parts
 
 | Part | Value |
 |---|---|
-| Header | 70 high, padding 20/20/10, gap 10, `surface/header`, a 1 px `border/default` rule below |
+| Header | 70 high, padding 20/20/10, gap 10, `background/panel`, a 1 px `border/default` rule below |
 | Title | `heading/h2`, `text/primary` |
 | Header buttons | Compact icon-only Default buttons: back (`arrow_left_alt`) before the title; one action (`more_horiz`) and close (`close`) after it |
 | Body | Padding 20, gap 20; scrolls |
-| Footer | 70 high, padding 10/20/20, `surface/footer`, a 1 px rule above. Cancel at the left, the primary action at the right |
+| Footer | 70 high, padding 10/20/20, `background/footer`, a 1 px rule above. Cancel at the left, the primary action at the right |
 
 ## Properties
 

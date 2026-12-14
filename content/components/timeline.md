@@ -104,25 +104,25 @@ The parts on their own: the axis is built like a table header row, and each lane
 
 ```tree
 Timeline        a card: 1 px border/default, radius 5, elevation/card; full width
-├ Axis          39 high, padding 0/15, gap 15; surface/table-header, a 1 px border/default at the bottom
+├ Axis          39 high, padding 0/15, gap 15; background/table-header, a 1 px border/default at the bottom
 │               a 120-wide label · one label per hour, each starting at its hour (overline/default, text/secondary)
-├ Lane × n      39 high, padding 0/15, gap 15; surface/row, a 1 px border/default at the bottom
+├ Lane × n      39 high, padding 0/15, gap 15; background/card, a 1 px border/default at the bottom
 │               a 120-wide label (body/default, text/primary) · the track, lined up with the axis hours
 ├ Bar           8 high, radius 2, centred in the lane, from the span's start to its end
 ├ Marker        a 10 × 8 triangle whose point marks the time
-└ Now line      a tag (tag/active, text/on-inverse) over a 2 px line, both surface/inverse
+└ Now line      a tag (tag/active, text/inverse) over a 2 px line, both background/inverse
 ```
 
 ## Bars and markers
 
 | Appearance | Solid, marker | Outlined |
 |---|---|---|
-| Neutral | `accent/neutral` | `surface/badge`, 1 px `accent/neutral` |
-| Information | `accent/primary` | `accent/primary-soft`, 1 px `accent/primary` |
-| Warning | `status/warning` | `status/warning-surface`, 1 px `status/warning` |
-| Danger | `status/error` | `status/error-surface`, 1 px `status/error` |
+| Neutral | `chart/target` | `background/neutral-subtle`, 1 px `chart/target` |
+| Information | `icon/information` | `background/information-subtle`, 1 px `icon/information` |
+| Warning | `icon/warning` | `background/warning-subtle`, 1 px `icon/warning` |
+| Danger | `icon/danger` | `background/danger-subtle`, 1 px `icon/danger` |
 
-The now line is `surface/inverse`, so it stays visible over every bar colour.
+The now line is `background/inverse`, so it stays visible over every bar colour.
 
 ## Properties
 
@@ -159,4 +159,5 @@ The now line is `surface/inverse`, so it stays visible over every bar colour.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Colours follow the merged colour set: every outlined bar takes its meaning's 15 % tint, so Information is `background/information-subtle` (it was the active Tag's blue) and Danger 15 % (it was 25 %) |
 | 4 Dec 2026 | First version: axis, lane, bar (four appearances, solid or outlined), marker and now line |

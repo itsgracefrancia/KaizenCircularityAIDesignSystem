@@ -9,5 +9,5 @@ lead: A progress tracker shows where you are; the button that moves forward is a
 
 ## Tablet
 
-- The flow's progress tracker is a set of progress segments: steps in a grey container (`surface/stepper`, radius 8, `elevation/card`), each a label over a 4 px bar. Current and Visited bars are `accent/primary`, Unvisited bars `border/default`. A Visited step shows the check icon.
+- The flow's progress tracker is a set of progress segments: steps in a grey container (`background/stepper`, radius 8, `elevation/card`), each a label over a 4 px bar. Current and Visited bars are `background/accent`, Unvisited bars `border/default`. A Visited step shows the check icon.
 - On the Review step the bars turn green. {{decision:9 Oct 2026}}

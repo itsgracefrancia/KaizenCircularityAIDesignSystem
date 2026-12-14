@@ -41,8 +41,8 @@ The label and its description sit at the left, the toggle at the right.
 
 ```tree
 Toggle    40 × 20, padding 2, fully round
-  Track   off: switch/track-off; on: accent/primary
-  Knob    16, text/on-color; at the left when off, the right when on
+  Track   off: background/toggle-off; on: background/accent
+  Knob    16, text/on-bold; at the left when off, the right when on
 ```
 
 ## Properties

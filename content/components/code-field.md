@@ -59,9 +59,9 @@ Empty, Filled and Focused, without and with an error.
 ```tree
 Label row     label/default; a red * when required
 Digits        fill the field's width (293 on the sign-in column), gap 5
-  Code digit  39 high, fills its share; surface/input, 1 px border/default, radius 5
+  Code digit  39 high, fills its share; background/input, 1 px border/default, radius 5
     Digit     heading/h1, text/primary
-    Caret     Focused only: 1 × 20, surface/inverse
+    Caret     Focused only: 1 × 20, background/inverse
 Message       optional, body/default, text/secondary
 ```
 
@@ -69,10 +69,10 @@ Message       optional, body/default, text/secondary
 
 | State | Look |
 |---|---|
-| Empty | `surface/input`, 1 px `border/default` |
+| Empty | `background/input`, 1 px `border/default` |
 | Filled | The digit in `heading/h1` |
 | Focused | 2 px `border/focus` and the caret |
-| Error (any of the above) | 2 px `border/error` |
+| Error (any of the above) | 2 px `border/invalid` |
 
 ## Properties
 

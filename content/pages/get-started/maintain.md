@@ -89,7 +89,7 @@ Icons are Google's Material Symbols, Outlined, weight 400. Add the icon to `cont
 | A fence that opens with `example Name` | A live example with Show code and Copy; add `{block}` for full-width content |
 | A fence that opens with `tree` | A layout tree |
 | `{{lozenge:success|Ready}}`, `{{tag:Admin}}`, `{{icon:more_horiz}}`, `{{token:accent/primary}}`, `{{decision:3 Dec 2026}}` | A Lozenge, a Tag, an icon, a token with its swatch, a decision marker |
-| `{{tokens group="Accent"}}`, `{{token-explorer}}`, `{{type-styles}}`, `{{spacing}}`, `{{radius}}`, `{{elevation}}`, `{{icons}}`, `{{component-grid}}` | Tables and galleries built from the token files |
+| `{{tokens group="Charts"}}`, `{{token-explorer}}`, `{{type-styles}}`, `{{spacing}}`, `{{radius}}`, `{{elevation}}`, `{{icons}}`, `{{component-grid}}` | Tables and galleries built from the token files |
 
 Lozenge appearances: `success`, `information`, `warning`, `danger`, `neutral`; add `noled` for a pill without the dot.
 

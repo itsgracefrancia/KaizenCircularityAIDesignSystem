@@ -36,9 +36,9 @@ Several tags sit 5 apart.
 
 ```tree
 Tag     20 high, padding 2/6, radius 5; hugs its label
-        surface/tag; Active: accent/primary-soft
+        background/chip; Active: background/accent-soft
 Label   tag/default (Regular 11, upper case, +4 %)
-        text/primary; Active: accent/primary-deep
+        text/primary; Active: text/information
 ```
 
 Several tags sit 5 apart (`space/inline-gap`).

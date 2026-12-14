@@ -2,6 +2,13 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 14 Dec 2026
+
+- **One colour set for the tablet and the desktop.** Every colour token has a new name: what it colours, then what it means (`background/success-subtle`, `text/danger`, `icon/warning`, `border/information`). 121 tokens replace the tablet's 107, and the old names are listed on [All tokens](#/foundations/tokens). [Colour](#/foundations/colour)
+- **Every meaning meets 4.5:1 on its own tint.** Tints are all 15 %, Warning text is darker (#9f5d00) and dark-mode Danger text lighter (#ff7b74). Low (below range) and AI join Success, Information, Warning, Danger and Neutral. [Colour](#/foundations/colour)
+- **One filled red,** #e0202a in both modes (4.8:1 with white), for every red fill that carries text or an icon. [Colour](#/foundations/colour)
+- **Twelve chart categories,** up from four, and a far-below colour. [Colour](#/foundations/colour)
+
 ## 4 Dec 2026
 
 - **Five data and input components:** [Range slider](#/components/range-slider), [Metric value](#/components/metric-value), [Legend item](#/components/legend-item), [Timeline](#/components/timeline) and [AI suggestion](#/components/ai-suggestion), with the `auto_awesome` icon for a value the AI suggests. [Components](#/components)

@@ -73,8 +73,8 @@ Turn the label off when the option's content sits next to the box.
 
 ```tree
 Checkbox    hugs its content, gap 8
-  Box       19 × 19, radius 5, surface/control, 1 px border/control
-            Checked or Indeterminate: accent/primary, a 16 check or remove mark in text/on-color
+  Box       19 × 19, radius 5, background/control, 1 px border/control
+            Checked or Indeterminate: background/accent, a 16 check or remove mark in text/on-bold
   Tag       optional, before the label
   Label     body/default, text/primary; body/strong when checked or indeterminate
 Count       optional, body/small, text/tertiary, at the far right
@@ -84,11 +84,11 @@ Count       optional, body/small, text/tertiary, at the far right
 
 | State | Box | Label |
 |---|---|---|
-| Unchecked | `surface/control`, 1 px `border/control` | `body/default` |
-| Checked | `accent/primary`, check mark in `text/on-color` | `body/strong` |
-| Indeterminate | `accent/primary`, remove mark in `text/on-color` | `body/strong` |
+| Unchecked | `background/control`, 1 px `border/control` | `body/default` |
+| Checked | `background/accent`, check mark in `text/on-bold` | `body/strong` |
+| Indeterminate | `background/accent`, remove mark in `text/on-bold` | `body/strong` |
 | Disabled, unchecked | No fill, 1 px `border/input-disabled` | `text/disabled` |
-| Disabled, checked or indeterminate | `surface/disabled`, mark in `text/disabled` | `text/disabled` |
+| Disabled, checked or indeterminate | `background/disabled`, mark in `text/disabled` | `text/disabled` |
 
 When disabled, the tag shows at 50 % and the count in `text/disabled`.
 

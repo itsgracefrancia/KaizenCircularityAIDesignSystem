@@ -89,13 +89,13 @@ A [Text field](#/components/text-field) with an icon after the value; its label,
 
 | Part | Value |
 |---|---|
-| Container | `surface/overlay-form`, 1 px `border/default`, radius 5, `elevation/floating`, padding 15 |
+| Container | `background/panel`, 1 px `border/default`, radius 5, `elevation/floating`, padding 15 |
 | Position | 5 below the field, with no scrim |
 | Header | 31 high: previous month, the month and year in `heading/h3`, next month |
 | Weekdays | Su to Sa, 20 high, `body/small`, `text/tertiary` |
 | Day | 39 × 39, `body/default` |
 | Today | Outlined, `body/strong` |
-| Selected | `accent/primary` fill, `body/strong`, `text/on-color` |
+| Selected | `background/accent` fill, `body/strong`, `text/on-bold` |
 | Disabled | `text/disabled`; can't be picked |
 
 ## Properties

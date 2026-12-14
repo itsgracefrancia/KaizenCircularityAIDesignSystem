@@ -47,9 +47,9 @@ When the share done isn't known yet: a short segment moves along the track.
 | Radius | Fully round |
 | Width | Fills its container |
 | Track | `border/default` |
-| Fill | `accent/primary`; its width is the share done |
-| Success | Fill `status/complete`, when it's done |
-| Inverse | Track `surface/avatar-overlay`, fill `text/on-color` |
+| Fill | `background/accent`; its width is the share done |
+| Success | Fill `icon/success`, when it's done |
+| Inverse | Track `background/avatar-overlay`, fill `text/on-bold` |
 | Indeterminate | A 30 % segment that moves along the track |
 
 ## Properties

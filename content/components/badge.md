@@ -87,15 +87,15 @@ Counts that need attention, such as unread items.
 
 | Appearance | Fill | Text |
 |---|---|---|
-| Neutral | `surface/badge` | `text/primary` |
-| Information | `status/info-surface` | `accent/primary-deep` |
-| Success | `status/complete-surface` | `status/complete-text` |
-| Warning | `status/warning-surface` | `status/warning-text` |
-| Danger | `status/error-surface` | `text/destructive` |
-| Information bold | `accent/primary` | `text/on-color` |
-| Success bold | `status/complete-text` | `text/on-inverse` |
-| Warning bold | `status/warning-text` | `text/on-inverse` |
-| Danger bold | `status/error` | `text/on-color` |
+| Neutral | `background/neutral-subtle` | `text/primary` |
+| Information | `background/information-subtle` | `text/information` |
+| Success | `background/success-subtle` | `text/success` |
+| Warning | `background/warning-subtle` | `text/warning` |
+| Danger | `background/danger-subtle` | `text/danger` |
+| Information bold | `background/information-bold` | `text/on-bold` |
+| Success bold | `background/success-bold` | `text/inverse` |
+| Warning bold | `background/warning-bold` | `text/inverse` |
+| Danger bold | `background/danger-bold` | `text/on-bold` |
 
 ## Properties
 
@@ -131,7 +131,7 @@ Don't put words in a badge: a state is a Lozenge.
 ## Accessibility
 
 - **Screen reader:** a number alone needs context. The label before it usually gives it ("Assigned, 3"); otherwise add words, such as "12 unread". Read 99+ as "more than 99".
-- **Contrast:** Neutral, Information, Success and Success bold meet 4.5:1. Known issues: in light mode Warning is 2.9:1 and Warning bold 3.1:1; Danger is 3.8:1 on a card in dark mode; Information bold is 3.5:1 in light mode and 3.2:1 in dark, and Danger bold 3.6:1 and 3.4:1.
+- **Contrast:** Neutral, Information, Success, Warning and Danger meet 4.5:1 in both modes (Warning is 4.7:1 in light mode; Danger 4.9:1 on a card in dark), and so do Success bold, Warning bold (5.2:1 in light mode) and Danger bold (4.8:1 in both modes). Known issue: Information bold is 3.5:1 in light mode and 3.2:1 in dark.
 
 ## Content guidelines
 
@@ -148,5 +148,6 @@ Don't put words in a badge: a state is a Lozenge.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Colours follow the merged colour set: Warning and Danger meet 4.5:1, Warning bold fills with the darker `text/warning`, and Danger bold with `background/danger-bold`, #e0202a in both modes (4.8:1) |
 | 4 Dec 2026 | Full page: each appearance as its own example, Properties and Accessibility |
 | 4 Dec 2026 | First version. The Segment's count is now a Neutral Badge |

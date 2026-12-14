@@ -41,7 +41,7 @@ It floats at the bottom centre of the screen, over the content, while rows are s
 
 ```tree
 Bulk action bar   hugs its content; padding 10/15, gap 10
-                  surface/hover, 1 px border/default, radius 5, elevation/floating
+                  background/control, 1 px border/default, radius 5, elevation/floating
 ├ Selection       a checked Checkbox with the count (“2 selected”)
 ├ Divider         1 × 24, border/divider
 ├ Change status   a Default Compact button with expand_more after its label

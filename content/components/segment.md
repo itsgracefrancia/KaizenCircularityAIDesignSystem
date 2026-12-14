@@ -44,7 +44,7 @@ Segment    30 high, padding 4/10, gap 6, radius 7
 
 | State | Fill | Border | Label |
 |---|---|---|---|
-| Selected | `surface/tab-selected` | 1 px `border/tab-selected` | `body/strong`, `text/primary` |
+| Selected | `background/control-raised` | 1 px `border/tab-selected` | `body/strong`, `text/primary` |
 | Unselected | None | None | `body/default`, `text/secondary` |
 
 ## Properties

@@ -62,7 +62,7 @@ On its own row, 10 below the filter chips, at full width.
 ```tree
 Label row   optional (off by default), label/default
 Field       39 high (Default) or 31 (Compact), padding 0/15, gap 10
-            surface/input, 1 px border/default, radius 5
+            background/input, 1 px border/default, radius 5
   Icon      search, 19, icon/default
   Text      body/default; placeholder text/placeholder
   Clear     Filled and Focused only: cancel, 19 (16 Compact), icon/default
@@ -75,7 +75,7 @@ Field       39 high (Default) or 31 (Compact), padding 0/15, gap 10
 | Placeholder | "Search" in `text/placeholder`; no Clear |
 | Filled | The text in `text/primary`, with Clear |
 | Focused | 2 px `border/focus`, with Clear |
-| Disabled | `surface/input-disabled`, `border/input-disabled`, `text/disabled`; no Clear |
+| Disabled | `background/input-disabled`, `border/input-disabled`, `text/disabled`; no Clear |
 
 There's no Invalid or Inactive state.
 

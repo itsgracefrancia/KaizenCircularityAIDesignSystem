@@ -45,7 +45,7 @@ Radio items in a [Dropdown menu](#/components/dropdown-menu), for one choice suc
 
 ```tree
 Radio       16 × 16, round
-  Checked   accent/primary ring (2), then a 3 px radio/dot-ring, then the radio/dot centre
+  Checked   border/accent ring (2), then a 3 px background/radio-ring, then the background/radio-dot centre
   Unchecked 1 px border/control, no fill
 ```
 

@@ -70,7 +70,7 @@ Radio card    fills its column (248 in the library), padding 10/15, gap 15
 
 | State | Fill | Label |
 |---|---|---|
-| Checked | `surface/control-raised` | `text/primary` |
+| Checked | `background/control-raised` | `text/primary` |
 | Unchecked | None | `text/secondary` |
 
 ## Properties

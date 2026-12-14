@@ -4,7 +4,7 @@ lead: Full-width Radio cards for a choice between a few options.
 ---
 ## Rules
 
-Radio cards, full width, 5 apart, all with card elevation. The checked card is raised ({{token:surface/control-raised}}), the others outlined.
+Radio cards, full width, 5 apart, all with card elevation. The checked card is raised ({{token:background/control-raised}}), the others outlined.
 
 ## Tablet
 

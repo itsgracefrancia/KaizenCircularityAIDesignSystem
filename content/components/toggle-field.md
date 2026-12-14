@@ -36,7 +36,7 @@ The row is raised, the label turns primary and the field appears below.
 ```tree
 Toggle field   fills its column, 1 px border/default, radius 5
   Off          39 high, padding 0/15; no fill
-  On           padding 10/15, gap 15; surface/control-raised
+  On           padding 10/15, gap 15; background/control-raised
   Header       label at the left, the Toggle at the right
     Label      label/tab; text/secondary when off, text/primary when on
     Toggle     40 × 20

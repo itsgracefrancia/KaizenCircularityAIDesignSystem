@@ -50,7 +50,7 @@ Set the control to fill its container; the segments share the width.
 ## Anatomy
 
 ```tree
-Segmented control   hugs its segments; surface/tab-strip, radius 8, padding 1, gap 2; 32 high
+Segmented control   hugs its segments; background/tab-strip, radius 8, padding 1, gap 2; 32 high
   Segment           30 high, padding 4/10, gap 6, radius 7
 ```
 

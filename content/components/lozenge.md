@@ -75,15 +75,15 @@ A Lozenge hugs its label. Set to fill, it stretches across its container and its
 
 ## Colours
 
-Each appearance is built from its tones: a solid dot, a darker text tone, a translucent fill and a 43 % border. There's no `status/error-text` token, so Danger's text is `text/destructive`.
+Each appearance is built from its meaning's tokens: the icon colour for the dot, the text colour, the 15 % subtle fill and the 43 % border.
 
 | Appearance | Dot | Text | Fill | Border |
 |---|---|---|---|---|
-| Success | `status/complete` | `status/complete-text` | `status/complete-surface` | `status/complete-border` |
-| Information | `accent/primary` | `accent/primary-deep` | `accent/primary-soft` | `status/info-border` |
-| Warning | `status/warning` | `status/warning-text` | `status/warning-surface` | `status/warning-border` |
-| Danger | `status/error` | `text/destructive` | `status/error-surface` | `status/error-border` |
-| Neutral | `icon/default` | `text/secondary` | `surface/badge` | `status/neutral-border` |
+| Success | `icon/success` | `text/success` | `background/success-subtle` | `border/success` |
+| Information | `icon/information` | `text/information` | `background/information-subtle` | `border/information` |
+| Warning | `icon/warning` | `text/warning` | `background/warning-subtle` | `border/warning` |
+| Danger | `icon/danger` | `text/danger` | `background/danger-subtle` | `border/danger` |
+| Neutral | `icon/default` | `text/secondary` | `background/neutral-subtle` | `border/neutral` |
 
 ## Properties
 
@@ -123,7 +123,7 @@ Don't show a state as a grey Tag.
 
 - **Screen reader:** the label says the state; the dot is decorative. In a table, the column header gives it context.
 - **Colour:** the label carries the meaning, so the state doesn't rely on colour.
-- **Contrast:** Success meets 4.5:1. Known issues: Warning is 2.9:1 and Neutral 4.3:1 in light mode; Information is 4.49:1 in light mode and 4.3:1 on a card in dark; Danger is 3.8:1 on a card in dark mode.
+- **Contrast:** on a card, Success is 5.7:1 in light mode and 5.3:1 in dark, Information 5.3:1 and 5.4:1, Warning 4.7:1 and 5.4:1, and Danger 5.2:1 and 4.9:1. Known issue: Neutral is 4.3:1 in light mode.
 
 ## Related
 
@@ -135,6 +135,7 @@ Don't show a state as a grey Tag.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Colours follow the merged colour set: every status tint is 15 %; Information's fill is `background/information-subtle` (it was `accent/primary-soft`); Warning text is darker and dark-mode Danger text lighter, so every appearance but Neutral meets 4.5:1 |
 | 4 Dec 2026 | Full page: each appearance as its own example, stretched, Properties and Accessibility. Information's fill is `accent/primary-soft`, as in the library (it was `status/info-surface`); the colour table is the library's. Neutral's label is Pending |
 | 3 Dec 2026 | Renamed from Status Tag. Its statuses are now appearances: Complete and Enabled are Success, In Progress is Information, Error is Danger; Warning and Neutral keep their names |
 | 3 Dec 2026 | First version |

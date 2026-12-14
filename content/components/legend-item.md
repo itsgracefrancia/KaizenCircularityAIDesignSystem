@@ -15,7 +15,7 @@ For bars and areas.
 
 ### Dot
 
-For points: ringed in `surface/scrim`.
+For points: ringed in `background/wash`.
 
 ```example Dot
 <div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dot"></span>Actual</span></div>
@@ -26,7 +26,7 @@ For points: ringed in `surface/scrim`.
 For lines.
 
 ```example Line
-<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--line" style="background:var(--accent-primary)"></span>Output</span></div>
+<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--line" style="background:var(--chart-category-1)"></span>Output</span></div>
 ```
 
 ### Dashed line
@@ -42,7 +42,7 @@ For a target.
 Items in one row, 10 apart. Set each marker to its series' colour.
 
 ```example A legend
-<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--accent-primary)"></span>Source A</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--data-optimized)"></span>Source B</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--status-warning)"></span>Below target</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed"></span>Target</span></div>
+<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-category-1)"></span>Source A</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--icon-ai)"></span>Source B</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-below-plan)"></span>Below target</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed"></span>Target</span></div>
 ```
 
 ## With a graph
@@ -50,7 +50,7 @@ Items in one row, 10 apart. Set each marker to its series' colour.
 A legend goes only with a graph.
 
 ```example With a graph
-<figure class="ds-kpi-card" style="margin:0" aria-label="Output, 1,248 units, up 4.2%. Bars every two hours against a target of 70."><div class="ds-kpi-card__head"><span class="ds-kpi-card__label">Output</span><span class="ds-kpi-card__row"><span class="ds-kpi-card__value">1,248<small>units</small></span><span class="ds-lozenge ds-lozenge--success ds-lozenge--no-led">+4.2%</span></span></div><div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--accent-primary)"></span>On target</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--status-warning)"></span>Below target</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed"></span>Target</span></div><svg viewBox="0 0 358 188" width="358" height="188" class="ds-kpi-chart" aria-hidden="true"><text x="26" y="10" text-anchor="end" style="font:400 11px var(--font);fill:var(--text-secondary)">120</text><line x1="42" y1="0.0" x2="358" y2="0.0" style="stroke:var(--border-divider);stroke-width:1"/><text x="26" y="56.0" text-anchor="end" style="font:400 11px var(--font);fill:var(--text-secondary)">80</text><line x1="42" y1="52.0" x2="358" y2="52.0" style="stroke:var(--border-divider);stroke-width:1"/><text x="26" y="108.0" text-anchor="end" style="font:400 11px var(--font);fill:var(--text-secondary)">40</text><line x1="42" y1="104.0" x2="358" y2="104.0" style="stroke:var(--border-divider);stroke-width:1"/><text x="26" y="156" text-anchor="end" style="font:400 11px var(--font);fill:var(--text-secondary)">0</text><text x="55.17" y="184" text-anchor="middle" style="font:400 11px var(--font);fill:var(--text-secondary)">12AM</text><text x="134.17" y="184" text-anchor="middle" style="font:400 11px var(--font);fill:var(--text-secondary)">6AM</text><text x="213.17" y="184" text-anchor="middle" style="font:400 11px var(--font);fill:var(--text-secondary)">12PM</text><text x="292.17" y="184" text-anchor="middle" style="font:400 11px var(--font);fill:var(--text-secondary)">6PM</text><rect x="48.17" y="75.4" width="14" height="80.6" style="fill:var(--status-warning)"/><rect x="74.5" y="58.5" width="14" height="97.5" style="fill:var(--accent-primary)"/><rect x="100.83" y="50.7" width="14" height="105.3" style="fill:var(--accent-primary)"/><rect x="127.17" y="54.6" width="14" height="101.4" style="fill:var(--accent-primary)"/><rect x="153.5" y="70.2" width="14" height="85.8" style="fill:var(--status-warning)"/><rect x="179.83" y="80.6" width="14" height="75.4" style="fill:var(--status-warning)"/><rect x="206.17" y="62.4" width="14" height="93.6" style="fill:var(--accent-primary)"/><rect x="232.5" y="41.6" width="14" height="114.4" style="fill:var(--accent-primary)"/><rect x="258.83" y="36.4" width="14" height="119.6" style="fill:var(--accent-primary)"/><rect x="285.17" y="45.5" width="14" height="110.5" style="fill:var(--accent-primary)"/><rect x="311.5" y="53.3" width="14" height="102.7" style="fill:var(--accent-primary)"/><rect x="337.83" y="48.1" width="14" height="107.9" style="fill:var(--accent-primary)"/><line x1="42" y1="156" x2="358" y2="156" style="stroke:var(--border-default);stroke-width:1"/><line x1="42" y1="65.0" x2="358" y2="65.0" style="stroke:var(--accent-neutral);stroke-width:1.5;stroke-dasharray:4 3"/></svg></figure>
+<figure class="ds-kpi-card" style="margin:0" aria-label="Output, 1,248 units, up 4.2%. Bars every two hours against a target of 70."><div class="ds-kpi-card__head"><span class="ds-kpi-card__label">Output</span><span class="ds-kpi-card__row"><span class="ds-kpi-card__value">1,248<small>units</small></span><span class="ds-lozenge ds-lozenge--success ds-lozenge--no-led">+4.2%</span></span></div><div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-category-1)"></span>On target</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-below-plan)"></span>Below target</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed"></span>Target</span></div><svg viewBox="0 0 358 188" width="358" height="188" class="ds-kpi-chart" aria-hidden="true"><text x="26" y="10" text-anchor="end" style="font:400 11px var(--font);fill:var(--text-secondary)">120</text><line x1="42" y1="0.0" x2="358" y2="0.0" style="stroke:var(--border-divider);stroke-width:1"/><text x="26" y="56.0" text-anchor="end" style="font:400 11px var(--font);fill:var(--text-secondary)">80</text><line x1="42" y1="52.0" x2="358" y2="52.0" style="stroke:var(--border-divider);stroke-width:1"/><text x="26" y="108.0" text-anchor="end" style="font:400 11px var(--font);fill:var(--text-secondary)">40</text><line x1="42" y1="104.0" x2="358" y2="104.0" style="stroke:var(--border-divider);stroke-width:1"/><text x="26" y="156" text-anchor="end" style="font:400 11px var(--font);fill:var(--text-secondary)">0</text><text x="55.17" y="184" text-anchor="middle" style="font:400 11px var(--font);fill:var(--text-secondary)">12AM</text><text x="134.17" y="184" text-anchor="middle" style="font:400 11px var(--font);fill:var(--text-secondary)">6AM</text><text x="213.17" y="184" text-anchor="middle" style="font:400 11px var(--font);fill:var(--text-secondary)">12PM</text><text x="292.17" y="184" text-anchor="middle" style="font:400 11px var(--font);fill:var(--text-secondary)">6PM</text><rect x="48.17" y="75.4" width="14" height="80.6" style="fill:var(--chart-below-plan)"/><rect x="74.5" y="58.5" width="14" height="97.5" style="fill:var(--chart-category-1)"/><rect x="100.83" y="50.7" width="14" height="105.3" style="fill:var(--chart-category-1)"/><rect x="127.17" y="54.6" width="14" height="101.4" style="fill:var(--chart-category-1)"/><rect x="153.5" y="70.2" width="14" height="85.8" style="fill:var(--chart-below-plan)"/><rect x="179.83" y="80.6" width="14" height="75.4" style="fill:var(--chart-below-plan)"/><rect x="206.17" y="62.4" width="14" height="93.6" style="fill:var(--chart-category-1)"/><rect x="232.5" y="41.6" width="14" height="114.4" style="fill:var(--chart-category-1)"/><rect x="258.83" y="36.4" width="14" height="119.6" style="fill:var(--chart-category-1)"/><rect x="285.17" y="45.5" width="14" height="110.5" style="fill:var(--chart-category-1)"/><rect x="311.5" y="53.3" width="14" height="102.7" style="fill:var(--chart-category-1)"/><rect x="337.83" y="48.1" width="14" height="107.9" style="fill:var(--chart-category-1)"/><line x1="42" y1="156" x2="358" y2="156" style="stroke:var(--border-default);stroke-width:1"/><line x1="42" y1="65.0" x2="358" y2="65.0" style="stroke:var(--chart-target);stroke-width:1.5;stroke-dasharray:4 3"/></svg></figure>
 ```
 
 # Specs
@@ -58,8 +58,8 @@ A legend goes only with a graph.
 ```tree
 Legend item    H, gap 5; hugs
 ├ Marker       in the series colour
-│              Square 8 × 8, radius 2 · Dot 8, ringed 1.5 px in surface/scrim
-│              Line 12 × 2, radius 1 · Dashed line 14 wide, 1.5 px accent/neutral, 3 on and 2 off
+│              Square 8 × 8, radius 2 · Dot 8, ringed 1.5 px in background/wash
+│              Line 12 × 2, radius 1 · Dashed line 14 wide, 1.5 px chart/target, 3 on and 2 off
 └ Label        body/default, text/secondary
 ```
 

@@ -132,7 +132,7 @@ Opens from the dates, or from Custom range. Tap a start day, then an end day; Ap
 ```tree
 Label row       label/default; a red * when required
 Field           39 high (Default) or 31 (Compact), padding 0/15, gap 10; 373 wide in the library
-                surface/input, 1 px border/default, radius 5
+                background/input, 1 px border/default, radius 5
   Icon          calendar_month, 19
   Preset        optional: the name and short form, body/default; then expand_more
   Divider       1 px, full height, border/default

@@ -156,12 +156,12 @@ Subtle has no fill and no padding: it hugs its label, 17 high, with a gap of 6.
 
 | Appearance | Fill | Label | Icon beside the label | Border | Text style |
 |---|---|---|---|---|---|
-| Primary | `button/primary-top` → `button/primary-bottom` | `text/on-color` | `text/on-color` | — | `body/strong` |
-| Default | `button/secondary-top` → `button/secondary-bottom` | `text/primary` | `icon/default` | 1 px `border/default` | `body/strong` |
-| Danger | As Default | `text/destructive` | `text/destructive` | 1 px `border/default` | `body/strong` |
-| Inverse | `button/inverse-top` → `button/inverse-bottom` | `text/on-inverse` | `text/on-inverse` | — | `body/strong` |
-| Subtle | None | `accent/primary` | `accent/primary` | — | `body/default` |
-| Disabled, filled appearances | `surface/input-disabled` | `text/disabled` | `text/disabled` | — | `body/strong` |
+| Primary | `button/primary-top` → `button/primary-bottom` | `text/on-bold` | `text/on-bold` | — | `body/strong` |
+| Default | `button/default-top` → `button/default-bottom` | `text/primary` | `icon/default` | 1 px `border/default` | `body/strong` |
+| Danger | As Default | `text/danger` | `text/danger` | 1 px `border/default` | `body/strong` |
+| Inverse | `button/inverse-top` → `button/inverse-bottom` | `text/inverse` | `text/inverse` | — | `body/strong` |
+| Subtle | None | `text/accent` | `text/accent` | — | `body/default` |
+| Disabled, filled appearances | `background/input-disabled` | `text/disabled` | `text/disabled` | — | `body/strong` |
 | Disabled, Subtle | None | `text/disabled` | `text/disabled` | — | `body/default` |
 
 An icon-only button's icon takes the label colour, so it's `text/primary` in Default. Radius 5 for every filled appearance.
@@ -217,7 +217,7 @@ Don't put the primary action at the left.
 
 - **Keyboard:** Tab moves to the button; Enter or Space activates it. A disabled button is skipped. There's no focus state yet, so keep the browser's focus ring.
 - **Screen reader:** use a `<button>`; its label is its name. An icon-only button needs a name (`aria-label`), such as "Notifications". An icon beside a label is decorative.
-- **Contrast:** Default and Inverse labels meet 4.5:1. Known issues: Primary's white label is 2.9 to 3.9:1 on its blue gradient in light mode and 2.8 to 3.6:1 in dark; Subtle's blue is 3.5:1 in light mode and 4.4:1 on a card in dark; Danger's red is 4.46:1 at the top of its fill in dark mode, just under. Disabled buttons have no minimum.
+- **Contrast:** Default, Inverse and Danger labels meet 4.5:1 (Danger's red is 6.4:1 in light mode and 5.0:1 at the top of its fill in dark). Known issues: Primary's white label is 2.9 to 3.9:1 on its blue gradient in light mode and 2.8 to 3.6:1 in dark; Subtle's blue is 3.5:1 in light mode and 4.4:1 on a card in dark; Disabled buttons have no minimum.
 
 ## Content guidelines
 
@@ -247,6 +247,7 @@ Don't use Title Case.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | The Danger label is `text/danger`, lighter in dark mode (5.0:1 at the top of its fill) |
 | 4 Dec 2026 | Full page: every appearance at both spacings, disabled, icons before, after and alone, Properties and Accessibility. An icon-only Compact button is 36 × 31 (was 31 × 31), and its icon takes the label colour (was `icon/default`). An icon beside a label is Small (16) |
 | 3 Dec 2026 | Renamed: Type is now Appearance (Secondary is Default, Destructive is Danger, Tertiary is Subtle) and Size is now Spacing. The two text-link types moved to [Link](#/components/link) |
 | 3 Dec 2026 | First version |

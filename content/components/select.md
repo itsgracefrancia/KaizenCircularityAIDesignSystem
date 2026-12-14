@@ -119,7 +119,7 @@ Add the menu's search field and group labels when there are many options.
 Label row     label/default, text/primary; a red * when required
    5
 Field         39 high (Default) or 31 (Compact), padding 0/15, gap 10
-              surface/input, 1 px border/default, radius 5
+              background/input, 1 px border/default, radius 5
   Icon before optional, 19
   Value       body/default, or a Tag; placeholder "Select" in text/placeholder
   Chevron     expand_more, 19, icon/default
@@ -134,8 +134,8 @@ Menu          a Dropdown menu, 5 below, as wide as the field
 | Placeholder | "Select" in `text/placeholder` |
 | Filled | The value in `text/primary` |
 | Focused | 2 px `border/focus`, while its menu is open |
-| Disabled | `surface/input-disabled`, `border/input-disabled`, `text/disabled` |
-| Invalid | 2 px `border/error`; the message in `text/destructive` |
+| Disabled | `background/input-disabled`, `border/input-disabled`, `text/disabled` |
+| Invalid | 2 px `border/invalid`; the message in `text/danger` |
 | Inactive | No fill, `border/subtle`, `text/disabled` |
 
 ## Properties

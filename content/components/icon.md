@@ -37,10 +37,10 @@ Icons in buttons take the button's text colour.
 For Flag icons and the Empty state.
 
 ```example Large
-<i class="i" data-i="check_circle" style="font-size:24px;color:var(--status-complete)"></i>
-<i class="i" data-i="info" style="font-size:24px;color:var(--accent-primary)"></i>
-<i class="i" data-i="warning" style="font-size:24px;color:var(--status-warning)"></i>
-<i class="i" data-i="error" style="font-size:24px;color:var(--text-destructive)"></i>
+<i class="i" data-i="check_circle" style="font-size:24px;color:var(--icon-success)"></i>
+<i class="i" data-i="info" style="font-size:24px;color:var(--icon-information)"></i>
+<i class="i" data-i="warning" style="font-size:24px;color:var(--icon-warning)"></i>
+<i class="i" data-i="error" style="font-size:24px;color:var(--icon-danger)"></i>
 ```
 
 # Specs
@@ -93,6 +93,7 @@ Each icon is its own component; see [Icons](#/foundations/icons) for the set.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Colours follow the merged colour set: the Large error icon is `icon/danger`, the red the Flag uses (it was the darker text red) |
 | 4 Dec 2026 | `check_circle`, `info`, `warning` and `error` are filled Material Symbols, as in the Flag; `error` was unfilled |
 | 4 Dec 2026 | The site draws every icon as the library does: unfilled, except the filled status icons |
 | 4 Dec 2026 | Names the source: Google's Material icons (Material Symbols, Outlined, weight 400) |

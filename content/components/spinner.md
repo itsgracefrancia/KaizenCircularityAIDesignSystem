@@ -62,7 +62,7 @@ lead: Shows that something is loading or running, when the wait is short.
 | Part | Value |
 |---|---|
 | Track | `border/default` |
-| Arc | `accent/primary`, a quarter turn, round ends |
+| Arc | `border/accent`, a quarter turn, round ends |
 | Motion | Turns until the content arrives; still when motion is reduced |
 | Place | Centred in the area that's loading |
 

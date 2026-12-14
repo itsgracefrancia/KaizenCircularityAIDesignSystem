@@ -1,56 +1,58 @@
 ---
 title: Colour
-lead: Colour comes from one set of tokens with a light and a dark mode. Every colour is a token, picked by its role.
+lead: Colour comes from one set of tokens for the tablet and the desktop, with a light and a dark mode. Every colour is a token, named for what it colours and then for what it means.
 ---
 ## Rules
 
-- Pick a token by its role, not its hex. Many tokens share a value in one mode and differ in the other. Each token's use says where it goes.
-- Light and dark are two modes of one set of colour tokens. The theme sets the mode.
+- One set of colour tokens for every platform. Light and dark are its two modes; the theme sets the mode. {{decision:14 Dec 2026}}
+- A token's name says what it colours, then what it means: `background/danger-subtle`, `text/success`, `icon/warning`, `border/information`. Pick a token by its name, not by its hex. {{decision:14 Dec 2026}}
+- Tokens with the same value in both modes are one token. Each token's use says where it goes. {{decision:14 Dec 2026}}
 - Every fill, stroke and effect colour is a token. No raw hex. {{decision:16 Oct 2026}}
-- Dark mode uses neutral greys: on the tablet, a #191919 page with #2a2a2a cards, #202020 bars and #282828 inputs. {{decision:9 and 13 Oct 2026}}
+- Dark mode uses neutral greys: a #191919 page with #2a2a2a cards, #202020 bars and #282828 inputs. {{decision:9 and 13 Oct 2026}}
 - Brand artwork (the logo, flags, QR codes) keeps the same value in every mode, on purpose.
 
-## Roles
+## Groups
 
-| Group | Roles |
+| Group | What it colours |
 |---|---|
-| `surface/` | page (behind everything); header (app bar, dialog and panel header bands); navigation and navigation-selected; overlay and overlay-form (dialogs, panels, menus); footer (dialog and panel footer bands); card, card-nested, card-unselected; table-header and row; toolbar; input, input-unit, input-disabled; button; control, control-raised, control-selected; menu-selected and menu-hover (menu rows); hover (floating action panel); tab-strip and tab-selected; stepper; tag; badge; skeleton and skeleton-subtle (loading placeholders); sunken; rule (1 px rules); disabled and disabled-row (inactive tables); inverse (tooltips); avatar; scrim |
-| `text/` | primary (body, values, titles, labels); secondary (table headers, descriptions, secondary lines); tertiary (group labels, counts); placeholder; disabled; on-color; on-inverse; navigation-selected; control; destructive |
-| `icon/` | default: every icon |
-| `border/` | default (cards, tables, rows, inputs, buttons, dialogs, bars); subtle (settings-row dividers); divider; control; tab-selected; focus and error (2 px on an input); input-disabled |
-| `accent/` | primary (primary actions, links, progress, selected marks); primary-deep (text on accent tints); primary-surface (active filter chip); primary-soft (active Tag); neutral (target lines) |
-| `status/` | complete, warning, error, info, neutral |
-| `data/` | predicted, optimized, out-of-spec (and its border) |
-| `chart/` | category-1 to 4; area fades |
-| Component colours | Button gradients (primary, secondary, inverse), toggle track, radio dot, scrollbar thumb, shadows |
+| `background/` | Fills: the page; panels (the app bar, the navigation drawer, dialogs, side panels, menus); cards; table header and footer bands; inputs; chips; controls; hover and selected rows; disabled areas; tooltips (`inverse`); the dim behind dialogs (`scrim`). Each meaning's subtle tint and bold fill, the accent, and tracks. Toggle, radio and scrollbar parts |
+| `text/` | Text: primary, secondary, tertiary, placeholder, disabled; on bold fills (`on-bold`) and on inverse surfaces (`inverse`); selected and control labels; links and their icons (`accent`); each meaning's text |
+| `icon/` | Icons and marks such as dots, markers and swatches: default, primary, on bold fills, and each meaning's mark |
+| `border/` | Strokes: default, subtle, divider, control, focus, invalid, the selected tab, the accent, and each meaning's 43 % tone border |
+| `chart/` | Data: categories 1 to 12, predicted values, target lines, below plan, far below, delays and hour shading |
+| `button/` | The top and bottom of each button gradient: primary, default, inverse and danger |
+| `shadow/`, `logo/` | The colours of the elevation styles; the logo |
 
-## Accent
+## Meanings
 
-{{tokens group="Accent"}}
+Each meaning has a text colour, an icon colour for marks, a subtle tint at 15 %, a bold fill and a 43 % border. On its own tint, each meaning's text meets 4.5:1 in both modes. {{decision:14 Dec 2026}}
 
-## Status
+| Meaning | When | Lozenge |
+|---|---|---|
+| Success | Done, healthy, on | {{lozenge:success|Success}} |
+| Information | In progress | {{lozenge:information|Information}} |
+| Warning | Needs attention | {{lozenge:warning|Warning}} |
+| Danger | Failed, blocked | {{lozenge:danger|Danger}} |
+| Neutral | Off, inactive | {{lozenge:neutral|Neutral}} |
+| Low | Below its range | — |
+| AI | Suggested by the system | — |
 
-Each status has four tones: a solid mark, a darker text tone, a translucent surface (15–25 %) and a 43 % border. Lozenges and section messages are built from them.
+- Bold fills carry white text, or `text/inverse` where the fill turns light in dark mode (Success and Warning).
+- Danger bold is #e0202a in both modes, 4.8:1 with white, for every filled red that carries text or an icon. Red marks with nothing on them use the brighter `icon/danger`. {{decision:14 Dec 2026}}
+- Known issue: white on the Information bold blue (the accent) is 3.5:1 in light mode and 3.2:1 in dark.
 
-| Meaning | Lozenge |
-|---|---|
-| Done, healthy, on | {{lozenge:success|Success}} |
-| In progress | {{lozenge:information|Information}} |
-| Needs attention | {{lozenge:warning|Warning}} |
-| Failed, blocked | {{lozenge:danger|Danger}} |
-| Off, inactive | {{lozenge:neutral|Neutral}} |
+{{tokens group="Status, accent and AI"}}
 
-{{tokens group="Status"}}
+## Charts
 
-## Data and charts
-
-- **Data:** predicted values are cyan ({{token:data/predicted}}), optimized values violet ({{token:data/optimized}}), out of spec red ({{token:data/out-of-spec}}).
-- **Charts:** categories take `chart/category-1` to `4` in order. On target {{token:accent/primary}}; below target {{token:status/warning}}; the target line dashed {{token:accent/neutral}}. Areas fade 50 → 38 → 0 %.
-- Slot 3 has the same value as `data/optimized`: never both in one chart.
+- Categories take `chart/category-1` to `12` in order. Slot 3 has the same value as `icon/ai`: never both in one chart.
+- On target {{token:chart/category-1}}; below target {{token:chart/below-plan}}; far below {{token:chart/far-below}}; the target line dashed {{token:chart/target}}. Areas fade 50 → 38 → 0 %.
+- Predicted values are cyan ({{token:chart/predicted}}), optimized values violet ({{token:icon/ai}}), out of spec red ({{token:icon/danger}}).
+- Known issues: against a light card, slots 5, 7, 9, 10 and 11 are 1.7:1 to 2.9:1, under the 3:1 graphics need; against a dark card, slot 12 is 1.6:1.
 - **Legend:** only with a graph. A colour key under a table counts as a legend. {{decision:3 Dec 2026}}
 
-{{tokens group="Data and charts"}}
+{{tokens group="Charts"}}
 
 ## All colour tokens
 
-Surfaces, text, borders, component colours and the logo are on [All tokens](#/foundations/tokens).
+Every token, with the old names it replaces, is on [All tokens](#/foundations/tokens).

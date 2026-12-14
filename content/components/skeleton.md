@@ -50,12 +50,12 @@ Shaped like the rows that will arrive.
 
 | Part | Value |
 |---|---|
-| Fill | `surface/skeleton` |
+| Fill | `background/skeleton` |
 | Radius | 5 |
 | Text line | 12 high; as wide as the text it stands for |
 | Avatar | 39 × 39, or the avatar's size |
 | Block | Any size: an image, a card, a graph |
-| Shimmer | A `surface/skeleton-subtle` highlight that crosses the shape every 1.5 s; still when motion is reduced |
+| Shimmer | A `background/hover` highlight that crosses the shape every 1.5 s; still when motion is reduced |
 
 ## Properties
 
@@ -67,7 +67,7 @@ Shaped like the rows that will arrive.
 # Usage
 
 :::decision 4 Dec 2026
-Skeleton has three shapes and an optional shimmer, in two new colour tokens: `surface/skeleton` and `surface/skeleton-subtle`.
+Skeleton has three shapes and an optional shimmer, in two new colour tokens: `background/skeleton` and `background/hover`.
 :::
 
 ## Usage

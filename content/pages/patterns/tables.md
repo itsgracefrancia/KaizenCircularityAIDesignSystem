@@ -41,7 +41,7 @@ lead: The card table: a card with a 1 px border, radius 5 and card elevation, a 
 
 ## Rules
 
-- **The card table:** a card with a 1 px border, radius 5 and card elevation. A header band ({{token:surface/table-header}}, column labels in the overline style, secondary text), then rows on {{token:surface/row}}, each with a bottom 1 px border. Header and rows have 15 side padding and 15 between columns. Row height is per platform.
+- **The card table:** a card with a 1 px border, radius 5 and card elevation. A header band ({{token:background/table-header}}, column labels in the overline style, secondary text), then rows on {{token:background/card}}, each with a bottom 1 px border. Header and rows have 15 side padding and 15 between columns. Row height is per platform.
 - **Columns:** fixed widths; a header label and its cells share one width. A cell's text stays left. Size the columns so the total fits the body.
 - **Content:** body text; secondary details in secondary text. Numbers right-aligned, with the unit after a space (6.00 %, $ XX.XX / lb). An empty numeric cell shows “-”. A status is a [Lozenge](#/components/lozenge) and a category a [Tag](#/components/tag).
 - **Parts:** a table is built from the [Table](#/components/table) row and cell components.
@@ -79,9 +79,9 @@ Don't left-align numbers, drop the space before the unit or leave an empty cell 
 
 ```tree
 Table            V, gap 0, full width, 1 px border/default, r5, elevation/card
-├ Row (header)   39 high, H, pad 0/15, gap 15 (space/table-column-gap), surface/table-header, bottom 1 px border/default
+├ Row (header)   39 high, H, pad 0/15, gap 15 (space/table-column-gap), background/table-header, bottom 1 px border/default
 │                labels overline/default, text/secondary
-└ Row × n        39 high, the same padding and gap, surface/row, bottom 1 px border/default
+└ Row × n        39 high, the same padding and gap, background/card, bottom 1 px border/default
 ```
 
 - Wide tables keep the row menu and the first column in a fixed left part with `elevation/sticky-edge`; the rest scrolls.

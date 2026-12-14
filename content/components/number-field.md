@@ -101,12 +101,12 @@ The value it replaces, struck through, before the new one.
 ```tree
 Label row     label/default, text/primary; a red * when required
    5
-Field         39 high (Default) or 31 (Compact); surface/input, 1 px border/default, radius 5
+Field         39 high (Default) or 31 (Compact); background/input, 1 px border/default, radius 5
   Value area  fills, padding 0/15, gap 10, right-aligned
-    Previous  optional, body/strikethrough, data/optimized
+    Previous  optional, body/strikethrough, text/ai
     Value     body/default; placeholder text/placeholder
-  Unit        optional, padding 0/15, surface/input-unit, a 1 px border/default at the left; text/primary
-  Stepper     instead of the unit: − and + boxes, 39 wide (31 Compact), surface/input-unit, icons 19 (16 Compact)
+  Unit        optional, padding 0/15, background/chip, a 1 px border/default at the left; text/primary
+  Stepper     instead of the unit: − and + boxes, 39 wide (31 Compact), background/chip, icons 19 (16 Compact)
 Message       optional, body/default, text/secondary
 ```
 
@@ -119,9 +119,9 @@ The library's Default field is 280 wide; in a form it fills its column.
 | Placeholder | Value in `text/placeholder` |
 | Filled | Value in `text/primary` |
 | Focused | 2 px `border/focus` |
-| Disabled | `surface/input-disabled`, `border/input-disabled`, value and unit in `text/disabled` |
-| Invalid | 2 px `border/error`; the message in `text/destructive` |
-| Inactive | No fill, `border/subtle`, text in `text/disabled`; unit and stepper boxes `surface/disabled-row` |
+| Disabled | `background/input-disabled`, `border/input-disabled`, value and unit in `text/disabled` |
+| Invalid | 2 px `border/invalid`; the message in `text/danger` |
+| Inactive | No fill, `border/subtle`, text in `text/disabled`; unit and stepper boxes `background/disabled-row` |
 
 ## Properties
 
@@ -149,7 +149,7 @@ The library's Default field is 280 wide; in a form it fills its column.
 
 - **Keyboard:** Tab moves to the field. The arrow keys change the value by one when there's a stepper. The − and + buttons are in the tab order after the field.
 - **Screen reader:** the label names the field, and the unit should be part of its name or description ("Threshold, percent"). Link the message with `aria-describedby`; when it's Invalid, set `aria-invalid`. A previous value needs words, such as "was 70".
-- **Contrast:** values, labels and messages meet 4.5:1. Known issues: in light mode the placeholder is 3.5:1, the field's border 1.3:1 and the focus border 1.9:1, all under the minimum; in dark mode an Inactive value is 2.5:1 and a previous value 3.9:1.
+- **Contrast:** values, labels, messages and the previous value meet 4.5:1. Known issues: in light mode the placeholder is 3.5:1, the field's border 1.3:1 and the focus border 1.9:1, all under the minimum; in dark mode an Inactive value is 2.5:1.
 
 ## Content guidelines
 
@@ -165,5 +165,6 @@ The library's Default field is 280 wide; in a form it fills its column.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | The previous value is `text/ai`, which meets 4.5:1 in both modes (it was 3.9:1 in dark) |
 | 4 Dec 2026 | Full page: an example of each state and option, specs, usage and accessibility. The unit box now matches the library |
 | 3 Dec 2026 | Renamed from Number Input: Error is now Invalid, Size is now Spacing |

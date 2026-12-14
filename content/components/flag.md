@@ -77,14 +77,14 @@ Flags stack at the bottom left of the screen, newest on top, 10 apart.
 | Width | 400 |
 | Padding | 15; gap 10 |
 | Radius | 5 |
-| Default | `surface/overlay`, 1 px `border/default`, `elevation/floating` |
-| Icon | Large 24: `check_circle` in `status/complete`, `info` in `accent/primary`, `warning` in `status/warning`, `error` in `status/error` |
+| Default | `background/panel`, 1 px `border/default`, `elevation/floating` |
+| Icon | Large 24: `check_circle` in `icon/success`, `info` in `icon/information`, `warning` in `icon/warning`, `error` in `icon/danger` |
 | Title | `body/strong`, `text/primary` |
 | Description | `body/default`, `text/secondary`, 5 under the title |
-| Actions | Up to two, as text buttons in `accent/primary`, 15 apart |
+| Actions | Up to two, as text buttons in `text/accent`, 15 apart |
 | Close | A Small `close` icon, `icon/default` |
-| Bold fill | Success `status/complete-text`, Information `accent/primary`, Warning `status/warning-text`, Error `status/error` |
-| Bold text and icon | `text/on-inverse` on Success and Warning; `text/on-color` on Information and Error. Actions underlined |
+| Bold fill | Success `background/success-bold`, Information `background/information-bold`, Warning `background/warning-bold`, Error `background/danger-bold` |
+| Bold text and icon | `text/inverse` on Success and Warning; `text/on-bold` on Information and Error. Actions underlined |
 | Position | The bottom left of the screen, over the content |
 | Stack | Newest on top, 10 apart |
 
@@ -136,7 +136,7 @@ Don't use a flag for a field's error: show it on the field.
 - **Keyboard:** a flag doesn't take focus when it opens. Its actions and close are in the tab order.
 - **Screen reader:** announce flags through a live region: `role="status"` for Success and Information, `role="alert"` for Warning and Error. Name the close button "Close".
 - **Timing:** a flag that closes by itself pauses while it's hovered or focused, so there's time to use Undo.
-- **Contrast:** titles and descriptions meet 4.5:1. Known issues: actions are 3.5:1 in light mode; the Success icon is 2.2:1 and the Warning icon 1.9:1 in light mode, under the 3:1 icons need; in Bold flags, Information is 3.5:1 in light mode and 3.2:1 in dark, Error 3.6:1 and 3.4:1, and Warning 3.1:1 in light mode.
+- **Contrast:** titles and descriptions meet 4.5:1, and so do Bold Error (4.8:1 in both modes) and Bold Warning (5.2:1 in light mode). Known issues: actions are 3.5:1 in light mode; the Success icon is 2.2:1 and the Warning icon 1.9:1 in light mode, under the 3:1 icons need; Bold Information is 3.5:1 in light mode and 3.2:1 in dark.
 
 ## Content guidelines
 
@@ -154,6 +154,7 @@ Don't use a flag for a field's error: show it on the field.
 
 | Date | Change |
 |---|---|
+| 14 Dec 2026 | Colours follow the merged colour set: Bold Error fills with `background/danger-bold`, #e0202a (4.8:1), and Bold Warning with the darker `text/warning` (5.2:1) |
 | 4 Dec 2026 | Full page: each appearance as its own example, stacked flags, Properties and Accessibility |
 | 4 Dec 2026 | Every appearance uses a filled Material Symbols icon, error included (it was unfilled) |
 | 4 Dec 2026 | First version |

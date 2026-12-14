@@ -61,8 +61,8 @@ Range slider   280 wide in the library; V, gap 5
 ├ Label row    the label (label/default, text/primary) · the current value at the right (body/default, text/secondary)
 └ Control      39 high, for touch
    ├ Track     4 high, fully round, border/default
-   ├ Range     the chosen part, accent/primary
-   └ Thumb     20; text/on-color, 1 px border/control, elevation/card; one or two
+   ├ Range     the chosen part, background/accent
+   └ Thumb     20; text/on-bold, 1 px border/control, elevation/card; one or two
 ```
 
 The track is drawn like the [Progress bar](#/components/progress-bar), and the thumbs like the [Toggle](#/components/toggle)'s knob.

@@ -113,10 +113,10 @@ Icons are Default size (19) in `icon/default`.
 Label row   label/default, text/primary; a red * when required, 2 after it
    5
 Field       39 high (Default) or 31 (Compact), padding 0/15, gap 10
-            surface/input, 1 px border/default, radius 5
+            background/input, 1 px border/default, radius 5
             icons Default (19), icon/default; value body/default
    5
-Message     body/default, text/secondary; text/destructive when Invalid
+Message     body/default, text/secondary; text/danger when Invalid
 ```
 
 The library's field is 280 wide; in a form it fills its column. With its label, a Default field is 63 high and a Compact one 55.
@@ -125,11 +125,11 @@ The library's field is 280 wide; in a form it fills its column. With its label, 
 
 | State | Field | Value |
 |---|---|---|
-| Placeholder | `surface/input`, 1 px `border/default` | `text/placeholder` |
+| Placeholder | `background/input`, 1 px `border/default` | `text/placeholder` |
 | Filled | As Placeholder | `text/primary` |
 | Focused | 2 px `border/focus` | `text/primary` |
-| Invalid | 2 px `border/error`; the message turns `text/destructive` | `text/primary` |
-| Disabled | `surface/input-disabled`, 1 px `border/input-disabled` | `text/disabled` |
+| Invalid | 2 px `border/invalid`; the message turns `text/danger` | `text/primary` |
+| Disabled | `background/input-disabled`, 1 px `border/input-disabled` | `text/disabled` |
 | Inactive | No fill, 1 px `border/subtle` | `text/disabled` |
 
 ## Properties

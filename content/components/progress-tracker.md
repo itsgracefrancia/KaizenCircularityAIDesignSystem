@@ -57,7 +57,7 @@ An optional check on visited steps and a lock on steps that aren't open yet.
 
 ```tree
 Progress tracker   fills the width, 52 high, padding 12/15, gap 8
-                   surface/stepper, 1 px border/default, radius 8, elevation/card
+                   background/stepper, 1 px border/default, radius 8, elevation/card
   Step             shares the width equally, gap 5
     Overline       optional: "Step n", overline/default
     Label          an optional check or lock icon, then the step's name
@@ -68,8 +68,8 @@ Progress tracker   fills the width, 52 high, padding 12/15, gap 8
 
 | State | Label | Bar | Overline |
 |---|---|---|---|
-| Current | `body/strong`, `text/primary` | `accent/primary` | `accent/primary-deep` |
-| Visited | `label/tab`, `text/secondary`; optional check | `accent/primary` | `text/secondary` |
+| Current | `body/strong`, `text/primary` | `background/accent` | `text/information` |
+| Visited | `label/tab`, `text/secondary`; optional check | `background/accent` | `text/secondary` |
 | Unvisited | `label/tab`, `text/tertiary`; optional lock | `border/default` | `text/tertiary` |
 
 ## Properties

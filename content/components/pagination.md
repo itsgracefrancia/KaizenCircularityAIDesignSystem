@@ -95,7 +95,7 @@ A page number, and the current page, selected.
 | Right | First and Previous, the page numbers, Next and Last: three groups 10 apart, 5 apart inside each |
 | Arrows | Icon-only Default buttons, Compact |
 | Page button | 31 high, at least 31 wide; `body/default`, `text/secondary` |
-| Current page | Page button, Selected: `surface/tab-selected`, 1 px `border/tab-selected`, `body/strong`, `text/primary`, radius 5 |
+| Current page | Page button, Selected: `background/control-raised`, 1 px `border/tab-selected`, `body/strong`, `text/primary`, radius 5 |
 | Ellipsis | “…”, 31 wide, before the last page |
 
 ## Properties

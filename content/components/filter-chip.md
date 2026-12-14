@@ -61,8 +61,8 @@ A chip opens its options in a [Dropdown menu](#/components/dropdown-menu): Check
 | Size | 33 high; hugs its content |
 | Padding | 6/9; gap 5 |
 | Radius | 5 |
-| Idle | `surface/input`, 1 px `border/default`; label `body/default`, `text/secondary`; `expand_more` (Default 19, `icon/default`) |
-| Active | `accent/primary-surface`, no border; label `body/strong`, `accent/primary-deep`; the value as an active Tag; `expand_more` in `accent/primary-deep`; `close_small` (Default 19, `icon/default`) to clear it |
+| Idle | `background/input`, 1 px `border/default`; label `body/default`, `text/secondary`; `expand_more` (Default 19, `icon/default`) |
+| Active | `background/accent-subtle`, no border; label `body/strong`, `text/information`; the value as an active Tag; `expand_more` in `text/information`; `close_small` (Default 19, `icon/default`) to clear it |
 
 ## Properties
 

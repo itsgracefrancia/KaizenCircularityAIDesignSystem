@@ -22,7 +22,7 @@ At the right, before Notifications and the avatar.
 ## Anatomy
 
 ```tree
-Clock    86 × 39, padding 0/15; surface/header, 1 px border/default, radius 5
+Clock    86 × 39, padding 0/15; background/panel, 1 px border/default, radius 5
          The fill is the app bar's, so in the bar it reads as an outline
   Date   body/default, text/secondary
   Time   body/default, text/primary
