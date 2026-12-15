@@ -19,7 +19,7 @@
           "name": "background/panel",
           "light": "#ffffff",
           "dark": "#202020",
-          "use": "App bar, navigation drawer and side navs; dialogs and their headers, side panels, menus, Flags"
+          "use": "App bar, navigation drawer and side navs; dialogs and their headers, side panels, menus, Flags; a decision card"
         },
         {
           "name": "background/card",
@@ -234,7 +234,7 @@
           "name": "background/low-subtle",
           "light": "#3db0f0 a0.15",
           "dark": "#3db0f0 a0.15",
-          "use": "Below range: the soft box behind a value"
+          "use": "Below range: the soft box behind a value; tinted table cells"
         },
         {
           "name": "background/ai-subtle",
@@ -372,7 +372,7 @@
           "name": "text/ai",
           "light": "#5e55d6",
           "dark": "#a79fff",
-          "use": "AI text: suggested values, the AI Lozenge"
+          "use": "AI text: suggested values, the AI chip’s label and the pending count; the AI Lozenge"
         }
       ]
     },
@@ -472,7 +472,7 @@
           "name": "border/focus",
           "light": "#0088ff a0.5",
           "dark": "#0091ff a0.5",
-          "use": "Focused input, 2 px"
+          "use": "Focused input or table cell, 2 px"
         },
         {
           "name": "border/invalid",

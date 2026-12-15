@@ -327,7 +327,7 @@
     },
     {
       "slug": "table", "name": "Table", "group": "Text and data display", "status": "draft", "doc": "components/table.md",
-      "variants": "Table row: Header / Default / Selected, 39 high. Table cell: Header, Number header, Text, Number, Tag, Lozenge, Avatar, Link, Row menu, Checkbox. Properties: Label, Value, Detail, Show detail.",
+      "variants": "Table row: Header, Group header, Default, Two lines, Selected, Editing, Add and Totals, with or without the row menu; 39 high on the tablet, 40 on the desktop (48 for two lines and editing). Table cell: Header, Number header, Group, Text, Number, Tag, Lozenge, Avatar, Link, Button, Field, AI suggestion, Row menu, Checkbox; Tone, Edited, Focused and AI target.",
       "use": "The card table's rows and cells.",
       "thumb": "<div class=\"ds-table\" style=\"width:206px\"><div class=\"ds-row ds-row--head\" style=\"height:30px\"><div class=\"ds-cell\" style=\"flex:1\">Name</div><div class=\"ds-cell\" style=\"width:72px\">Status</div></div><div class=\"ds-row\" style=\"height:34px\"><div class=\"ds-cell\" style=\"flex:1\">Item A</div><div class=\"ds-cell\" style=\"width:72px\"><span class=\"ds-lozenge ds-lozenge--success\">Enabled</span></div></div></div>"
     },
@@ -351,8 +351,8 @@
     },
     {
       "slug": "ai-suggestion", "name": "AI suggestion", "group": "Text and data display", "status": "draft", "doc": "components/ai-suggestion.md",
-      "variants": "One component. Properties: Value, Show actions, Show reject. The auto_awesome mark, the value, then Approve, Modify and Reject.",
-      "use": "A value the AI suggests, shown where it applies, with Approve, Modify and Reject.",
+      "variants": "Inline (the mark, the value in violet, then Approve, Modify and Reject), Chip, Decision card (collapsed or expanded) and Pending count. Properties: Value, Title, Detail, Reason, Count, Show actions, Show reject.",
+      "use": "A value or a decision the AI suggests: inline where it applies, or as a decision card.",
       "thumb": "<span class=\"ds-ai\"><span class=\"ds-ai__value\"><i class=\"i\" data-i=\"auto_awesome\"></i>400 lb</span><span class=\"ds-ai__actions\"><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"check\"></i></span><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"edit\"></i></span><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"close\"></i></span></span></span>"
     }
   ]

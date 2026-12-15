@@ -91,6 +91,28 @@
       "name": "size/lozenge-large",
       "value": "26",
       "where": "Large lozenge height, on both platforms"
+    },
+    {
+      "name": "size/table-header",
+      "value": "39",
+      "where": "Table header row, with its line, on both platforms"
+    },
+    {
+      "name": "size/table-row",
+      "value": "39",
+      "desktop": "40",
+      "where": "Table row, with its line"
+    },
+    {
+      "name": "size/table-row-tall",
+      "value": "39",
+      "desktop": "48",
+      "where": "Two-line and editing table rows, with the line"
+    },
+    {
+      "name": "size/table-group-header",
+      "value": "31",
+      "where": "The group band over a table header, on both platforms"
     }
   ]
 }

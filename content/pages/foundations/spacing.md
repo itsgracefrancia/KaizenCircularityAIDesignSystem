@@ -30,5 +30,6 @@ Control padding 10/16 (Default) and 6/10 (Compact); fields 0/16 with a 10 gap (D
 - Two control heights: Default 39 and Compact 31, for buttons, fields and segmented controls. {{decision:14 Dec 2026}}
 - The tablet uses Default. The desktop uses Compact in panels, dialogs and tables, and Default for page-level controls.
 - Lozenges have their own heights: 19 on the tablet and 22 on the desktop, and 26 for Large on both. {{decision:14 Dec 2026}}
+- So do table rows: 39 on the tablet and 40 on the desktop, and 48 on the desktop for two-line and editing rows. A table header is 39 and a group header 31 on both. Each height includes the row's line.
 
 {{sizes}}
