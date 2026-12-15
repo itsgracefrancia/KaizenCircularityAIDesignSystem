@@ -114,7 +114,7 @@ Reading is 16 on both platforms, so a suggested value is larger than a row's Bod
 
 # Usage
 
-:::decision 14 Dec 2026
+:::decision 15 Dec 2026
 A suggested value is in `Reading` and the AI's violet (`text/ai`) on both platforms, larger than the row's text.
 :::
 
@@ -149,5 +149,5 @@ Approve, Modify and Reject are icon buttons on both platforms, inline and on a d
 
 | Date | Change |
 |---|---|
-| 14 Dec 2026 | One AI suggestion for the tablet and the desktop. The value is in Reading and violet (it was Body, text/primary); the gaps are 6 (were 5). New: Chip, Decision card (collapsed and expanded) and Pending count. In a table, the value it changes is an AI target |
+| 15 Dec 2026 | One AI suggestion for the tablet and the desktop. The value is in Reading and violet (it was Body, text/primary); the gaps are 6 (were 5). New: Chip, Decision card (collapsed and expanded) and Pending count. In a table, the value it changes is an AI target |
 | 4 Dec 2026 | First version, with the `auto_awesome` icon |

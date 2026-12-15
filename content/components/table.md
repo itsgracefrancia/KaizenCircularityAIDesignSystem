@@ -20,7 +20,7 @@ Table rows stacked in a card, the Header row first. The last row has no bottom l
 
 ### Header
 
-The column labels, on `background/table-header`. The row menu cell is empty: just its divider. {{decision:14 Dec 2026}}
+The column labels, on `background/table-header`. The row menu cell is empty: just its divider. {{decision:15 Dec 2026}}
 
 ```example Header row {block}
 <div class="ds-table">
@@ -96,7 +96,7 @@ A Subtle button with `add`, after the row menu cell, for a new row. The row menu
 
 ### Totals
 
-The last row: `Body strong` on the row's colour, with no fill. The row menu cell keeps its divider. {{decision:14 Dec 2026}}
+The last row: `Body strong` on the row's colour, with no fill. The row menu cell keeps its divider. {{decision:15 Dec 2026}}
 
 ```example Totals row {block}
 <div class="ds-table">
@@ -354,11 +354,11 @@ Each height includes the row's 1 px line.
 
 # Usage
 
-:::decision 14 Dec 2026
+:::decision 15 Dec 2026
 A totals row is `Body strong` on the row's colour, with no fill.
 :::
 
-:::decision 14 Dec 2026
+:::decision 15 Dec 2026
 The header's row menu cell is empty, with just its divider. The Row menu button shows only on rows, where it opens the row's menu.
 :::
 
@@ -396,5 +396,5 @@ The header's row menu cell is empty, with just its divider. The Row menu button 
 
 | Date | Change |
 |---|---|
-| 14 Dec 2026 | One table for the tablet and the desktop: rows are 39 high on the tablet and 40 on the desktop, 48 for two lines and editing. New rows: Group header, Two lines, Editing, Add and Totals, and Row menu on or off. New cells: Group, Button, Field and AI suggestion, and four cell states: Tone, Edited, Focused and AI target. The row menu cell holds the Row menu button and is empty in the header. Padding and the column gap are 16 (were 15), the link's gap 6 (was 5). Dates in words |
+| 15 Dec 2026 | One table for the tablet and the desktop: rows are 39 high on the tablet and 40 on the desktop, 48 for two lines and editing. New rows: Group header, Two lines, Editing, Add and Totals, and Row menu on or off. New cells: Group, Button, Field and AI suggestion, and four cell states: Tone, Edited, Focused and AI target. The row menu cell holds the Row menu button and is empty in the header. Padding and the column gap are 16 (were 15), the link's gap 6 (was 5). Dates in words |
 | 4 Dec 2026 | First version: Table row (Header, Default, Selected) and Table cell (ten types) |
