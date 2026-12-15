@@ -69,6 +69,14 @@ A Small icon, for a mark drawn as an icon, such as `auto_awesome` for an AI reco
 <div class="ds-legend"><span class="ds-legend__item"><i class="i" data-i="auto_awesome"></i>AI recommendation</span></div>
 ```
 
+### Tick
+
+For a target on a gauge: a 2 × 8 mark in `chart/target`.
+
+```example Tick
+<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--tick"></span>Target</span></div>
+```
+
 ## Tint chip
 
 The key under a table with tinted cells: each tone's label on its tint.
@@ -101,7 +109,7 @@ Legend item    H, gap 6 (space/inline-gap); hugs
 │              Square 8 × 8, radius 2 · Dot 8, ringed 1.5 px in background/wash
 │              Line 12 × 2, radius 1 · Dashed line 14 wide, 1.5 px, 3 on and 2 off (chart/target by default)
 │              Stripes 8 × 8: the colour's stripes at 45°, 2 px on and 3 px off, on its tint
-│              Outline 12 × 8: a 1 px border on background/card · Arrow 10 × 8 · Icon: a Small icon
+│              Outline 12 × 8: a 1 px border on background/card · Arrow 10 × 8 · Icon: a Small icon · Tick 2 × 8
 └ Label        Body, text/secondary
 Tint chip      padding 2/8, radius 3; the tone's tint, the label in Body in the tone's text colour
 ```
@@ -112,7 +120,7 @@ Items sit in one row, 10 apart.
 
 | Property | Values |
 |---|---|
-| Marker | Square (default), Dot, Line, Dashed line, Stripes, Outline, Arrow, Icon, Tint chip |
+| Marker | Square (default), Dot, Line, Dashed line, Stripes, Outline, Arrow, Icon, Tick, Tint chip |
 | Tone | Success, Warning, Danger, Low; for a Tint chip |
 | Label | The series' name |
 
@@ -129,7 +137,7 @@ Legends only with a graph. A colour key under a table counts as a legend.
 ## Usage
 
 - A legend goes with a graph, never on its own. A colour key under a table counts as a legend, so tables don't get one.
-- Match the marker to the series: Square for bars and areas, Dot for points, Line for lines, Dashed line for a target, a limit or a forecast, Stripes for a planned share or a delay, Outline for a span held or reserved, Arrow for an event, Icon for a mark drawn as an icon.
+- Match the marker to the series: Square for bars and areas, Dot for points, Line for lines, Dashed line for a target, a limit or a forecast, Stripes for a planned share or a delay, Outline for a span held or reserved, Arrow for an event, Icon for a mark drawn as an icon, Tick for a target on a gauge.
 - Key a table's tinted cells with Tint chips, under the table.
 
 ## Accessibility
@@ -147,5 +155,5 @@ Legends only with a graph. A colour key under a table counts as a legend.
 
 | Date | Change |
 |---|---|
-| 15 Dec 2026 | One Legend item for the tablet and the desktop. New markers: Stripes, Outline, Arrow and Icon, and the Tint chip for a table's key. A Dashed line can mark a limit or a forecast. The marker and the label sit 6 apart (were 5) |
+| 15 Dec 2026 | One Legend item for the tablet and the desktop. New markers: Stripes, Outline, Arrow and Icon, and the Tint chip for a table's key. A Dashed line can mark a limit or a forecast. The marker and the label sit 6 apart (were 5). A Tick marker for a gauge's target |
 | 4 Dec 2026 | First version: Square, Dot, Line and Dashed line |

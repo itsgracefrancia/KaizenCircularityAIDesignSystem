@@ -306,7 +306,13 @@
           "name": "text/on-bold",
           "light": "#ffffff",
           "dark": "#ffffff",
-          "use": "On Primary and Danger buttons, bold Badges, avatars, toggle knobs"
+          "use": "On Primary and Danger buttons, bold Badges, avatars, toggle knobs; names on a timeline's Stop bar and on chart colours where white reads"
+        },
+        {
+          "name": "text/on-chart",
+          "light": "#191b1f",
+          "dark": "#191b1f",
+          "use": "Names and values on light chart colours: duration-bar parts, timeline bars and outage boxes. The same in both modes"
         },
         {
           "name": "text/inverse",
@@ -646,6 +652,48 @@
           "light": "#191b1f a0.04",
           "dark": "#ffffff a0.06",
           "use": "Alternate hour shading on a timeline"
+        },
+        {
+          "name": "chart/done",
+          "light": "→ icon/success",
+          "dark": "→ icon/success",
+          "use": "Timeline bars for what is done"
+        },
+        {
+          "name": "chart/now",
+          "light": "→ icon/information",
+          "dark": "→ icon/information",
+          "use": "Timeline bars, windows and markers for what runs now"
+        },
+        {
+          "name": "chart/planned",
+          "light": "→ background/track",
+          "dark": "→ background/track",
+          "use": "Timeline bars and windows for what is planned; later spans at 50 %"
+        },
+        {
+          "name": "chart/downtime",
+          "light": "→ icon/warning",
+          "dark": "→ icon/warning",
+          "use": "Timeline bars for planned downtime"
+        },
+        {
+          "name": "chart/stop",
+          "light": "→ background/danger-bold",
+          "dark": "→ background/danger-bold",
+          "use": "Timeline bars for a stop, with the name in text/on-bold"
+        },
+        {
+          "name": "chart/marker-done",
+          "light": "→ text/success",
+          "dark": "→ text/success",
+          "use": "Timeline markers for what is done, such as a delivery"
+        },
+        {
+          "name": "chart/marker-planned",
+          "light": "→ text/primary",
+          "dark": "→ text/primary",
+          "use": "Timeline markers for what is planned"
         }
       ],
       "note": "Use the categories in order, from 1."
