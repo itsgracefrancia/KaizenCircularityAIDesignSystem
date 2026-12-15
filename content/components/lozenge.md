@@ -46,7 +46,7 @@ Off, inactive or pending.
 
 ## Bold
 
-A state that needs attention now. Each tone has a bold: a solid fill, with the dot in the label colour. {{decision:14 Dec 2026}}
+A state that needs attention now. Each tone has a bold: a solid fill, with the dot in the label colour. {{decision:14 Dec 2026}} Off target alone isn't enough: behind schedule or plan keeps the tint. See [Colour](#/foundations/colour).
 
 ```example Bold
 <span class="ds-lozenge ds-lozenge--information-bold">In progress</span>

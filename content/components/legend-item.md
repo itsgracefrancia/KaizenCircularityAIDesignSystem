@@ -31,10 +31,50 @@ For lines.
 
 ### Dashed line
 
-For a target.
+For a target, a limit in `icon/danger`, or a forecast in the series colour.
 
 ```example Dashed line
-<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed"></span>Target</span></div>
+<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed"></span>Target</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--icon-danger)"></span>Limit</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--chart-category-1)"></span>Forecast</span></div>
+```
+
+### Stripes
+
+For a planned share or a delay: the colour's stripes on its tint.
+
+```example Stripes
+<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--stripes"></span>Planned</span></div>
+```
+
+### Outline
+
+For a span that's held or reserved: a 1 px border in the colour.
+
+```example Outline
+<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--outline"></span>Reserved</span></div>
+```
+
+### Arrow
+
+For an event at a point in time, such as a delivery.
+
+```example Arrow
+<div class="ds-legend"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--arrow"></span>Delivery</span></div>
+```
+
+### Icon
+
+A Small icon, for a mark drawn as an icon, such as `auto_awesome` for an AI recommendation.
+
+```example Icon
+<div class="ds-legend"><span class="ds-legend__item"><i class="i" data-i="auto_awesome"></i>AI recommendation</span></div>
+```
+
+## Tint chip
+
+The key under a table with tinted cells: each tone's label on its tint.
+
+```example Tint chip
+<div class="ds-legend"><span class="ds-legend__chip ds-legend__chip--success">On target</span><span class="ds-legend__chip ds-legend__chip--warning">Near the limit</span><span class="ds-legend__chip ds-legend__chip--danger">Over the limit</span><span class="ds-legend__chip ds-legend__chip--low">Below range</span></div>
 ```
 
 ## A legend
@@ -56,11 +96,14 @@ A legend goes only with a graph.
 # Specs
 
 ```tree
-Legend item    H, gap 5; hugs
+Legend item    H, gap 6 (space/inline-gap); hugs
 ├ Marker       in the series colour
 │              Square 8 × 8, radius 2 · Dot 8, ringed 1.5 px in background/wash
-│              Line 12 × 2, radius 1 · Dashed line 14 wide, 1.5 px chart/target, 3 on and 2 off
+│              Line 12 × 2, radius 1 · Dashed line 14 wide, 1.5 px, 3 on and 2 off (chart/target by default)
+│              Stripes 8 × 8: the colour's stripes at 45°, 2 px on and 3 px off, on its tint
+│              Outline 12 × 8: a 1 px border on background/card · Arrow 10 × 8 · Icon: a Small icon
 └ Label        Body, text/secondary
+Tint chip      padding 2/8, radius 3; the tone's tint, the label in Body in the tone's text colour
 ```
 
 Items sit in one row, 10 apart.
@@ -69,10 +112,15 @@ Items sit in one row, 10 apart.
 
 | Property | Values |
 |---|---|
-| Marker | Square (default), Dot, Line, Dashed line |
+| Marker | Square (default), Dot, Line, Dashed line, Stripes, Outline, Arrow, Icon, Tint chip |
+| Tone | Success, Warning, Danger, Low; for a Tint chip |
 | Label | The series' name |
 
 # Usage
+
+:::decision 15 Dec 2026
+One size on both platforms: markers 8 high (an Icon is a Small icon) and labels in Body.
+:::
 
 :::decision 3 Dec 2026
 Legends only with a graph. A colour key under a table counts as a legend.
@@ -81,12 +129,13 @@ Legends only with a graph. A colour key under a table counts as a legend.
 ## Usage
 
 - A legend goes with a graph, never on its own. A colour key under a table counts as a legend, so tables don't get one.
-- Match the marker to the series: Square for bars and areas, Dot for points, Line for lines, Dashed line for a target.
+- Match the marker to the series: Square for bars and areas, Dot for points, Line for lines, Dashed line for a target, a limit or a forecast, Stripes for a planned share or a delay, Outline for a span held or reserved, Arrow for an event, Icon for a mark drawn as an icon.
+- Key a table's tinted cells with Tint chips, under the table.
 
 ## Accessibility
 
 - **Screen reader:** the names are text, so they're read in order. Give the graph a text alternative with its values, as on the [KPI graph](#/components/kpi-graph).
-- **Contrast:** labels are 4.9:1 in light mode and 7.9:1 in dark on a card. A marker has its series' colour: see the KPI graph's known issues.
+- **Contrast:** labels are 4.9:1 in light mode and 7.9:1 in dark on a card. A Tint chip's label is 4.6:1 or more on its tint in both modes (Warning 4.7:1 in light mode, Low 4.6:1). A marker has its series' colour: see the KPI graph's known issues.
 
 ## Related
 
@@ -98,4 +147,5 @@ Legends only with a graph. A colour key under a table counts as a legend.
 
 | Date | Change |
 |---|---|
+| 15 Dec 2026 | One Legend item for the tablet and the desktop. New markers: Stripes, Outline, Arrow and Icon, and the Tint chip for a table's key. A Dashed line can mark a limit or a forecast. The marker and the label sit 6 apart (were 5) |
 | 4 Dec 2026 | First version: Square, Dot, Line and Dashed line |

@@ -216,13 +216,13 @@
           "name": "background/danger-bold",
           "light": "#e0202a",
           "dark": "#e0202a",
-          "use": "Every filled red that carries text or an icon: the filled Danger button, Bold lozenge, off-target value box, chips, icon button, Danger bold Badge"
+          "use": "Every filled red that carries text or an icon: the filled Danger button, Bold lozenge, the Danger bold value box (a live reading off target), chips, icon button, Danger bold Badge"
         },
         {
           "name": "background/information-subtle",
           "light": "#0088ff a0.15",
           "dark": "#0091ff a0.15",
-          "use": "Information Lozenge, Badge and value box; the open decision card"
+          "use": "Information Lozenge, Badge and value box; the open decision card; the planned share of a Progress bar"
         },
         {
           "name": "background/information-bold",

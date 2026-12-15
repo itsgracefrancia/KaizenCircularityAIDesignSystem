@@ -195,7 +195,7 @@
     },
     {
       "slug": "progress-bar", "name": "Progress bar", "group": "Loading", "status": "draft", "doc": "components/progress-bar.md",
-      "variants": "Appearance Default / Success / Inverse × Indeterminate. 4 high, fully round.",
+      "variants": "Appearance Default / Success / Inverse / Two-part (the done share solid, the planned share striped) × Value. 6 high on both platforms, fully round.",
       "use": "How far a process has got, when the share done is known.",
       "thumb": "<span class=\"ds-progress\" style=\"width:150px;display:block\"><span class=\"ds-progress__fill\" style=\"width:60%\"></span></span>"
     },
@@ -309,9 +309,9 @@
     },
     {
       "slug": "kpi-tile", "name": "KPI tile", "group": "Text and data display", "status": "draft", "doc": "components/kpi-tile.md",
-      "variants": "",
-      "use": "A `Section title` label over a `Heading` value; tiles share a row equally. See [KPI tiles and graphs](#/patterns/kpi).",
-      "thumb": "<div class=\"ds-kpi-tile\" style=\"flex:none;width:190px\"><span class=\"ds-kpi-tile__label\">Open orders</span><span class=\"ds-kpi-tile__value\">1,284</span></div>"
+      "variants": "Type Tile (a Metric value or a Large Lozenge), App bar (39 high, in four tones) or Strip (a line of figures).",
+      "use": "A `Section title` label over a Metric value or a Large Lozenge; tiles share a row equally. Also a compact KPI for the app bar and a strip of figures. See [KPI tiles and graphs](#/patterns/kpi).",
+      "thumb": "<div class=\"ds-kpi-tile\" style=\"flex:none;width:190px\"><span class=\"ds-kpi-tile__label\">Open orders</span><span class=\"ds-metric\"><span class=\"ds-metric__value\">1,284</span></span></div>"
     },
     {
       "slug": "kpi-graph", "name": "KPI graph", "group": "Text and data display", "status": "draft", "doc": "components/kpi-graph.md",
@@ -333,14 +333,14 @@
     },
     {
       "slug": "metric-value", "name": "Metric value", "group": "Text and data display", "status": "draft", "doc": "components/metric-value.md",
-      "variants": "Appearance Neutral / Information / Success / Warning / Danger \u00d7 Boxed. Properties: Value, Unit, Show unit.",
+      "variants": "Appearance Neutral / Information / Success / Warning / Danger / Danger bold \u00d7 Boxed \u00d7 Size Small / Default / Large. Properties: Value, Unit, Show unit.",
       "use": "A measured or calculated value with its unit, in the tone of its state.",
       "thumb": "<span style=\"display:flex;gap:12px;align-items:center\"><span class=\"ds-metric\"><span class=\"ds-metric__value\">1,250</span>lb</span><span class=\"ds-metric ds-metric--boxed ds-metric--warning\"><span class=\"ds-metric__value\">92</span>%</span></span>"
     },
     {
       "slug": "legend-item", "name": "Legend item", "group": "Text and data display", "status": "draft", "doc": "components/legend-item.md",
-      "variants": "Marker Square / Dot / Line / Dashed line. Property: Label.",
-      "use": "One entry of a graph legend: a marker in the series colour and its name.",
+      "variants": "Marker Square / Dot / Line / Dashed line / Stripes / Outline / Arrow / Icon, or a Tint chip in four tones. Property: Label.",
+      "use": "One entry of a graph legend or a table's colour key: a marker in the series colour and its name, or a tinted chip.",
       "thumb": "<div class=\"ds-legend\" style=\"width:200px\"><span class=\"ds-legend__item\"><span class=\"ds-legend__mark\"></span>On target</span><span class=\"ds-legend__item\"><span class=\"ds-legend__mark\" style=\"background:var(--chart-below-plan)\"></span>Below</span><span class=\"ds-legend__item\"><span class=\"ds-legend__mark ds-legend__mark--dashed\"></span>Target</span></div>"
     },
     {

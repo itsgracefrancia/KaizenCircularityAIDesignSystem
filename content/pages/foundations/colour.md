@@ -39,6 +39,7 @@ Each meaning has a text colour, an icon colour for marks, a subtle tint at 15 %,
 
 - Bold fills carry white text, or `text/inverse` where the fill turns light in dark mode (Success and Warning).
 - Danger bold is #e0202a in both modes, 4.8:1 with white, for every filled red that carries text or an icon. Red marks with nothing on them use the brighter `icon/danger`. {{decision:14 Dec 2026}}
+- **Bold or tint.** A bold fill is for a state that needs action now, such as a live reading that's off target (a level or a temperature). Anything else keeps its tint, even off target: behind schedule or plan, a missed target in a summary or a past period. This holds for every bold: [Lozenge](#/components/lozenge), [Badge](#/components/badge) and [Metric value](#/components/metric-value). {{decision:15 Dec 2026}}
 - Known issue: white on the Information bold blue (the accent) is 3.5:1 in light mode and 3.2:1 in dark.
 
 {{tokens group="Status, accent and AI"}}

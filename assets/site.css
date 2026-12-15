@@ -633,8 +633,10 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 @keyframes ds-spin { to { transform: rotate(360deg); } }
 
 /* Progress bar */
-.ds-progress { position: relative; width: 240px; max-width: 100%; height: 4px; border-radius: 2px; background: var(--border-default); overflow: hidden; }
-.ds-progress__fill { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 2px; background: var(--background-accent); }
+.ds-progress { position: relative; width: 240px; max-width: 100%; height: 6px; border-radius: 3px; background: var(--background-track); overflow: hidden; }
+.ds-progress__fill { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 3px; background: var(--background-accent); }
+/* Two-part: the planned share striped (45 degrees, 2 px on and 3 px off), under the done share */
+.ds-progress__planned { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 3px; background: repeating-linear-gradient(135deg, var(--background-accent) 0 1.41px, transparent 1.41px 3.54px), var(--background-information-subtle); }
 .ds-progress--success .ds-progress__fill { background: var(--icon-success); }
 .ds-progress--inverse { background: var(--background-avatar-overlay); }
 .ds-progress--inverse .ds-progress__fill { background: var(--text-on-bold); }
@@ -912,10 +914,24 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-spark { flex: none; display: block; overflow: visible; }
 .ds-spark-cell { display: inline-flex; align-items: center; gap: 15px; font: 400 12px/1 var(--font); color: var(--text-primary); }
 .ds-kpi-tiles { display: flex; gap: 10px; width: 100%; }
-.ds-kpi-tile { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 5px; height: 69px; padding: 10px 15px; background: var(--background-card); border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-card); }
+/* KPI tile: a card whose height follows its content; tiles in a row stretch to the tallest. The border is drawn inset, so the padding is measured from the outer edge. */
+.ds-kpi-tile { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 16px; background: var(--background-card); border-radius: 5px; box-shadow: inset 0 0 0 1px var(--border-default), var(--elev-card); }
 .ds-kpi-tile--fixed { flex: none; width: 221px; }
-.ds-kpi-tile__label, .ds-kpi-card__label { font: 500 13px/1.2 var(--font); text-transform: uppercase; letter-spacing: .06em; color: var(--text-secondary); }
-.ds-kpi-tile__value { font: 600 16px/1.2 var(--font); color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ds-kpi-tile__label, .ds-kpi-card__label { font: 500 13px/19px var(--font); text-transform: uppercase; letter-spacing: .06em; color: var(--text-secondary); }
+.ds-kpi-tile__label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ds-kpi-tile__value { padding: 4px 0; font: 600 16px/23px var(--font); color: var(--text-primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* App bar KPI: 39 high, the label over the value in its tone, then the unit and target */
+.ds-kpi-appbar { display: inline-flex; flex-direction: column; justify-content: center; height: 39px; padding: 0 16px; border-radius: 5px; background: var(--background-panel); box-shadow: inset 0 0 0 1px var(--border-default); font: 400 12px/17px var(--font); color: var(--text-secondary); white-space: nowrap; vertical-align: middle; }
+.ds-kpi-appbar__row { display: flex; align-items: baseline; gap: 6px; }
+.ds-kpi-appbar__value { font-weight: 600; color: var(--text-primary); }
+.ds-kpi-appbar__value--success { color: var(--text-success); }
+.ds-kpi-appbar__value--warning { color: var(--text-warning); }
+.ds-kpi-appbar__value--danger { color: var(--text-danger); }
+/* KPI strip: one line of figures, 20 apart */
+.ds-kpi-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; font: 400 12px/17px var(--font); color: var(--text-secondary); }
+.ds-kpi-strip__label { font: 500 13px/19px var(--font); text-transform: uppercase; letter-spacing: .06em; }
+.ds-kpi-strip__item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.ds-kpi-strip__name { font-weight: 600; color: var(--text-primary); }
 .ds-kpi-card { display: flex; flex-direction: column; gap: 10px; width: 388px; max-width: 100%; min-height: 297px; padding: 10px 15px; background: var(--background-card); border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-card); }
 .ds-kpi-card__head { display: flex; flex-direction: column; gap: 5px; }
 .ds-kpi-card__row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
@@ -1050,24 +1066,40 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-modal__body .ds-slider { width: 100%; }
 
 /* Metric value */
-.ds-metric { --mv-text: var(--text-primary); --mv-fill: var(--background-neutral-subtle); --mv-border: var(--border-neutral); display: inline-flex; align-items: baseline; gap: 5px; padding: 4px 0; font: 400 12px/17px var(--font); color: var(--text-secondary); white-space: nowrap; vertical-align: middle; }
+.ds-metric { --mv-text: var(--text-primary); --mv-fill: var(--background-neutral-subtle); display: inline-flex; align-items: baseline; gap: 6px; padding: 4px 0; font: 400 12px/17px var(--font); color: var(--text-secondary); white-space: nowrap; vertical-align: middle; }
 .ds-metric__value { font: 600 16px/23px var(--font); color: var(--mv-text); }
-/* Boxed: the border is drawn inside, so a boxed value is as tall as a plain one */
-.ds-metric--boxed { padding: 3px 7px; border: 1px solid var(--mv-border); border-radius: 5px; background: var(--mv-fill); }
-.ds-metric--information { --mv-text: var(--text-information); --mv-fill: var(--background-information-subtle); --mv-border: var(--border-information); }
-.ds-metric--success { --mv-text: var(--text-success); --mv-fill: var(--background-success-subtle); --mv-border: var(--border-success); }
-.ds-metric--warning { --mv-text: var(--text-warning); --mv-fill: var(--background-warning-subtle); --mv-border: var(--border-warning); }
-.ds-metric--danger { --mv-text: var(--text-danger); --mv-fill: var(--background-danger-subtle); --mv-border: var(--border-danger); }
+/* Boxed: the tone's tint with no border, as tall as a plain value; the unit takes the value's style and colour */
+.ds-metric--boxed { padding: 4px 8px; border-radius: 5px; background: var(--mv-fill); font: 600 16px/23px var(--font); color: var(--mv-text); }
+.ds-metric--information { --mv-text: var(--text-information); --mv-fill: var(--background-information-subtle); }
+.ds-metric--success { --mv-text: var(--text-success); --mv-fill: var(--background-success-subtle); }
+.ds-metric--warning { --mv-text: var(--text-warning); --mv-fill: var(--background-warning-subtle); }
+.ds-metric--danger { --mv-text: var(--text-danger); --mv-fill: var(--background-danger-subtle); }
+/* Danger bold, boxed only: a live reading off target that needs action now */
+.ds-metric--danger-bold { --mv-text: var(--text-on-bold); --mv-fill: var(--background-danger-bold); }
+/* Sizes: Small (Body strong) and Large (Key value); Default is Heading */
+.ds-metric--small { padding: 2px 0; }
+.ds-metric--small .ds-metric__value, .ds-metric--small.ds-metric--boxed { font: 600 12px/17px var(--font); }
+.ds-metric--small.ds-metric--boxed { padding: 2px 6px; }
+.ds-metric--large .ds-metric__value, .ds-metric--large.ds-metric--boxed { font: 500 20px/28px var(--font); }
 .ds-metric-row { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
-.ds-kpi-tile .ds-metric { padding: 0; }
 
 /* Legend item */
-.ds-legend { display: flex; flex-wrap: wrap; gap: 10px; font: 400 12px/1.4 var(--font); color: var(--text-secondary); }
-.ds-legend__item { display: inline-flex; align-items: center; gap: 5px; }
+.ds-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font: 400 12px/17px var(--font); color: var(--text-secondary); }
+.ds-legend__item { display: inline-flex; align-items: center; gap: 6px; }
 .ds-legend__mark { flex: none; width: 8px; height: 8px; border-radius: 2px; background: var(--chart-category-1); }
 .ds-legend__mark--dot { border-radius: 50%; box-shadow: 0 0 0 1.5px var(--background-wash); }
 .ds-legend__mark--line { width: 12px; height: 2px; border-radius: 1px; }
-.ds-legend__mark--dashed { width: 14px; height: 1.5px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--chart-target) 0 3px, transparent 3px 5px); }
+.ds-legend__mark--dashed { width: 14px; height: 1.5px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--mk, var(--chart-target)) 0 3px, transparent 3px 5px); }
+.ds-legend__mark--stripes { background: repeating-linear-gradient(135deg, var(--background-accent) 0 1.41px, transparent 1.41px 3.54px), var(--background-information-subtle); }
+.ds-legend__mark--outline { width: 12px; background: var(--background-card); box-shadow: inset 0 0 0 1px var(--chart-category-1); }
+.ds-legend__mark--arrow { width: 10px; border-radius: 0; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.ds-legend__item > svg.i { flex: none; font-size: 16px; color: var(--icon-ai); }
+/* Tint chip: a key for tinted table cells */
+.ds-legend__chip { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 3px; background: var(--chip-bg); color: var(--chip-text); }
+.ds-legend__chip--success { --chip-bg: var(--background-success-subtle); --chip-text: var(--text-success); }
+.ds-legend__chip--warning { --chip-bg: var(--background-warning-subtle); --chip-text: var(--text-warning); }
+.ds-legend__chip--danger { --chip-bg: var(--background-danger-subtle); --chip-text: var(--text-danger); }
+.ds-legend__chip--low { --chip-bg: var(--background-low-subtle); --chip-text: var(--text-low); }
 
 /* Timeline: axis and lanes built like table rows; bars, markers and the now line over the track */
 .ds-timeline { position: relative; width: 100%; overflow: hidden; border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-card); background: var(--background-card); font: 400 12px/1.4 var(--font); color: var(--text-primary); }
