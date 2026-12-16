@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 16 Dec 2026
 
+- **Hour shading reaches the axis.** A timeline shades alternate hours from the top of its axis, as the desktop draws them; the past is still shaded under the axis only. [Timeline](#/components/timeline)
 - **`tv` joins the icon set.** It shows a page as a TV board. Beside a button's label it's Small 16, like every button icon. [Icons](#/foundations/icons) · [Icon](#/components/icon)
 
 ## 15 Dec 2026

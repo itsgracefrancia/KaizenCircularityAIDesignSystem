@@ -5,7 +5,7 @@ lead: Shows what ran, runs and is planned over time: lanes under an hour axis wi
 
 ## Timeline
 
-An axis, a lane per unit, bars for spans of time, markers for moments, the now line, and the past shaded. Alternate hours are shaded too.
+An axis, a lane per unit, bars for spans of time, markers for moments, the now line, and the past shaded. Alternate hours are shaded too, the axis included.
 
 ```example Timeline {block}
 <div>
@@ -213,7 +213,8 @@ Timeline        a card: 1 px border/default, radius 5, elevation/card; full widt
 │               its cause inside in Label, text/primary, padding 0/8
 ├ Window        4 high, radius 2, 3 under the lane's bars
 ├ Marker        a 10 × 8 triangle whose point marks the time, 3 above the bars; its label above it (Label, text/primary), 2 apart
-├ Shading       alternate hours in chart/hour-shade; the past in text/primary at 5 %
+├ Shading       alternate hours in chart/hour-shade, through the axis and every lane
+│               the past in text/primary at 5 %, under the axis only
 └ Now line      a tag (Tag strong, text/inverse, padding 2/6, radius 5) over a 2 px line, both background/inverse
 ```
 
@@ -288,14 +289,14 @@ Day grid          the same card, with the days as its axis
 - Stack lanes under one axis in a card. Place bars, delays, windows, markers and the now line over the lanes' tracks, lined up with the axis.
 - Bars by state: Done for what's done, Now for what runs now, Planned for what's planned, Later for later orders in a schedule, Reference plan for the plan to compare against, Downtime for planned downtime, Stop for a stop.
 - A delay joins the end of its bar: set the bar's Join to End and start the delay where the bar ends. Give the delay its bar's colour as its border, and its cause as its label when it fits.
-- Show as many hours as the view covers, labelled like 8AM. Shade alternate hours and the past, and stretch the now line from the axis to the last lane.
+- Show as many hours as the view covers, labelled like 8AM. Shade alternate hours from the top of the axis and the past from under it, and stretch the now line from the axis to the last lane. {{decision:16 Dec 2026}}
 - In a day grid, group resources in area bands and key the outage types under the grid.
 
 ## Accessibility
 
 - **Screen reader:** give the timeline a text alternative that lists each span with its lane, times and meaning, such as “Unit B stopped from 8:00AM to 8:45AM”. Bars carry their names inside, and markers their labels.
 - **Not colour alone:** bars carry their names and the legend names the states; a delay has its stripes and its cause; outages have their times and the key.
-- **Contrast:** axis labels are 4.6:1 in light mode and 7.3:1 in dark; lane labels 17.2:1 and 14.4:1; the now line 17.2:1 and 14.4:1. Names inside bars are 7.8:1 on Done, 4.9:1 on Now, 10.2:1 on Planned, 13.4:1 on Later, 4.9:1 on Reference plan, 9.1:1 on Downtime and 4.8:1 on Stop in light mode, and 4.8:1 or more in dark. A delay's cause is 8.6:1 on its stripes (7.4:1 in dark). Against a lane, the Now and Stop bars are 3.5:1 and 4.8:1 in light mode (4.4:1 and 3.0:1 in dark); markers are 6.4:1 (Done), 3.5:1 (Now) and 17.2:1 (Planned), and 4.4:1 or more in dark. Thresholds: Danger 3.6:1, Neutral 4.9:1 (4.2:1 and 7.9:1 in dark). Outage times: 4.6:1 on `chart/category-4` (5.8:1 in dark), 4.9:1 on `chart/category-3` in light mode.
+- **Contrast:** axis labels are 4.6:1 in light mode and 7.3:1 in dark (4.5:1 and 6.3:1 under an hour's shading, which lies over them); lane labels 17.2:1 and 14.4:1; the now line 17.2:1 and 14.4:1. Names inside bars are 7.8:1 on Done, 4.9:1 on Now, 10.2:1 on Planned, 13.4:1 on Later, 4.9:1 on Reference plan, 9.1:1 on Downtime and 4.8:1 on Stop in light mode, and 4.8:1 or more in dark. A delay's cause is 8.6:1 on its stripes (7.4:1 in dark). Against a lane, the Now and Stop bars are 3.5:1 and 4.8:1 in light mode (4.4:1 and 3.0:1 in dark); markers are 6.4:1 (Done), 3.5:1 (Now) and 17.2:1 (Planned), and 4.4:1 or more in dark. Thresholds: Danger 3.6:1, Neutral 4.9:1 (4.2:1 and 7.9:1 in dark). Outage times: 4.6:1 on `chart/category-4` (5.8:1 in dark), 4.9:1 on `chart/category-3` in light mode.
 - **Known issues:** in light mode the Done, Downtime and Planned bars are 2.2:1, 1.9:1 and 1.7:1 against a lane and Later 1.3:1 (Planned and Later stay under 3:1 in dark), under the 3:1 graphics need; their names and the legend carry the meaning. The Warning threshold is 1.9:1 in light mode (6.4:1 in dark). The time on a `chart/category-3` outage is 3.8:1 in dark mode. An ended outage's time fades with it, to 1.5:1–2.1:1. A Reference plan name over the shaded past is 4.4:1 in light mode.
 
 ## Related
@@ -311,6 +312,7 @@ Day grid          the same card, with the days as its axis
 
 | Date | Change |
 |---|---|
+| 16 Dec 2026 | Alternate-hour shading runs through the axis as well as the lanes, as the desktop draws it; the past is still shaded under the axis only |
 | 15 Dec 2026 | Both platforms: bars are 22 high with their name inside, in seven states (Done, Now, Planned, Later, Reference plan, Downtime, Stop) on new chart tokens; the four appearances and the Outlined look go. A delay joins its bar's end (Join: End), with a 2 px border in its bar's colour and its cause inside. New: windows, markers in three states with labels, hour and past shading, value lanes with thresholds and events, and a day grid of outages. Padding 0/16 and gap 16 (were 0/15 and 15) |
 | 14 Dec 2026 | Colours follow the merged colour set: every outlined bar takes its meaning's 15 % tint, so Information is `background/information-subtle` (it was the active Tag's blue) and Danger 15 % (it was 25 %) |
 | 4 Dec 2026 | First version: axis, lane, bar (four appearances, solid or outlined), marker and now line |
