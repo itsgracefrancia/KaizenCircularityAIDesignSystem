@@ -92,6 +92,12 @@
       "thumb": "<span class=\"ds-input ds-input--area\" style=\"width:206px\">Moved to the new schedule from Monday.</span>"
     },
     {
+      "slug": "file-upload", "name": "File upload", "group": "Forms and input", "status": "draft", "doc": "components/file-upload.md",
+      "variants": "State Empty / File chosen / Invalid. Properties: Label, Show label, Required, Prompt, Link, Message; File: Name, Details.",
+      "use": "Takes one file from someone's computer: they drop it on the area or browse for it.",
+      "thumb": "<div class=\"ds-upload__drop\" style=\"width:190px;padding:12px 10px;gap:4px\"><i class=\"i\" data-i=\"upload_file\"></i><span class=\"ds-upload__prompt\">Drop a file here, or <span class=\"ds-btn ds-btn--link\">browse</span></span></div>"
+    },
+    {
       "slug": "select", "name": "Select", "group": "Forms and input", "status": "draft", "doc": "components/select.md",
       "variants": "State × Spacing Default (39) / Compact (31) × Multiple. Shows a value, a Tag, or several Tags then +N; `expand_more` at the end.",
       "use": "One choice, or several, in a form or a settings row.",
@@ -326,6 +332,12 @@
       "thumb": "<ol class=\"ds-tracker\" style=\"width:206px\"><li class=\"ds-tracker__step is-visited\"><span class=\"ds-tracker__label\">Items</span></li><li class=\"ds-tracker__step is-current\"><span class=\"ds-tracker__label\">Review</span></li><li class=\"ds-tracker__step\"><span class=\"ds-tracker__label\">Confirm</span></li></ol>"
     },
     {
+      "slug": "step-list", "name": "Step list", "group": "Status indicators", "status": "draft", "doc": "components/step-list.md",
+      "variants": "Step: State Recorded / Pending, Position First / Middle / Last; Step duration; Step list: Pending False / True.",
+      "use": "Shows the steps of a process in order: when each was recorded, by whom, and the time between them.",
+      "thumb": "<ol class=\"ds-steps\" style=\"width:170px\"><li class=\"ds-step\"><div class=\"ds-step__main\"><span class=\"ds-step__rail\"><span class=\"ds-step__dot\"></span></span><div class=\"ds-step__body\"><span class=\"ds-step__title\">Received</span></div></div><div class=\"ds-step__duration\"><span class=\"ds-step__rail\"></span><span class=\"ds-step__time\"><b>0:38</b></span></div></li><li class=\"ds-step is-pending\"><div class=\"ds-step__main\"><span class=\"ds-step__rail\"><span class=\"ds-step__dot\"></span></span><div class=\"ds-step__body\"><span class=\"ds-step__title\">Shipped</span></div></div></li></ol>"
+    },
+    {
       "slug": "sparkline", "name": "Sparkline", "group": "Text and data display", "status": "draft", "doc": "components/sparkline.md",
       "variants": "Trend Up / Down / Flat / Volatile.",
       "use": "A trend in a table row or tile; 60 × 24.",
@@ -360,6 +372,12 @@
       "variants": "Appearance Neutral / Information / Success / Warning / Danger / Danger bold \u00d7 Boxed \u00d7 Size Small / Default / Large. Properties: Value, Unit, Show unit.",
       "use": "A measured or calculated value with its unit, in the tone of its state.",
       "thumb": "<span style=\"display:flex;gap:12px;align-items:center\"><span class=\"ds-metric\"><span class=\"ds-metric__value\">1,250</span>lb</span><span class=\"ds-metric ds-metric--boxed ds-metric--warning\"><span class=\"ds-metric__value\">92</span>%</span></span>"
+    },
+    {
+      "slug": "calculated-values", "name": "Calculated values", "group": "Text and data display", "status": "draft", "doc": "components/calculated-values.md",
+      "variants": "Values 2 / 3 / 4; each Calculated value: Label, Value.",
+      "use": "Shows the values a form works out from its fields, such as a duration or an end time.",
+      "thumb": "<div class=\"ds-calc\" style=\"width:auto\"><div class=\"ds-calc__item\"><span class=\"ds-calc__label\">Hours</span><span class=\"ds-calc__value\">6.5</span></div><div class=\"ds-calc__item\"><span class=\"ds-calc__label\">Est. finish</span><span class=\"ds-calc__value\">8:40 AM</span></div></div>"
     },
     {
       "slug": "legend-item", "name": "Legend item", "group": "Text and data display", "status": "draft", "doc": "components/legend-item.md",

@@ -1210,6 +1210,51 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-scrollbar--vertical { width: 4px; right: 2px; }
 .ds-scrollbar--horizontal { height: 4px; bottom: 2px; }
 
+/* File upload */
+.ds-upload { display: inline-flex; flex-direction: column; gap: 6px; width: 440px; max-width: 100%; vertical-align: top; }
+.ds-upload__drop { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 28px 16px; border: 1px dashed var(--border-default); border-radius: 5px; background: var(--background-sunken); text-align: center; }
+.ds-upload.is-invalid .ds-upload__drop { padding: 27px 15px; border: 2px dashed var(--border-invalid); }
+.ds-upload__drop > svg.i { font-size: 24px; color: var(--icon-default); }
+.ds-upload__prompt { font: 400 12px/17px var(--font); color: var(--text-secondary); }
+.ds-upload__prompt .ds-btn--link { display: inline; font-size: inherit; vertical-align: baseline; }
+.ds-file { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border: 1px solid var(--border-default); border-radius: 5px; }
+.ds-file > svg.i { flex: none; font-size: 24px; color: var(--icon-default); }
+.ds-file__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ds-file__name { font: 600 12px/17px var(--font); color: var(--text-primary); overflow-wrap: anywhere; }
+.ds-file__details { font: 400 12px/17px var(--font); color: var(--text-secondary); }
+.ds-file__remove { flex: none; display: inline-flex; padding: 0; border: 0; background: none; color: var(--icon-default); cursor: pointer; }
+.ds-file__remove svg.i { font-size: 19px; }
+.ds-modal__body > .ds-upload { width: 100%; }
+
+/* Calculated values */
+.ds-calc { display: flex; gap: 16px; width: 360px; max-width: 100%; padding: 10px 16px; border-radius: 5px; background: var(--background-sunken); }
+.ds-calc__item { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.ds-calc__label { font: 400 13px/19px var(--font); color: var(--text-secondary); white-space: nowrap; }
+.ds-calc__value { font: 600 12px/17px var(--font); color: var(--text-primary); white-space: nowrap; }
+
+/* Step list */
+ol.ds-steps { display: flex; flex-direction: column; width: 360px; max-width: 100%; margin: 0; padding: 0; list-style: none; }
+.ds-steps > .ds-step { margin: 0; }
+.ds-step__main, .ds-step__duration { display: flex; gap: 12px; }
+.ds-step__rail { flex: none; display: flex; flex-direction: column; align-items: center; width: 12px; }
+.ds-step__rail::before, .ds-step__rail::after { content: ""; width: 2px; background: var(--border-default); }
+.ds-step__main .ds-step__rail::before { flex: none; height: 4px; }
+.ds-step__rail::after { flex: 1; }
+.ds-step__duration .ds-step__rail::before { display: none; }
+.ds-step:first-child .ds-step__main .ds-step__rail::before, .ds-step:last-child .ds-step__main .ds-step__rail::after { background: none; }
+.ds-step__dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--background-accent); }
+.ds-step__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; padding-bottom: 8px; }
+.ds-step:last-child .ds-step__body { padding-bottom: 0; }
+.ds-step__title { font: 600 12px/17px var(--font); color: var(--text-primary); }
+.ds-step__source { font: 400 11px/16px var(--font); color: var(--text-secondary); }
+.ds-step__time { display: flex; align-items: center; gap: 6px; padding: 2px 0 6px; font: 400 11px/16px var(--font); color: var(--text-secondary); }
+.ds-step__time b { font: 600 12px/17px var(--font); color: var(--text-primary); }
+.ds-step.is-pending .ds-step__dot { background: var(--border-default); }
+.ds-step.is-pending .ds-step__title { color: var(--text-secondary); }
+.ds-step__state { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ds-step__fields { display: flex; gap: 16px; }
+.ds-step__fields .ds-field { width: 160px; }
+
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }
 }

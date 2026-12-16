@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 15 Dec 2026
 
+- **Three more new components, for both platforms.** [File upload](#/components/file-upload) takes one file: drop it or browse for it, and a file that can't be used shows the way a field shows an error. [Calculated values](#/components/calculated-values) shows what a form works out from its fields. The [Step list](#/components/step-list) shows a process's steps, when each was recorded and the time between them; a step not recorded yet is Pending.
 - **Four new components, for both platforms.** [Tabs](#/components/tabs) switch between sections of content in one place. The [Period navigator](#/components/period-navigator) steps a view through time, and its period opens the Calendar. The [Weekday picker](#/components/weekday-picker) picks the days a weekly repeat falls on; a chosen day is filled with the accent, as in the Date picker. The [Scrollbar](#/components/scrollbar) is a 4 px thumb with no track.
 - **Scrollbar colour.** `background/scrollbar` now takes `text/secondary`, as the desktop draws it (it was #878a90 and #98989f). [Colour](#/foundations/colour)
 - **A delay joins its bar.** A delay starts where its bar ends, and the corners where they meet are square, so the two read as one. The bar's Join property squares its end; the delay's start is always square. [Timeline](#/components/timeline)
