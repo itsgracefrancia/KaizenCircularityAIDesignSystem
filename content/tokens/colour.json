@@ -769,8 +769,8 @@
         },
         {
           "name": "background/scrollbar",
-          "light": "#878a90",
-          "dark": "#98989f",
+          "light": "→ text/secondary",
+          "dark": "→ text/secondary",
           "use": "Scrollbar thumbs in lists, menus and tables"
         }
       ]

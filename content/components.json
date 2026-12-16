@@ -128,6 +128,12 @@
       "thumb": "<div class=\"ds-calendar\" style=\"zoom:.62\"><div class=\"ds-calendar__head\"><i class=\"i\" data-i=\"chevron_left\"></i><span>December 2026</span><i class=\"i\" data-i=\"chevron_right\"></i></div><div class=\"ds-calendar__grid\"><span class=\"ds-calendar__wd\">Su</span><span class=\"ds-calendar__wd\">Mo</span><span class=\"ds-calendar__wd\">Tu</span><span class=\"ds-calendar__wd\">We</span><span class=\"ds-calendar__wd\">Th</span><span class=\"ds-calendar__wd\">Fr</span><span class=\"ds-calendar__wd\">Sa</span><span class=\"ds-calendar__day\">13</span><span class=\"ds-calendar__day\">14</span><span class=\"ds-calendar__day\">15</span><span class=\"ds-calendar__day\">16</span><span class=\"ds-calendar__day\">17</span><span class=\"ds-calendar__day is-selected\">18</span><span class=\"ds-calendar__day\">19</span></div></div>"
     },
     {
+      "slug": "weekday-picker", "name": "Weekday picker", "group": "Forms and input", "status": "draft", "doc": "components/weekday-picker.md",
+      "variants": "Spacing Default (39) / Compact (31); each Day toggle: State Off / On, Letter.",
+      "use": "Picks the days a weekly repeat falls on, Monday to Sunday.",
+      "thumb": "<span class=\"ds-weekdays ds-weekdays--compact\" style=\"zoom:.8\"><span class=\"ds-day-toggle\" aria-pressed=\"true\">M</span><span class=\"ds-day-toggle\" aria-pressed=\"false\">T</span><span class=\"ds-day-toggle\" aria-pressed=\"true\">W</span><span class=\"ds-day-toggle\" aria-pressed=\"false\">T</span><span class=\"ds-day-toggle\" aria-pressed=\"true\">F</span><span class=\"ds-day-toggle\" aria-pressed=\"false\">S</span><span class=\"ds-day-toggle\" aria-pressed=\"false\">S</span></span>"
+    },
+    {
       "slug": "dropdown-menu", "name": "Dropdown menu", "group": "Forms and input", "status": "draft", "doc": "components/dropdown-menu.md",
       "variants": "Dropdown menu, Dropdown item and Dropdown group label. Item: Type Default / Checkbox / Radio × State Default / Hover / Disabled × Selected; Appearance Default / Danger. Properties: Label, Show icon, Icon. Menu: Show search, Show group label, Show footer. Selector menus keep the Code and name item (Code, Name; Default, Hover, Selected).",
       "use": "A floating list of actions or options under its trigger: row action menus, filter menus and selectors.",
@@ -186,6 +192,12 @@
       "variants": "Layout Inline (beside the content) / Overlay (over it). Header: Show back, Title, Show action, close. Show footer. 400 wide, 320 at least.",
       "use": "Shows one item, or a short task on it, beside the page while the page stays in view.",
       "thumb": "<div class=\"ds-panel ds-panel--overlay\" style=\"zoom:.5\"><div class=\"ds-panel__head\"><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"arrow_left_alt\"></i></span><span class=\"ds-panel__title\">F. Lastname</span><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"more_horiz\"></i></span></div><div class=\"ds-panel__body\"><span class=\"ds-field\"><span class=\"ds-field__label\">Role</span><span class=\"ds-input\"><span>Editor</span></span></span></div></div>"
+    },
+    {
+      "slug": "scrollbar", "name": "Scrollbar", "group": "Layout and structure", "status": "draft", "doc": "components/scrollbar.md",
+      "variants": "Orientation Vertical / Horizontal. A 4 px thumb with no track.",
+      "use": "Shows that an area scrolls, and how much of it is in view.",
+      "thumb": "<div class=\"ds-table\" style=\"position:relative;width:180px;height:80px\"><div class=\"ds-row ds-row--head\"><div class=\"ds-cell\">Name</div></div><div class=\"ds-row\"><div class=\"ds-cell\">Item A</div></div><div class=\"ds-row\"><div class=\"ds-cell\">Item B</div></div><span class=\"ds-scrollbar ds-scrollbar--vertical\" style=\"top:41px;height:18px\"></span></div>"
     },
     {
       "slug": "spinner", "name": "Spinner", "group": "Loading", "status": "draft", "doc": "components/spinner.md",
@@ -258,6 +270,18 @@
       "variants": "Pagination and Page button. Page button: Default / Selected.",
       "use": "Moves through the pages of a list table; 10 below the table.",
       "thumb": "<span class=\"ds-page-btn\">1</span><span class=\"ds-page-btn is-current\">2</span><span class=\"ds-page-btn\">3</span>"
+    },
+    {
+      "slug": "tabs", "name": "Tabs", "group": "Navigation", "status": "draft", "doc": "components/tabs.md",
+      "variants": "Tabs 2 / 3 / 4 / 5; each Tab: State Default / Selected, Label. 39 high on both platforms.",
+      "use": "Switches between sections of content in one place, such as the parts of a dialog.",
+      "thumb": "<div class=\"ds-tabs\" style=\"width:206px;padding:0 6px;gap:16px\"><span class=\"ds-tab is-selected\">Overview</span><span class=\"ds-tab\">Details</span><span class=\"ds-tab\">History</span></div>"
+    },
+    {
+      "slug": "period-navigator", "name": "Period navigator", "group": "Navigation", "status": "draft", "doc": "components/period-navigator.md",
+      "variants": "Spacing Default (39) / Compact (31). Properties: Show today, Period.",
+      "use": "Steps a view through time: Today, Previous, the period shown (it opens the Calendar) and Next.",
+      "thumb": "<span class=\"ds-period-nav\" style=\"zoom:.8\"><span class=\"ds-btn ds-btn--compact\">Today</span><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"chevron_left\"></i></span><span class=\"ds-period-nav__period\">Jan 11–17<i class=\"i\" data-i=\"expand_more\"></i></span><span class=\"ds-btn ds-btn--icon ds-btn--compact\"><i class=\"i\" data-i=\"chevron_right\"></i></span></span>"
     },
     {
       "slug": "tooltip", "name": "Tooltip", "group": "Overlays and layering", "status": "draft", "doc": "components/tooltip.md",

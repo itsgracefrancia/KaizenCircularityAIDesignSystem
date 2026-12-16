@@ -1185,6 +1185,31 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-decision__reason { margin: 0; }
 .ds-decision--open .ds-ai__actions { align-self: flex-start; }
 
+/* Tabs */
+.ds-tabs { display: flex; gap: 24px; padding: 0 20px; box-shadow: inset 0 -1px 0 var(--border-default); }
+.ds-tab { display: inline-flex; align-items: center; height: 39px; padding: 0; border: 0; border-radius: 0; background: none; font: 400 12px/17px var(--font); color: var(--text-secondary); white-space: nowrap; cursor: pointer; }
+.ds-tab.is-selected { font-weight: 600; color: var(--text-primary); box-shadow: inset 0 -2px 0 var(--border-accent); }
+.ds-tabs-card { width: 440px; max-width: 100%; overflow: hidden; border-radius: 5px; background: var(--background-card); border: 1px solid var(--border-default); }
+.ds-tabs-card__body, .ds-tabs-card__text { font: 400 12px/17px var(--font); color: var(--text-secondary); }
+.ds-tabs-card__body { padding: 20px; }
+
+/* Period navigator */
+.ds-period-nav { display: inline-flex; align-items: center; gap: 10px; }
+.ds-period-nav__period { display: inline-flex; align-items: center; gap: 4px; padding: 0; border: 0; background: none; font: 600 16px/23px var(--font); color: var(--text-primary); white-space: nowrap; cursor: pointer; }
+.ds-period-nav__period svg.i { font-size: 16px; color: var(--icon-default); }
+.ds-period-nav__popover { margin-left: var(--pn-offset, 133px); }
+
+/* Weekday picker */
+.ds-weekdays { display: inline-flex; gap: 6px; }
+.ds-day-toggle { display: inline-flex; align-items: center; justify-content: center; width: 39px; height: 39px; padding: 0; border: 1px solid var(--border-default); border-radius: 5px; background: linear-gradient(var(--button-default-top), var(--button-default-bottom)); font: 600 12px/1 var(--font); color: var(--text-primary); cursor: pointer; }
+.ds-weekdays--compact .ds-day-toggle { width: 31px; height: 31px; }
+.ds-day-toggle[aria-pressed="true"] { background: var(--background-accent); border-color: transparent; color: var(--text-on-bold); }
+
+/* Scrollbar */
+.ds-scrollbar { position: absolute; z-index: 1; border-radius: 2px; background: var(--background-scrollbar); pointer-events: none; }
+.ds-scrollbar--vertical { width: 4px; right: 2px; }
+.ds-scrollbar--horizontal { height: 4px; bottom: 2px; }
+
 @media (prefers-reduced-motion: reduce) {
   .ds-spinner, .ds-progress--indeterminate .ds-progress__fill, .ds-skeleton.is-shimmering { animation-duration: 0s; animation-iteration-count: 1; }
 }
