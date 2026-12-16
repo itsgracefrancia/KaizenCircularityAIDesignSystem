@@ -2,6 +2,10 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 16 Dec 2026
+
+- **`tv` joins the icon set.** It shows a page as a TV board. Beside a button's label it's Small 16, like every button icon. [Icons](#/foundations/icons) · [Icon](#/components/icon)
+
 ## 15 Dec 2026
 
 - **Three more new components, for both platforms.** [File upload](#/components/file-upload) takes one file: drop it or browse for it, and a file that can't be used shows the way a field shows an error. [Calculated values](#/components/calculated-values) shows what a form works out from its fields. The [Step list](#/components/step-list) shows a process's steps, when each was recorded and the time between them; a step not recorded yet is Pending.

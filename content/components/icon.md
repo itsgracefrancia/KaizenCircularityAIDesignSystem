@@ -100,6 +100,7 @@ Each icon is its own component; see [Icons](#/foundations/icons) for the set.
 
 | Date | Change |
 |---|---|
+| 16 Dec 2026 | `tv` joins the set: it shows a page as a TV board |
 | 14 Dec 2026 | One set for the tablet and the desktop, with five more icons. Every icon inside a lozenge or chip is Small 16, so the filter chip example moved to its own section |
 | 14 Dec 2026 | Colours follow the merged colour set: the Large error icon is `icon/danger`, the red the Flag uses (it was the darker text red) |
 | 4 Dec 2026 | `check_circle`, `info`, `warning` and `error` are filled Material Symbols, as in the Flag; `error` was unfilled |

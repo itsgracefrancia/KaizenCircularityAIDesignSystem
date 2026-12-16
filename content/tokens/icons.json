@@ -75,6 +75,10 @@
     {
       "icon": "upload_file",
       "meaning": "Uploads a file"
+    },
+    {
+      "icon": "tv",
+      "meaning": "Shows a page as a TV board"
     }
   ],
   "icons": [
@@ -139,6 +143,7 @@
     "settings",
     "square_foot",
     "computer",
+    "tv",
     "light_mode",
     "dark_mode",
     "question_mark",
