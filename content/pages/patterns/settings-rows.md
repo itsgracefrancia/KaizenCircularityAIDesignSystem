@@ -4,7 +4,7 @@ lead: A row split left and right: a label or a title and description on the left
 ---
 ## Rules
 
-- Each row is split left and right, with a bottom 1 px {{token:border/subtle}}.
+- Each row is split left and right, with a bottom 1 px {{token:border/subtle}}; the last row of a group has none. {{decision:16 Dec 2026}}
 - Left: a label, or a title over a description (secondary), with an optional Lozenge.
 - Right: one compact control: a number field with unit, a select, a segmented control, a compact button (Danger for Disable).
 - Read-only rows show the title over the value.
@@ -21,7 +21,7 @@ lead: A row split left and right: a label or a title and description on the left
 
 ```tree
 Settings rows    V, gap 0
-└ Row            H, space-between, centred, pad 5/0, 49 high, bottom 1 px border/subtle
+└ Row            H, space-between, centred, pad 5/0, 49 high, bottom 1 px border/subtle (none on the last row)
    ├ Left        label (Body, text/primary)
    │             or title (Body) over description (Body, text/secondary), + optional Lozenge (gap 10)
    └ Right       one compact control (31 high)

@@ -17,7 +17,7 @@ lead: One corner radius for almost everything, full round for pills, and 1 px bo
 
 - 1 px {{token:border/default}} around cards, tables, inputs, Default buttons, dialogs and menus.
 - One 1 px {{token:border/default}} edge on table rows (bottom), the app bar (bottom) and side panels (right).
-- Settings rows: bottom 1 px {{token:border/subtle}}.
+- Settings rows: bottom 1 px {{token:border/subtle}}, except the last row of a group.
 - Rules inside panels: a 1 px rule filled {{token:background/skeleton}}.
 - Focus and error: 2 px {{token:border/focus}} or {{token:border/invalid}} on the input field.
 

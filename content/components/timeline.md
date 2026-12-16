@@ -142,7 +142,7 @@ A moment, such as a delivery: the triangle's point marks the time, and its label
 
 ## Now line
 
-The current time, from the axis to the last lane. The tag shows Now or the time. The past is shaded up to it.
+The current time. The tag shows Now or the time and sits in the middle of the axis; the line runs from it to the last lane. The past is shaded up to it.
 
 ```example Now line {block}
 <div class="ds-timeline" role="img" aria-label="Unit A ran batch 101 until 10:15AM, the current time, and batch 102 is planned until 12:00PM.">
@@ -215,7 +215,8 @@ Timeline        a card: 1 px border/default, radius 5, elevation/card; full widt
 ├ Marker        a 10 × 8 triangle whose point marks the time, 3 above the bars; its label above it (Label, text/primary), 2 apart
 ├ Shading       alternate hours in chart/hour-shade, through the axis and every lane
 │               the past in text/primary at 5 %, under the axis only
-└ Now line      a tag (Tag strong, text/inverse, padding 2/6, radius 5) over a 2 px line, both background/inverse
+└ Now line      a tag in the middle of the axis (Tag strong, text/inverse, padding 2/6, radius 5)
+                over a 2 px line to the last lane, both background/inverse
 ```
 
 ```tree
@@ -289,7 +290,7 @@ Day grid          the same card, with the days as its axis
 - Stack lanes under one axis in a card. Place bars, delays, windows, markers and the now line over the lanes' tracks, lined up with the axis.
 - Bars by state: Done for what's done, Now for what runs now, Planned for what's planned, Later for later orders in a schedule, Reference plan for the plan to compare against, Downtime for planned downtime, Stop for a stop.
 - A delay joins the end of its bar: set the bar's Join to End and start the delay where the bar ends. Give the delay its bar's colour as its border, and its cause as its label when it fits.
-- Show as many hours as the view covers, labelled like 8AM. Shade alternate hours from the top of the axis and the past from under it, and stretch the now line from the axis to the last lane. {{decision:16 Dec 2026}}
+- Show as many hours as the view covers, labelled like 8AM. Shade alternate hours from the top of the axis and the past from under it. Centre the now tag in the axis and run its line to the last lane. {{decision:16 Dec 2026}}
 - In a day grid, group resources in area bands and key the outage types under the grid.
 
 ## Accessibility
@@ -312,7 +313,7 @@ Day grid          the same card, with the days as its axis
 
 | Date | Change |
 |---|---|
-| 16 Dec 2026 | Alternate-hour shading runs through the axis as well as the lanes, as the desktop draws it; the past is still shaded under the axis only |
+| 16 Dec 2026 | Alternate-hour shading runs through the axis as well as the lanes, as the desktop draws it; the past is still shaded under the axis only. The now tag sits in the middle of the axis (was at its top) |
 | 15 Dec 2026 | Both platforms: bars are 22 high with their name inside, in seven states (Done, Now, Planned, Later, Reference plan, Downtime, Stop) on new chart tokens; the four appearances and the Outlined look go. A delay joins its bar's end (Join: End), with a 2 px border in its bar's colour and its cause inside. New: windows, markers in three states with labels, hour and past shading, value lanes with thresholds and events, and a day grid of outages. Padding 0/16 and gap 16 (were 0/15 and 15) |
 | 14 Dec 2026 | Colours follow the merged colour set: every outlined bar takes its meaning's 15 % tint, so Information is `background/information-subtle` (it was the active Tag's blue) and Danger 15 % (it was 25 %) |
 | 4 Dec 2026 | First version: axis, lane, bar (four appearances, solid or outlined), marker and now line |

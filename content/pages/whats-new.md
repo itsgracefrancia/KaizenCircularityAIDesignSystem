@@ -5,6 +5,8 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ## 16 Dec 2026
 
 - **Hour shading reaches the axis.** A timeline shades alternate hours from the top of its axis, as the desktop draws them; the past is still shaded under the axis only. [Timeline](#/components/timeline)
+- **The now tag sits in the middle of the axis.** It was at the axis's top; the desktop centres it, and its line runs from it to the last lane. [Timeline](#/components/timeline)
+- **The last settings row has no divider.** A group of settings rows has a bottom border between rows only, not under the last one. [Settings rows](#/patterns/settings-rows)
 - **`tv` joins the icon set.** It shows a page as a TV board. Beside a button's label it's Small 16, like every button icon. [Icons](#/foundations/icons) · [Icon](#/components/icon)
 
 ## 15 Dec 2026
