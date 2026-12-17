@@ -303,7 +303,7 @@
     },
     {
       "slug": "popup", "name": "Popup", "group": "Overlays and layering", "status": "draft", "doc": "components/popup.md",
-      "variants": "Appearance Default / Information / Warning / Error × Pointer None / Bottom / Top / Left / Right. Properties: Title, Description, Show title. 320 wide.",
+      "variants": "Appearance Default / Information / Warning / Error × Pointer None / Bottom / Top / Left / Right. Properties: Title, Description, Show title, Show close. 320 wide.",
       "use": "A floating card with a title and a message, opened from the control it explains.",
       "thumb": "<div class=\"ds-popup ds-popup--information\" style=\"width:206px;padding:10px\"><i class=\"i\" data-i=\"info\"></i><div class=\"ds-popup__content\"><div class=\"ds-popup__title\">Updated every hour</div><div class=\"ds-popup__desc\">Next update in 20 minutes.</div></div></div>"
     },

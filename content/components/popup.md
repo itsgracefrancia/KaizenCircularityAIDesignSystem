@@ -55,6 +55,14 @@ A pointer is optional, as on the [Tooltip](#/components/tooltip): on the side th
 <div class="ds-overlay-row"><div class="ds-popup ds-popup--information ds-popup--ptr-top"><i class="i" data-i="info"></i><div class="ds-popup__content"><div class="ds-popup__title">Updated every hour</div><div class="ds-popup__desc">The next update is in 20 minutes.</div></div></div><div class="ds-popup ds-popup--ptr-left"><div class="ds-popup__content"><div class="ds-popup__title">Shared with your team</div><div class="ds-popup__desc">Everyone in Warehouse 01 can see and edit this list.</div></div></div></div>
 ```
 
+## With a close
+
+Show close adds a close at the right of the title row, for a popup that stays open until it's closed. {{decision:17 Dec 2026}}
+
+```example With a close
+<div class="ds-popup ds-popup--error ds-popup--ptr-top"><i class="i" data-i="error"></i><div class="ds-popup__content"><div class="ds-popup__title">Out of range · Line 2</div><div class="ds-popup__desc">Temperature above the limit</div></div><i class="i ds-popup__close" data-i="close"></i></div>
+```
+
 ## A key
 
 A key to a value's ranges runs over more than a line, so it's a Popup, not a Tooltip. {{decision:14 Dec 2026}}
@@ -75,6 +83,7 @@ A key to a value's ranges runs over more than a line, so it's a Popup, not a Too
 | Title | `Body strong`, `text/primary` |
 | Message | `Body`, `text/secondary`, 6 under the title |
 | Pointer | Optional: 12 × 6 with the container's border, on the side that faces the control, 8 from the corner |
+| Close | Optional: Default 19, `close` in `icon/default`, at the right of the title row |
 
 ## Properties
 
@@ -84,6 +93,7 @@ A key to a value's ranges runs over more than a line, so it's a Popup, not a Too
 | Pointer | None (default), Bottom, Top, Left, Right: the side it's on |
 | Title, Show title | Shown by default |
 | Description | The message |
+| Show close | False (default), True |
 
 # Usage
 
@@ -94,12 +104,13 @@ A key to a value's ranges runs over more than a line, so it's a Popup, not a Too
 - A short text label for an element is a Tooltip. A list of actions or options is a [Dropdown menu](#/components/dropdown-menu). A task that needs an answer is a [Modal dialog](#/components/modal-dialog).
 - A key, or any text longer than a label, goes in a Popup rather than a Tooltip. {{decision:14 Dec 2026}}
 - A short form or a choice is a [Popover](#/components/popover).
+- Add a close when the popup stays open until it's closed, for example over a live reading the user keeps checking. {{decision:17 Dec 2026}}
 
 ## Accessibility
 
-- **Keyboard:** the control that opens it is a button: Enter or Space opens the popup, and Escape closes it and returns focus to the control.
-- **Screen reader:** set `aria-expanded` on the control and point it to the popup with `aria-controls`. Give the popup `role="dialog"`, named by its title, or by its message when it has no title.
-- **Contrast:** the title is 17.2:1 and the message 4.9:1 in light mode; 16.3:1 and 9.0:1 in dark. The Information icon is 3.5:1 and the Error icon 3.6:1 in light mode. Known issue: the Warning icon is 1.9:1 in light mode, under the 3:1 icons need (7.3:1 in dark).
+- **Keyboard:** the control that opens it is a button: Enter or Space opens the popup, and Escape closes it and returns focus to the control. A close, when shown, is a button in the tab order and does the same.
+- **Screen reader:** set `aria-expanded` on the control and point it to the popup with `aria-controls`. Give the popup `role="dialog"`, named by its title, or by its message when it has no title. Name the close button "Close".
+- **Contrast:** the title is 17.2:1 and the message 4.9:1 in light mode; 16.3:1 and 9.0:1 in dark. The Information icon is 3.5:1 and the Error icon 3.6:1 in light mode; the close is 5.3:1 (5.7:1 in dark). Known issue: the Warning icon is 1.9:1 in light mode, under the 3:1 icons need (7.3:1 in dark).
 
 ## Related
 
@@ -113,5 +124,6 @@ A key to a value's ranges runs over more than a line, so it's a Popup, not a Too
 
 | Date | Change |
 |---|---|
+| 17 Dec 2026 | New: an optional close (Show close), Default 19 in `icon/default` at the right of the title row |
 | 14 Dec 2026 | One popup for the tablet and the desktop. New: an optional pointer, and keys move here from tooltips. Padding 16 and the message 6 under the title (were 15 and 5) |
 | 4 Dec 2026 | First version: Default, Information, Warning and Error |

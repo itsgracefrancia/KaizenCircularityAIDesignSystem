@@ -8,6 +8,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **A target threshold.** A value lane's threshold can be Success, `icon/success`, for a target or a target band, beside Danger for a maximum, Warning for a level to act at and Neutral for a minimum. [Timeline](#/components/timeline)
 - **An unplanned stop is red.** In a day grid every outage type takes a chart category, but an unplanned stop takes `chart/stop`, the red a timeline uses for a stop. [Timeline](#/components/timeline)
 - **Icon before.** A Lozenge can show a Small (16) icon before its label, in the dot's place and the label colour, such as a warning on a Danger bold lozenge for a live reading out of range. [Lozenge](#/components/lozenge)
+- **A Popup can have a close.** Show close adds a close at the right of the title row, `icon/default`, for a popup that stays open until it's closed, such as one over a live reading. [Popup](#/components/popup)
 
 ## 16 Dec 2026
 
