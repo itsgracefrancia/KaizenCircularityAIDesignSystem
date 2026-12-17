@@ -73,6 +73,15 @@ A state the AI suggests. {{decision:14 Dec 2026}}
 <span class="ds-lozenge ds-lozenge--ai">Suggested</span>
 ```
 
+## Icon before
+
+An icon before the label, in the dot's place, such as `warning` on a live reading out of range. Small (16), in the label colour; the dot is off. {{decision:17 Dec 2026}}
+
+```example Icon before
+<span class="ds-lozenge ds-lozenge--danger-bold ds-lozenge--no-led"><i class="i" data-i="warning"></i>Out of range</span>
+<span class="ds-lozenge ds-lozenge--large ds-lozenge--danger-bold ds-lozenge--no-led"><i class="i" data-i="warning"></i>Out of range</span>
+```
+
 ## Icon after
 
 An icon after the label, such as `edit` on a state changed by hand. Small (16), in the label colour. {{decision:14 Dec 2026}}
@@ -117,6 +126,7 @@ A Lozenge hugs its label. Set to fill, it stretches across its container and its
 | Padding | 0/10/0/8, or 0/10 without the dot; Large 0/12/0/10, or 0/12 without the dot |
 | Gap | 6; Large 8 |
 | Dot | 6 px, Large 8 px; Show LED turns it off |
+| Icon before | Small (16), in the label colour, in the dot's place: the dot is off, so the padding is the one without it; off by default |
 | Icon after | Small (16), in the label colour; off by default |
 | Width | Hugs its label; set to fill, it stretches and its content stays centred |
 | Text style | `Body`; Large `Reading` |
@@ -145,8 +155,8 @@ Each appearance is built from its meaning's tokens: the icon colour for the dot,
 |---|---|
 | Appearance | Information (default), Success, Warning, Danger, Neutral, Information bold, Success bold, Warning bold, Danger bold, Category, AI |
 | Size | Default (default), Large |
-| Show LED | True (default), False |
-| Icon after | Off by default; the Icon is `edit` by default |
+| Show LED | True (default), False; False with Icon before |
+| Icon before, Icon after | Off by default; both show the Icon, `edit` by default |
 | Label | “In progress” by default; type the state |
 
 # Usage
@@ -182,7 +192,7 @@ Don't show a state as a grey Tag.
 
 ## Accessibility
 
-- **Screen reader:** the label says the state; the dot is decorative. In a table, the column header gives it context.
+- **Screen reader:** the label says the state; the dot and icons are decorative. In a table, the column header gives it context.
 - **Colour:** the label carries the meaning, so the state doesn't rely on colour.
 - **Contrast:** on a card, Success is 5.7:1 in light mode and 5.3:1 in dark, Information 5.3:1 and 5.4:1, Warning 4.7:1 and 5.4:1, and Danger 5.2:1 and 4.9:1. Bold: Danger is 4.8:1 in both modes, Success 6.4:1 and 8.4:1, Warning 5.2:1 and 8.4:1. AI is 4.6:1 and 5.2:1. Category uses Neutral's label; its dot isn't the only cue, since the label names the type. Known issues: Neutral and Category are 4.3:1 in light mode; Information bold is 3.5:1 in light mode and 3.2:1 in dark.
 
@@ -196,6 +206,7 @@ Don't show a state as a grey Tag.
 
 | Date | Change |
 |---|---|
+| 17 Dec 2026 | New: Icon before, a Small (16) icon in the dot's place, in the label colour |
 | 14 Dec 2026 | One lozenge for the tablet and the desktop: 19 high on the tablet, 22 on the desktop. New: a bold for every tone, Category, AI, Icon after and a Large size (26) |
 | 14 Dec 2026 | Colours follow the merged colour set: every status tint is 15 %; Information's fill is `background/information-subtle` (it was `accent/primary-soft`); Warning text is darker and dark-mode Danger text lighter, so every appearance but Neutral meets 4.5:1 |
 | 4 Dec 2026 | Full page: each appearance as its own example, stretched, Properties and Accessibility. Information's fill is `accent/primary-soft`, as in the library (it was `status/info-surface`); the colour table is the library's. Neutral's label is Pending |

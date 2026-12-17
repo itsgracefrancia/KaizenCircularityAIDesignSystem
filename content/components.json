@@ -189,7 +189,7 @@
     },
     {
       "slug": "lozenge", "name": "Lozenge", "group": "Labels", "status": "draft", "doc": "components/lozenge.md",
-      "variants": "Appearance Information / Success / Warning / Danger / Neutral, a bold for each tone, Category and AI × Size Default (19 tablet, 22 desktop) / Large (26) × Show LED. Properties: Label, Icon after, Icon.",
+      "variants": "Appearance Information / Success / Warning / Danger / Neutral, a bold for each tone, Category and AI × Size Default (19 tablet, 22 desktop) / Large (26) × Show LED. Properties: Label, Icon before, Icon after, Icon.",
       "use": "A state, as a pill with a dot.",
       "thumb": "<span class=\"ds-lozenge ds-lozenge--success\">Complete</span><span class=\"ds-lozenge ds-lozenge--warning\">Warning</span>"
     },
@@ -387,7 +387,7 @@
     },
     {
       "slug": "timeline", "name": "Timeline", "group": "Text and data display", "status": "draft", "doc": "components/timeline.md",
-      "variants": "Timeline axis (Hours, Days), Timeline lane, Timeline bar (State Done / Now / Planned / Later / Reference plan / Downtime / Stop × Join None / End), Timeline delay, Timeline window, Timeline marker (Done / Now / Planned), Timeline now line, Timeline threshold, Timeline event, Timeline day, Timeline area band, Timeline resource row and Timeline outage (Upcoming / Ended).",
+      "variants": "Timeline axis (Hours, Days), Timeline lane, Timeline bar (State Done / Now / Planned / Later / Reference plan / Downtime / Stop × Join None / End), Timeline delay, Timeline window, Timeline marker (Done / Now / Planned), Timeline now line, Timeline threshold (Danger / Warning / Neutral / Success), Timeline event, Timeline day, Timeline area band, Timeline resource row and Timeline outage (Upcoming / Ended).",
       "use": "What ran, runs and is planned over time: lanes under an hour axis, value lanes and a day grid of outages.",
       "thumb": "<div class=\"ds-timeline\" style=\"width:206px;zoom:.9\"><div class=\"ds-timeline__row ds-timeline__row--axis\" style=\"padding:0 8px;gap:8px\"><span class=\"ds-timeline__label\" style=\"width:36px\">Unit</span><span class=\"ds-timeline__hours\"><span>8AM</span><span>10AM</span></span></div><div class=\"ds-timeline__row\" style=\"padding:0 8px;gap:8px\"><span class=\"ds-timeline__label\" style=\"width:36px\">A</span><span class=\"ds-timeline__track\"><span class=\"ds-tl-bar ds-tl-bar--done\" style=\"left:1px;width:calc(38% - 2px)\"></span><span class=\"ds-tl-bar ds-tl-bar--now ds-tl-bar--join-end\" style=\"left:calc(38% + 1px);width:calc(34% - 2px)\"></span><span class=\"ds-tl-delay\" style=\"left:calc(72% - 1px);width:24%\"></span></span></div></div>"
     },

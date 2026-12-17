@@ -1142,6 +1142,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-tl-threshold > span { position: absolute; right: 0; bottom: calc(100% + 2px); font: 400 11px/16px var(--font); color: var(--text-secondary); white-space: nowrap; }
 .ds-tl-threshold--danger { --th: var(--icon-danger); }
 .ds-tl-threshold--warning { --th: var(--icon-warning); }
+.ds-tl-threshold--success { --th: var(--icon-success); }
 .ds-tl-line { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .ds-tl-event { position: absolute; z-index: 1; bottom: 2px; display: flex; flex-direction: column; align-items: center; gap: 2px; transform: translateX(-50%); font: 400 11px/16px var(--font); color: var(--text-primary); white-space: nowrap; }
 .ds-tl-event::before { content: ""; order: -2; width: 8px; height: 8px; border-radius: 50%; background: var(--ev, var(--chart-category-1)); box-shadow: 0 0 0 2px var(--background-card); }
@@ -1156,7 +1157,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-tl-day--today { grid-column: span 2; background: repeating-linear-gradient(90deg, var(--border-default) 0 1px, transparent 1px calc(100% / 12)) bottom / 100% 5px no-repeat; }
 .ds-tl-day__date { display: flex; align-items: center; gap: 4px; font: 600 12px/17px var(--font); color: var(--text-primary); }
 .ds-timeline__row--band, .ds-timeline__row--resource { height: 28px; }
-.ds-tl-dayline { position: absolute; z-index: 0; top: var(--tl-head, 39px); bottom: 0; width: 1px; background: var(--border-default); pointer-events: none; }
+.ds-tl-dayline, .ds-tl-hourline { position: absolute; z-index: 0; top: var(--tl-head, 39px); bottom: 0; width: 1px; background: var(--border-default); pointer-events: none; }
 .ds-tl-outage { position: absolute; z-index: 1; top: 4px; height: 20px; box-sizing: border-box; padding: 0 6px; border-radius: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 11px/20px var(--font); background: var(--ot, var(--chart-category-4)); color: var(--ot-text, var(--text-on-chart)); }
 .ds-tl-outage--ended { opacity: .4; }
 .ds-tl-repeat { position: absolute; z-index: 1; top: 6px; font-size: 16px; color: var(--icon-default); }

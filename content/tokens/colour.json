@@ -681,7 +681,7 @@
           "name": "chart/stop",
           "light": "→ background/danger-bold",
           "dark": "→ background/danger-bold",
-          "use": "Timeline bars for a stop, with the name in text/on-bold"
+          "use": "Timeline bars for a stop and a day grid's unplanned stops, with the name or time in text/on-bold"
         },
         {
           "name": "chart/marker-done",

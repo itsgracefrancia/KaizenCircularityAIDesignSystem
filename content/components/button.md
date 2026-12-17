@@ -73,7 +73,7 @@ An AI recommendation, as an icon-only button with a violet tint and border. {{de
 ```
 
 ### Compact spacing
-31 high, for settings rows and dense toolbars. Subtle looks the same at both spacings.
+31 high, for settings rows and dense toolbars, and on the desktop for dialog and panel footers, cards and decision cards, table cells and the period navigator. Subtle looks the same at both spacings.
 
 ```example Compact spacing
 <button class="ds-btn ds-btn--primary ds-btn--compact">Save</button>
@@ -188,7 +188,7 @@ Subtle has no fill and no padding: it hugs its label, 17 high, with a gap of 6. 
 | Spacing | Height | Padding | Icon only | Use |
 |---|---|---|---|---|
 | Default | 39 | 10/16 | 48 × 39 | Everywhere else, including the app bar |
-| Compact | 31 | 6/10 | 36 × 31 | Settings rows, dense toolbars, pagination, closing a panel |
+| Compact | 31 | 6/10 | 36 × 31 | Settings rows, dense toolbars, pagination, closing a panel; on the desktop also dialog and panel footers, cards and decision cards, table cells and the period navigator |
 
 ## Tokens by appearance
 
@@ -239,7 +239,7 @@ Buttons trigger actions. Pick the appearance by the weight of the action: one Pr
 | Subtle | Inline actions: “+ Add”, “Clear all”, “Show 5 more” |
 | AI | An AI recommendation, icon-only |
 
-Use Compact spacing in settings rows and dense toolbars, and Default everywhere else.
+Use Compact spacing in settings rows and dense toolbars, and Default everywhere else. The desktop also uses Compact in dialog and panel footers, cards and decision cards, table cells and the period navigator. {{decision:16 Dec 2026}}
 
 ## Placement
 
@@ -292,6 +292,7 @@ Don't use Title Case.
 
 | Date | Change |
 |---|---|
+| 16 Dec 2026 | The desktop uses Compact buttons in dialog and panel footers, cards and decision cards, table cells and the period navigator |
 | 14 Dec 2026 | One button for the tablet and the desktop. New: Danger bold (confirms a deletion; icon-only, a value outside its limits), AI (icon-only), the Selected state with a Toggle for toggle buttons, and the Row menu (28 × 28). Padding is 10/16 and the gap 6 (were 10/15 and 5), so an icon-only Default button is 48 × 39 (was 46 × 39) |
 | 14 Dec 2026 | The Danger label is `text/danger`, lighter in dark mode (5.0:1 at the top of its fill) |
 | 4 Dec 2026 | Full page: every appearance at both spacings, disabled, icons before, after and alone, Properties and Accessibility. An icon-only Compact button is 36 × 31 (was 31 × 31), and its icon takes the label colour (was `icon/default`). An icon beside a label is Small (16) |

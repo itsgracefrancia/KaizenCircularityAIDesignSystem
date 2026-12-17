@@ -5,7 +5,7 @@ lead: Shows what ran, runs and is planned over time: lanes under an hour axis wi
 
 ## Timeline
 
-An axis, a lane per unit, bars for spans of time, markers for moments, the now line, and the past shaded. Alternate hours are shaded too, the axis included.
+An axis, a lane per unit, bars for spans of time, markers for moments, the now line, and the past shaded. Alternate hours are shaded too, the axis included, and a line marks each hour under the axis.
 
 ```example Timeline {block}
 <div>
@@ -15,7 +15,7 @@ An axis, a lane per unit, bars for spans of time, markers for moments, the now l
 <div class="ds-timeline__row"><span class="ds-timeline__label">Unit B</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--stop" style="left:calc(0% + 1px);width:calc(9.375% - 2px)">Stop</span><span class="ds-tl-bar ds-tl-bar--now ds-tl-bar--join-end" style="left:calc(9.375% + 1px);width:calc(21.875% - 2px)">Batch 202</span><span class="ds-tl-delay" style="left:calc(31.25% - 1px);width:9.375%">Delay</span><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(43.75% + 1px);width:calc(18.75% - 2px)">Batch 203</span></span></div>
 <div class="ds-timeline__row"><span class="ds-timeline__label">Unit C</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--done" style="left:calc(0% + 1px);width:calc(15.625% - 2px)">Batch 301</span><span class="ds-tl-bar ds-tl-bar--downtime" style="left:calc(15.625% + 1px);width:calc(18.75% - 2px)">Cleaning</span><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(37.5% + 1px);width:calc(18.75% - 2px)">Batch 302</span><span class="ds-tl-bar ds-tl-bar--downtime" style="left:calc(68.75% + 1px);width:calc(25% - 2px)">Maintenance</span></span></div>
 <div class="ds-timeline__row"><span class="ds-timeline__label">Unit A plan</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(0% + 1px);width:calc(15.625% - 2px)">Batch 101</span><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(15.625% + 1px);width:calc(18.75% - 2px)">Batch 102</span><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(37.5% + 1px);width:calc(18.75% - 2px)">Batch 103</span><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(59.375% + 1px);width:calc(18.75% - 2px)">Batch 104</span></span></div>
-<span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.125);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.375);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.625);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.875);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade ds-timeline__shade--past" style="left:calc(var(--tl-x) + var(--tl-w) * 0);width:calc(var(--tl-w) * 0.28125)"></span><span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15AM</span><span class="ds-tl-now__line"></span></span>
+<span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.125);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.375);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.625);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.875);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade ds-timeline__shade--past" style="left:calc(var(--tl-x) + var(--tl-w) * 0);width:calc(var(--tl-w) * 0.28125)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.125)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.25)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.375)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.5)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.625)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.75)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.875)"></span><span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15AM</span><span class="ds-tl-now__line"></span></span>
 </div><div class="ds-legend" style="margin-top:10px"><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-done)"></span>Done</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-now)"></span>Now</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-planned)"></span>Planned</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-downtime)"></span>Downtime</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-stop)"></span>Stop</span></div>
 </div>
 ```
@@ -166,22 +166,36 @@ A value over time inside a timeline: the line is solid up to now and dashed afte
 </div>
 ```
 
+## Target
+
+A target or a target band on a value lane is a Success threshold, labelled with the target. {{decision:17 Dec 2026}}
+
+```example Target {block}
+<div>
+<div class="ds-timeline" role="img" aria-label="Temperature from 8AM to 4PM against a target band of 70 to 75. It rose to just under the target by 10:15AM, the current time, and is forecast to stay just under it.">
+<div class="ds-timeline__row ds-timeline__row--axis"><span class="ds-timeline__label">Value</span><span class="ds-timeline__hours"><span>8AM</span><span>9AM</span><span>10AM</span><span>11AM</span><span>12PM</span><span>1PM</span><span>2PM</span><span>3PM</span></span></div>
+<div class="ds-timeline__row ds-timeline__row--value"><span class="ds-timeline__label">Temperature</span><span class="ds-timeline__track"><span class="ds-tl-threshold ds-tl-threshold--success" style="top:36px"><span>70–75</span></span><svg class="ds-tl-line" viewBox="0 0 800 96" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,70.0 50.0,64.0 100.0,57.0 150.0,50.0 200.0,45.0 225.0,43.0" style="fill:none;stroke:var(--chart-category-1);stroke-width:2;stroke-linejoin:round;vector-effect:non-scaling-stroke"/><polyline points="225.0,43.0 300.0,41.0 400.0,42.0 500.0,40.0 600.0,41.0 700.0,42.0 800.0,41.0" style="fill:none;stroke:var(--chart-category-1);stroke-width:2;stroke-dasharray:6 4;stroke-linejoin:round;vector-effect:non-scaling-stroke"/></svg></span></div>
+<span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15AM</span><span class="ds-tl-now__line"></span></span>
+</div><div class="ds-legend" style="margin-top:10px"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--line"></span>Actual</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--chart-category-1)"></span>Forecast</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--icon-success)"></span>Target</span></div>
+</div>
+```
+
 ## Day grid
 
-Outages by resource and day. Resources sit in area bands, and each outage takes its type's colour, keyed under the grid. Past days are shaded and ended outages fade; a repeating outage is marked after its box.
+Outages by resource and day. Resources sit in area bands, and each outage takes its type's colour, keyed under the grid; an unplanned stop is red. Past days are shaded and ended outages fade; a repeating outage is marked after its box.
 
 ```example Day grid {block}
 <div>
-<div class="ds-timeline ds-timeline--grid" style="--tl-units:6" role="img" aria-label="Outages from Monday January 11 to Friday January 15; today is Wednesday January 13, 10:15AM. Area A: Resource 1, maintenance from Monday 8AM to Tuesday 8PM, ended; Resource 2, inspection today from 6AM to 6PM. Area B: Resource 3, maintenance from Thursday 12AM to Friday 12PM; Resource 4, inspection all Tuesday, ended, and maintenance on Friday from 6AM to 6PM, repeating.">
+<div class="ds-timeline ds-timeline--grid" style="--tl-units:6" role="img" aria-label="Outages from Monday January 11 to Friday January 15; today is Wednesday January 13, 10:15AM. Area A: Resource 1, maintenance from Monday 8AM to Tuesday 8PM, ended; Resource 2, an unplanned stop on Tuesday from 12AM to 8PM, ended, and inspection today from 6AM to 6PM. Area B: Resource 3, maintenance from Thursday 12AM to Friday 12PM; Resource 4, inspection all Tuesday, ended, and maintenance on Friday from 6AM to 6PM, repeating.">
 <div class="ds-timeline__row ds-timeline__row--days"><span class="ds-timeline__label">Resource</span><span class="ds-timeline__days"><span class="ds-tl-day ds-tl-day--past">Mon<b>Jan 11</b></span><span class="ds-tl-day ds-tl-day--past">Tue<b>Jan 12</b></span><span class="ds-tl-day ds-tl-day--today"><span class="ds-tl-day__date">Wed Jan <span class="ds-badge ds-badge--information-bold">13</span></span></span><span class="ds-tl-day">Thu<b>Jan 14</b></span><span class="ds-tl-day">Fri<b>Jan 15</b></span></span></div>
 <div class="ds-timeline__row ds-timeline__row--band"><span class="ds-timeline__label">Area A</span></div>
 <div class="ds-timeline__row ds-timeline__row--resource"><span class="ds-timeline__label">Resource 1</span><span class="ds-timeline__track"><span class="ds-tl-outage ds-tl-outage--ended" style="left:5.5556%;width:25%">Mon 8AM–Tue 8PM</span></span></div>
-<div class="ds-timeline__row ds-timeline__row--resource"><span class="ds-timeline__label">Resource 2</span><span class="ds-timeline__track"><span class="ds-tl-outage" style="left:41.6667%;width:16.6667%;--ot:var(--chart-category-3);--ot-text:var(--text-on-bold)">6AM–6PM</span></span></div>
+<div class="ds-timeline__row ds-timeline__row--resource"><span class="ds-timeline__label">Resource 2</span><span class="ds-timeline__track"><span class="ds-tl-outage ds-tl-outage--ended" style="left:16.6667%;width:13.8889%;--ot:var(--chart-stop);--ot-text:var(--text-on-bold)">12AM–8PM</span><span class="ds-tl-outage" style="left:41.6667%;width:16.6667%;--ot:var(--chart-category-3);--ot-text:var(--text-on-bold)">6AM–6PM</span></span></div>
 <div class="ds-timeline__row ds-timeline__row--band"><span class="ds-timeline__label">Area B</span></div>
 <div class="ds-timeline__row ds-timeline__row--resource"><span class="ds-timeline__label">Resource 3</span><span class="ds-timeline__track"><span class="ds-tl-outage" style="left:66.6667%;width:25%">Thu 12AM–Fri 12PM</span></span></div>
 <div class="ds-timeline__row ds-timeline__row--resource"><span class="ds-timeline__label">Resource 4</span><span class="ds-timeline__track"><span class="ds-tl-outage ds-tl-outage--ended" style="left:16.6667%;width:16.6667%;--ot:var(--chart-category-3);--ot-text:var(--text-on-bold)">All day</span><span class="ds-tl-outage" style="left:87.5%;width:8.3333%"></span><i class="i ds-tl-repeat" data-i="autorenew" style="left:calc(95.8333% + 4px)"></i></span></div>
 <span class="ds-tl-dayline" style="left:calc(var(--tl-x) + var(--tl-w) * 0)"></span><span class="ds-tl-dayline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.166667)"></span><span class="ds-tl-dayline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.333333)"></span><span class="ds-tl-dayline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.666667)"></span><span class="ds-tl-dayline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.833333)"></span><span class="ds-timeline__shade ds-timeline__shade--past" style="left:var(--tl-x);width:calc(var(--tl-w) * 0.333333)"></span><span class="ds-tl-now ds-tl-now--bare" style="left:calc(var(--tl-x) + var(--tl-w) * 0.475694)"><span class="ds-tl-now__line"></span></span>
-</div><div class="ds-legend" style="margin-top:10px"><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-category-4)"></span>Maintenance</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-category-3)"></span>Inspection</span><span class="ds-legend__item"><i class="i" data-i="autorenew" style="font-size:16px;color:var(--icon-default)"></i>Repeats</span></div>
+</div><div class="ds-legend" style="margin-top:10px"><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-category-4)"></span>Maintenance</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-category-3)"></span>Inspection</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-stop)"></span>Unplanned stop</span><span class="ds-legend__item"><i class="i" data-i="autorenew" style="font-size:16px;color:var(--icon-default)"></i>Repeats</span></div>
 </div>
 ```
 
@@ -215,6 +229,7 @@ Timeline        a card: 1 px border/default, radius 5, elevation/card; full widt
 ├ Marker        a 10 × 8 triangle whose point marks the time, 3 above the bars; its label above it (Label, text/primary), 2 apart
 ├ Shading       alternate hours in chart/hour-shade, through the axis and every lane
 │               the past in text/primary at 5 %, under the axis only
+├ Hour lines    1 px, border/default, at each hour after the first: from under the axis to the last lane, over the shading
 └ Now line      a tag in the middle of the axis (Tag strong, text/inverse, padding 2/6, radius 5)
                 over a 2 px line to the last lane, both background/inverse
 ```
@@ -236,7 +251,8 @@ Day grid          the same card, with the days as its axis
 │                 and a 1 × 5 tick every 2 hours along its foot
 ├ Area band × n   28 high, background/table-header; its name in Label caps, text/secondary
 ├ Resource × n    28 high, padding 0/16, gap 16; a 120-wide label (Body, text/primary), then the track
-├ Outage          20 high, radius 3, 4 from the row's top, from its start to its end; its type's chart category colour
+├ Outage          20 high, radius 3, 4 from the row's top, from its start to its end; its type's chart category colour,
+│                 or chart/stop for an unplanned stop
 │                 the time inside in Label, padding 0/6, when it fits; ended outages at 40 %
 ├ Repeats         the autorenew icon, 16, icon/default, 4 after the box
 └ Now line        the 2 px line alone, from under the days to the last row
@@ -257,9 +273,10 @@ Day grid          the same card, with the days as its axis
 | Part | Tokens |
 |---|---|
 | Delay | `background/card`, `chart/delay` stripes, a border in its bar's colour; its cause in `text/primary` |
-| Threshold | Danger `icon/danger` for a maximum, Warning `icon/warning` for a level to act at, Neutral `text/secondary` for a minimum |
-| Outage | its type's chart category colour; the time in `text/on-chart` or `text/on-bold`, whichever reads better on it |
+| Threshold | Danger `icon/danger` for a maximum, Warning `icon/warning` for a level to act at, Neutral `text/secondary` for a minimum, Success `icon/success` for a target or a target band |
+| Outage | its type's chart category colour, or `chart/stop` for an unplanned stop; the time in `text/on-chart` or `text/on-bold`, whichever reads better on it |
 | Shading | `chart/hour-shade`; the past `text/primary` at 5 % |
+| Hour lines | `border/default` |
 | Now line | `background/inverse`, so it stays clear over every bar colour |
 
 ## Properties
@@ -275,7 +292,7 @@ Day grid          the same card, with the days as its axis
 | Timeline marker | Label, Show label | Text; True (default) |
 | Timeline now line | Label | Now (default), or the time |
 | Timeline now line | Show tag | True (default); False for a day grid |
-| Timeline threshold | Tone | Danger (default), Warning, Neutral |
+| Timeline threshold | Tone | Danger (default), Warning, Neutral, Success |
 | Timeline threshold, Timeline event | Label | Text |
 | Timeline axis | Scale | Hours (default), Days |
 | Timeline axis, lane, area band, resource row | Label or Name | Text |
@@ -291,14 +308,16 @@ Day grid          the same card, with the days as its axis
 - Bars by state: Done for what's done, Now for what runs now, Planned for what's planned, Later for later orders in a schedule, Reference plan for the plan to compare against, Downtime for planned downtime, Stop for a stop.
 - A delay joins the end of its bar: set the bar's Join to End and start the delay where the bar ends. Give the delay its bar's colour as its border, and its cause as its label when it fits.
 - Show as many hours as the view covers, labelled like 8AM. Shade alternate hours from the top of the axis and the past from under it. Centre the now tag in the axis and run its line to the last lane. {{decision:16 Dec 2026}}
-- In a day grid, group resources in area bands and key the outage types under the grid.
+- Draw a 1 px line at each hour after the first, from under the axis to the last lane, over the shading. {{decision:17 Dec 2026}}
+- Thresholds by tone: Danger for a maximum, Warning for a level to act at, Neutral for a minimum, Success for a target or a target band. {{decision:17 Dec 2026}}
+- In a day grid, group resources in area bands and key the outage types under the grid. Give each outage type a chart category, and an unplanned stop `chart/stop`, the red a timeline uses for a stop. {{decision:17 Dec 2026}}
 
 ## Accessibility
 
 - **Screen reader:** give the timeline a text alternative that lists each span with its lane, times and meaning, such as “Unit B stopped from 8:00AM to 8:45AM”. Bars carry their names inside, and markers their labels.
 - **Not colour alone:** bars carry their names and the legend names the states; a delay has its stripes and its cause; outages have their times and the key.
-- **Contrast:** axis labels are 4.6:1 in light mode and 7.3:1 in dark (4.5:1 and 6.3:1 under an hour's shading, which lies over them); lane labels 17.2:1 and 14.4:1; the now line 17.2:1 and 14.4:1. Names inside bars are 7.8:1 on Done, 4.9:1 on Now, 10.2:1 on Planned, 13.4:1 on Later, 4.9:1 on Reference plan, 9.1:1 on Downtime and 4.8:1 on Stop in light mode, and 4.8:1 or more in dark. A delay's cause is 8.6:1 on its stripes (7.4:1 in dark). Against a lane, the Now and Stop bars are 3.5:1 and 4.8:1 in light mode (4.4:1 and 3.0:1 in dark); markers are 6.4:1 (Done), 3.5:1 (Now) and 17.2:1 (Planned), and 4.4:1 or more in dark. Thresholds: Danger 3.6:1, Neutral 4.9:1 (4.2:1 and 7.9:1 in dark). Outage times: 4.6:1 on `chart/category-4` (5.8:1 in dark), 4.9:1 on `chart/category-3` in light mode.
-- **Known issues:** in light mode the Done, Downtime and Planned bars are 2.2:1, 1.9:1 and 1.7:1 against a lane and Later 1.3:1 (Planned and Later stay under 3:1 in dark), under the 3:1 graphics need; their names and the legend carry the meaning. The Warning threshold is 1.9:1 in light mode (6.4:1 in dark). The time on a `chart/category-3` outage is 3.8:1 in dark mode. An ended outage's time fades with it, to 1.5:1–2.1:1. A Reference plan name over the shaded past is 4.4:1 in light mode.
+- **Contrast:** axis labels are 4.6:1 in light mode and 7.3:1 in dark (4.5:1 and 6.3:1 under an hour's shading, which lies over them); lane labels 17.2:1 and 14.4:1; the now line 17.2:1 and 14.4:1. Hour lines are decorative (1.3:1 in light mode, 1.2:1 in dark): the axis labels carry the hours. Names inside bars are 7.8:1 on Done, 4.9:1 on Now, 10.2:1 on Planned, 13.4:1 on Later, 4.9:1 on Reference plan, 9.1:1 on Downtime and 4.8:1 on Stop in light mode, and 4.8:1 or more in dark. A delay's cause is 8.6:1 on its stripes (7.4:1 in dark). Against a lane, the Now and Stop bars are 3.5:1 and 4.8:1 in light mode (4.4:1 and 3.0:1 in dark); markers are 6.4:1 (Done), 3.5:1 (Now) and 17.2:1 (Planned), and 4.4:1 or more in dark. Thresholds: Danger 3.6:1, Neutral 4.9:1 (4.2:1 and 7.9:1 in dark). Outage times: 4.6:1 on `chart/category-4` (5.8:1 in dark), 4.9:1 on `chart/category-3` in light mode, and 4.8:1 on `chart/stop` in both modes.
+- **Known issues:** in light mode the Done, Downtime and Planned bars are 2.2:1, 1.9:1 and 1.7:1 against a lane and Later 1.3:1 (Planned and Later stay under 3:1 in dark), under the 3:1 graphics need; their names and the legend carry the meaning. The Warning and Success thresholds are 1.9:1 and 2.2:1 in light mode (6.4:1 and 7.1:1 in dark). The time on a `chart/category-3` outage is 3.8:1 in dark mode. An ended outage's time fades with it, to 1.5:1–2.6:1. A Reference plan name over the shaded past is 4.4:1 in light mode.
 
 ## Related
 
@@ -313,6 +332,7 @@ Day grid          the same card, with the days as its axis
 
 | Date | Change |
 |---|---|
+| 17 Dec 2026 | Hour lines: a 1 px `border/default` line at each hour after the first, from under the axis to the last lane, as the desktop draws them. Thresholds: new Success tone for a target or a target band. Day grid: an unplanned stop is `chart/stop` |
 | 16 Dec 2026 | Alternate-hour shading runs through the axis as well as the lanes, as the desktop draws it; the past is still shaded under the axis only. The now tag sits in the middle of the axis (was at its top) |
 | 15 Dec 2026 | Both platforms: bars are 22 high with their name inside, in seven states (Done, Now, Planned, Later, Reference plan, Downtime, Stop) on new chart tokens; the four appearances and the Outlined look go. A delay joins its bar's end (Join: End), with a 2 px border in its bar's colour and its cause inside. New: windows, markers in three states with labels, hour and past shading, value lanes with thresholds and events, and a day grid of outages. Padding 0/16 and gap 16 (were 0/15 and 15) |
 | 14 Dec 2026 | Colours follow the merged colour set: every outlined bar takes its meaning's 15 % tint, so Information is `background/information-subtle` (it was the active Tag's blue) and Danger 15 % (it was 25 %) |

@@ -2,10 +2,18 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 17 Dec 2026
+
+- **Hour lines.** A timeline draws a 1 px line at each hour after the first, from under the axis to the last lane, over the shading, as the desktop draws them. [Timeline](#/components/timeline)
+- **A target threshold.** A value lane's threshold can be Success, `icon/success`, for a target or a target band, beside Danger for a maximum, Warning for a level to act at and Neutral for a minimum. [Timeline](#/components/timeline)
+- **An unplanned stop is red.** In a day grid every outage type takes a chart category, but an unplanned stop takes `chart/stop`, the red a timeline uses for a stop. [Timeline](#/components/timeline)
+- **Icon before.** A Lozenge can show a Small (16) icon before its label, in the dot's place and the label colour, such as a warning on a Danger bold lozenge for a live reading out of range. [Lozenge](#/components/lozenge)
+
 ## 16 Dec 2026
 
 - **Hour shading reaches the axis.** A timeline shades alternate hours from the top of its axis, as the desktop draws them; the past is still shaded under the axis only. [Timeline](#/components/timeline)
 - **The now tag sits in the middle of the axis.** It was at the axis's top; the desktop centres it, and its line runs from it to the last lane. [Timeline](#/components/timeline)
+- **Compact buttons on the desktop.** Besides settings rows, dense toolbars, pagination and closing a panel, the desktop uses Compact (31 high) buttons in dialog and panel footers, cards and decision cards, table cells and the period navigator. [Button](#/components/button)
 - **The last settings row has no divider.** A group of settings rows has a bottom border between rows only, not under the last one. [Settings rows](#/patterns/settings-rows)
 - **`tv` joins the icon set.** It shows a page as a TV board. Beside a button's label it's Small 16, like every button icon. [Icons](#/foundations/icons) · [Icon](#/components/icon)
 
