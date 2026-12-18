@@ -54,7 +54,7 @@ A 2 px red border and a message that says how to fix it.
 A Dropdown menu at the field's width, 6 below it, or 6 above it when there isn't room below. The chosen time, or the next one after now, is selected and scrolled into view.
 
 ```example Menu open
-<div style="display:flex;flex-direction:column;gap:5px;width:220px">
+<div style="display:flex;flex-direction:column;gap:6px;width:220px">
 <span class="ds-field"><span class="ds-field__label">Start time</span><span class="ds-input is-focused"><span>09:30AM</span><i class="i ds-input__after" data-i="schedule"></i></span></span>
 <div class="ds-menu ds-menu--scroll" style="width:220px">
   <div class="ds-menu__row">08:45AM</div>
@@ -144,7 +144,7 @@ Don't use another time format.
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | The menu opens 6 above the field when there isn't room below, as every menu does |
+| 18 Dec 2026 | The menu opens 6 above the field when there isn't room below, as every menu does |
 | 14 Dec 2026 | Fields take the shared padding: 0/16, and 0/10 with a 6 gap and a 16 icon when Compact. The menu opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, Compact, Properties and Accessibility |

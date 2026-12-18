@@ -38,4 +38,4 @@ Every dialog and the drawer open over a black background at 50 %.
 
 ## Below or above
 
-Menus, lists, calendars, popovers and a table cell's editor open 6 below the control that opens them. When there isn't room below in the visible scroll area and there's more room above, they open 6 above. If they fit neither way, they open on the side with more room, no taller than that room, and scroll. {{decision:17 Dec 2026}}
+Menus, lists, calendars, popovers and a table cell's editor open 6 below the control that opens them. When there isn't room below in the visible scroll area and there's more room above, they open 6 above. If they fit neither way, they open on the side with more room, no taller than that room, and scroll. {{decision:18 Dec 2026}}

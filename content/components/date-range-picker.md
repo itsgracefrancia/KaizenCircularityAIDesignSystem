@@ -89,7 +89,7 @@ Opens from the preset, 6 below the field, or 6 above it when there isn't room be
 <div class="ds-menu__row ds-menu__row--control"><span class="ds-menu__aside" style="width:56px">YTD</span><span class="ds-menu__fill">Year to date</span></div>
 <div class="ds-menu__row ds-menu__row--control"><span class="ds-menu__aside" style="width:56px">LYTD</span><span class="ds-menu__fill">Last year to date</span></div>
 <div class="ds-menu__row ds-menu__row--control"><span class="ds-menu__aside" style="width:56px">LY</span><span class="ds-menu__fill">Last year</span></div>
-<div class="ds-menu__foot" style="padding:5px 0 0"></div>
+<div class="ds-menu__foot" style="padding:6px 0 0"></div>
 <div class="ds-menu__row ds-menu__row--control"><span class="ds-menu__aside" style="width:56px"></span><span class="ds-menu__fill">Custom range</span></div>
 </div>
 </span>
@@ -197,7 +197,7 @@ The same as the [Select](#/components/select): Placeholder, Filled, Focused, Dis
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | The preset menu and the range calendar open 6 below the field, or 6 above it when there isn't room below, as menus do |
+| 18 Dec 2026 | The preset menu and the range calendar open 6 below the field, or 6 above it when there isn't room below, as menus do |
 | 14 Dec 2026 | Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and 16 icons. The menu opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, the preset menu and the range calendar; specs, usage and accessibility |

@@ -13,7 +13,7 @@ On every app screen, above the main area. Header surface ({{token:background/pan
 
 ```tree
 App Bar      1194 × 69   V, pad 20/0/10/0, fill background/panel, bottom 1 px border/default
-└ Header     1194 × 39   H, space-between, pad 0/15 (space/page-margin), gap 10 (space/control-gap)
+└ Header     1194 × 39   H, space-between, pad 0/16 (space/page-margin), gap 10 (space/control-gap)
   ├ Left     H, gap 10   Menu button · Title chip · [Context selector] · [grouping control]
   └ Controls H, gap 10   [page controls] · Clock · Notifications · Avatar
 ```
@@ -21,7 +21,7 @@ App Bar      1194 × 69   V, pad 20/0/10/0, fill background/panel, bottom 1 px b
 | Slot | Part | Size | When |
 |---|---|---|---|
 | Menu | Button, Default, icon only, icon `dehaze` | 48 × 39 | Every app screen. Opens the navigation drawer |
-| Title | Chip: `background/chip`, 1 px `border/default`, radius 5, `Heading` | 39 high, padding 0/15 | Every app screen |
+| Title | Chip: `background/chip`, 1 px `border/default`, radius 5, `Heading` | 39 high, padding 0/16 | Every app screen |
 | Context | Context selector: a code box and a name, both `Heading`, then `expand_more` | 39 high | A page about one location or unit |
 | Page controls | Select or Date range picker; a Default button with an icon | 39 high | Dashboards, lists and flows |
 | Clock | Clock: outline only, two lines in `Body` | 86 × 39 | Always |

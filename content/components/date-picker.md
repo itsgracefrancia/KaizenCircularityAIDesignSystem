@@ -103,7 +103,7 @@ A [Text field](#/components/text-field) with an icon after the value; its label,
 
 | Part | Value |
 |---|---|
-| Container | `background/panel`, 1 px `border/default`, radius 5, `elevation/floating`, padding 15 |
+| Container | `background/panel`, 1 px `border/default`, radius 5, `elevation/floating`, padding 16 |
 | Position | 6 below the field, with no scrim; 6 above it when there isn't room below |
 | Header | 31 high: previous month, the month and year in `Subheading`, next month |
 | Weekdays | Su to Sa, 20 high, `Label`, `text/tertiary` |
@@ -176,7 +176,7 @@ Don't spell a single date out in a field.
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | The calendar opens 6 above the field when there isn't room below, as menus do |
+| 18 Dec 2026 | The calendar opens 6 above the field when there isn't room below, as menus do; the calendar's padding is 16 (was 15), on the even scale |
 | 14 Dec 2026 | A week or a month as the value, in words: Jan 11–17, 2027; January 2027. Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and a 16 icon. The calendar opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, every state at Compact, Properties and Accessibility |

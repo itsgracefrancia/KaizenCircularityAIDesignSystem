@@ -58,7 +58,7 @@ Empty, Filled and Focused, without and with an error.
 
 ```tree
 Label row     Field label; a red * when required
-Digits        fill the field's width (293 on the sign-in column), gap 5
+Digits        fill the field's width (293 on the sign-in column), gap 6
   Code digit  39 high, fills its share; background/input, 1 px border/default, radius 5
     Digit     Key value, text/primary
     Caret     Focused only: 1 × 20, background/inverse
@@ -113,6 +113,7 @@ Message       optional, Body, text/secondary
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Gap on the even scale: the digits are 6 apart (were 5) |
 | 14 Dec 2026 | Digits take Key value, Medium on both platforms (they were Bold) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: examples of each length, state and digit state; specs, usage and accessibility |

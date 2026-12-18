@@ -9,10 +9,6 @@ lead: Spacing comes from one scale in steps of 2. Nine spacing tokens name the l
 - Inside parts, use scale values too. Odd values move to the nearest even one: 15 → 16, 5 → 6, 7.5 → 8, 9 → 10, 3 → 4. A 1 px inset beside a border stays. {{decision:14 Dec 2026}}
 - The tokens have the same values on the tablet and the desktop.
 
-:::caution Being updated
-Some component and pattern pages still show 15 and 5. Each page moves to the scale when its group is updated.
-:::
-
 ## Spacing tokens
 
 {{spacing}}

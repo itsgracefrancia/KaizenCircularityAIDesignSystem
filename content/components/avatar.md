@@ -32,7 +32,7 @@ lead: A person's initials in a small square: in the app bar, on the profile and 
 At the right end of the app bar, after the Notifications button.
 
 ```example In the app bar {block}
-<div style="display:flex;justify-content:flex-end;align-items:center;gap:10px;padding:10px 15px;background:var(--background-panel);border:1px solid var(--border-default);border-radius:5px">
+<div style="display:flex;justify-content:flex-end;align-items:center;gap:10px;padding:10px 16px;background:var(--background-panel);border:1px solid var(--border-default);border-radius:5px">
 <span class="ds-btn ds-btn--icon" aria-label="Notifications"><i class="i" data-i="notifications"></i></span>
 <span class="ds-avatar ds-avatar--default" role="img" aria-label="F. Lastname">FL</span>
 </div>

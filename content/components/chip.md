@@ -22,7 +22,7 @@ After the menu button, 10 apart.
 ## Anatomy
 
 ```tree
-Chip     39 high, padding 0/15; hugs its text
+Chip     39 high, padding 0/16; hugs its text
          background/chip, 1 px border/default, radius 5
   Title  Heading, text/primary
 ```
@@ -53,5 +53,6 @@ Chip     39 high, padding 0/15; hugs its text
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Padding on the even scale: 0/16 (was 0/15) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue |

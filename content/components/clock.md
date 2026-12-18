@@ -22,7 +22,7 @@ At the right, before Notifications and the avatar.
 ## Anatomy
 
 ```tree
-Clock    86 × 39, padding 0/15; background/panel, 1 px border/default, radius 5
+Clock    86 × 39, padding 0/16; background/panel, 1 px border/default, radius 5
          The fill is the app bar's, so in the bar it reads as an outline
   Date   Body, text/secondary
   Time   Body, text/primary
@@ -55,5 +55,6 @@ Clock    86 × 39, padding 0/15; background/panel, 1 px border/default, radius 5
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Padding on the even scale: 0/16 (was 0/15) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue |

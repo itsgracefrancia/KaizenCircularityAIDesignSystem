@@ -226,7 +226,7 @@ Timeline        a card: 1 px border/default, radius 5, elevation/card; full widt
 │               background/card with chart/delay stripes at 45° (2 px on, 3 px off), a 2 px inside border in its bar's colour
 │               its cause inside in Label, text/primary, padding 0/8
 ├ Window        4 high, radius 2, 3 under the lane's bars
-├ Marker        a 10 × 8 triangle whose point marks the time, 3 above the bars; its label above it (Label, text/primary), 2 apart
+├ Marker        a 10 × 8 triangle whose point marks the time, 4 above the bars; its label above it (Label, text/primary), 2 apart
 ├ Shading       alternate hours in chart/hour-shade, through the axis and every lane
 │               the past in text/primary at 5 %, under the axis only
 ├ Hour lines    1 px, border/default, at each hour after the first: from under the axis to the last lane, over the shading
@@ -332,6 +332,7 @@ Day grid          the same card, with the days as its axis
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | On the even scale: a marker sits 4 above its lane's bars (was 3) |
 | 17 Dec 2026 | Hour lines: a 1 px `border/default` line at each hour after the first, from under the axis to the last lane, as the desktop draws them. Thresholds: new Success tone for a target or a target band. Day grid: an unplanned stop is `chart/stop` |
 | 16 Dec 2026 | Alternate-hour shading runs through the axis as well as the lanes, as the desktop draws it; the past is still shaded under the axis only. The now tag sits in the middle of the axis (was at its top) |
 | 15 Dec 2026 | Both platforms: bars are 22 high with their name inside, in seven states (Done, Now, Planned, Later, Reference plan, Downtime, Stop) on new chart tokens; the four appearances and the Outlined look go. A delay joins its bar's end (Join: End), with a 2 px border in its bar's colour and its cause inside. New: windows, markers in three states with labels, hour and past shading, value lanes with thresholds and events, and a day grid of outages. Padding 0/16 and gap 16 (were 0/15 and 15) |

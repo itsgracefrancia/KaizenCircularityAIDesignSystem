@@ -138,5 +138,5 @@ Don't put both buttons at the right.
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | Where it opens is worded as for menus: 6 above its control when there isn't room below and there's more room above; if it fits neither way, the side with more room |
+| 18 Dec 2026 | Where it opens is worded as for menus: 6 above its control when there isn't room below and there's more room above; if it fits neither way, the side with more room |
 | 14 Dec 2026 | First version: Form and List, for the tablet and the desktop |

@@ -12,5 +12,5 @@ lead: Tiles in a row for single values; graph cards for values over time.
 ## Sizes
 
 - KPI tile row: horizontal, gap 10 (`space/card-gap`); tiles take the tallest one's height (76 on the tablet and 72 on the desktop with a value). Tile: `background/card`, 1 px `border/default`, radius 5, `elevation/card`, padding 10/16, gap 6.
-- KPI graph card: padding 10/15, gap 10, the same card surface.
+- KPI graph card: padding 10/16, gap 10, the same card surface.
 - Dashboard grid: body gap 10; a row of a two-thirds card and a one-third card, then a two-thirds column of cards beside a tall one-third card.

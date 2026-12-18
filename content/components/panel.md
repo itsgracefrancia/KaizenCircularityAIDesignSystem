@@ -100,12 +100,12 @@ A Panel to view or edit one item, or for a short task, while the page stays in v
 - Use a [dialog](#/patterns/dialogs) to add something, to confirm and for anything that needs full attention.
 
 :::do
-<div class="ds-panel" style="width:220px;height:auto"><div class="ds-panel__head" style="height:auto;padding:10px 15px"><span class="ds-panel__title">Edit task</span><i class="i" data-i="close"></i></div><div class="ds-panel__body" style="padding:15px"><span class="ds-input"><span>Update the Q3 report</span></span></div></div>
+<div class="ds-panel" style="width:220px;height:auto"><div class="ds-panel__head" style="height:auto;padding:10px 16px"><span class="ds-panel__title">Edit task</span><i class="i" data-i="close"></i></div><div class="ds-panel__body" style="padding:16px"><span class="ds-input"><span>Update the Q3 report</span></span></div></div>
 ---
 Edit one item in a panel while its list stays in view.
 :::
 :::dont
-<div class="ds-panel" style="width:220px;height:auto"><div class="ds-panel__head" style="height:auto;padding:10px 15px"><span class="ds-panel__title">Add task</span><i class="i" data-i="close"></i></div><div class="ds-panel__body" style="padding:15px"><span class="ds-input"><span class="ph">[Name]</span></span></div></div>
+<div class="ds-panel" style="width:220px;height:auto"><div class="ds-panel__head" style="height:auto;padding:10px 16px"><span class="ds-panel__title">Add task</span><i class="i" data-i="close"></i></div><div class="ds-panel__body" style="padding:16px"><span class="ds-input"><span class="ph">[Name]</span></span></div></div>
 ---
 Don't add something in a panel: use a dialog.
 :::

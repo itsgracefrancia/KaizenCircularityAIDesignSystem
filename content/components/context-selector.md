@@ -48,9 +48,9 @@ After the title Chip, 10 apart.
 ## Anatomy
 
 ```tree
-Context selector   352 × 39, padding 0/15/0/0, gap 15
+Context selector   352 × 39, padding 0/16/0/0, gap 16
                    background/input, 1 px border/default, radius 5
-  Code             padding 0/15, background/chip, a 1 px border/default at the right; Heading
+  Code             padding 0/16, background/chip, a 1 px border/default at the right; Heading
   Name             Heading, text/primary
   Chevron          expand_more, 19
 ```
@@ -103,7 +103,8 @@ Context selector   352 × 39, padding 0/15/0/0, gap 15
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | Its menu's rows have 16 at the sides (were 15), and the menu opens 6 below the selector (was 5), or 6 above it when there isn't room below, as every menu does |
+| 18 Dec 2026 | The menu opens 6 above the selector when there isn't room below, as every menu does. Padding and gap on the even scale: the selector's padding is 0/16/0/0 with a 16 gap, the code box's 0/16 (were 15) |
+| 17 Dec 2026 | Its menu's rows have 16 at the sides (were 15), and the menu opens 6 below the selector (was 5), as every menu does |
 | 4 Dec 2026 | Full page: Default, Open with its menu, without the code, in the app bar; specs, usage and accessibility |
 | 4 Dec 2026 | Its menu's rows hover in `surface/menu-hover` |
 | 3 Dec 2026 | Added to the catalogue |

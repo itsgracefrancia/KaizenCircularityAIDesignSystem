@@ -27,7 +27,7 @@ For use beside the mark, which already carries the AI.
 
 ## In the navigation drawer
 
-The mark at 39 and the wordmark without AI, 15 apart.
+The mark at 39 and the wordmark without AI, 16 apart.
 
 ```example In the navigation drawer
 <span class="ds-logo" role="img" aria-label="Kaizen Circularity AI"><svg class="ds-logo-mark ds-logo-mark--39" aria-hidden="true"><use href="assets/logo.svg#logo-mark"/></svg><svg class="ds-logo-wordmark ds-logo-wordmark--plain" aria-hidden="true"><use href="assets/logo.svg#logo-wordmark-plain"/></svg></span>
@@ -74,5 +74,6 @@ The mark at 39 and the wordmark without AI, 15 apart.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Gap on the even scale: the mark and the wordmark are 16 apart (were 15) |
 | 4 Dec 2026 | Full page: the mark, the wordmark with and without AI, the drawer lockup; specs, usage and accessibility. The artwork is in `assets/logo.svg` |
 | 3 Dec 2026 | Logo Mark and Wordmark are one component on this site, Logo |

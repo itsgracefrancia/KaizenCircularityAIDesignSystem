@@ -18,9 +18,9 @@ lead: A titled block of content. Pages are built from sections stacked 20 apart.
 ## Tablet
 
 ```tree
-Section / <Name>   V, gap 15
+Section / <Name>   V, gap 16
 ├ Title            Section title, text/primary   (optional inline action at the right: Subtle "+ Add")
 └ Content          a table, settings rows, a form, a card grid
 ```
 
-Sections stack 20 apart (`space/section-gap`). In table-only bodies the title-to-table gap is 15 or 10.
+Sections stack 20 apart (`space/section-gap`). In table-only bodies the title-to-table gap is 16 or 10.

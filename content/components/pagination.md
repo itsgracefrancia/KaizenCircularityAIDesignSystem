@@ -92,7 +92,7 @@ A page number, and the current page, selected.
 | Height | 31 |
 | Distance from the table | 10 |
 | Left | “Rows per page” and a Compact Select, then the range; `Body`, `text/secondary`, 10 apart |
-| Right | First and Previous, the page numbers, Next and Last: three groups 10 apart, 5 apart inside each |
+| Right | First and Previous, the page numbers, Next and Last: three groups 10 apart, 6 apart inside each |
 | Arrows | Icon-only Default buttons, Compact |
 | Page button | 31 high, at least 31 wide; `Body`, `text/secondary` |
 | Current page | Page button, Selected: `background/control-raised`, 1 px `border/tab-selected`, `Body strong`, `text/primary`, radius 5 |
@@ -129,5 +129,6 @@ A page number, and the current page, selected.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Gap on the even scale: the buttons inside each group are 6 apart (were 5) |
 | 4 Dec 2026 | Full page: the middle, first and last pages, a short table, without rows per page, page buttons, Properties and Accessibility. Page numbers are `text/secondary`, and the back arrows, the page numbers and the forward arrows sit in three groups 10 apart, as in the library |
 | 3 Dec 2026 | First version |

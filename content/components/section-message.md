@@ -40,7 +40,7 @@ For a message that has to stay.
 ## Anatomy
 
 ```tree
-Section message  padding 10/15, gap 5, radius 5
+Section message  padding 10/16, gap 6, radius 5
                  the status fill and a 1 px border in the status border tone
   Header         the label and title, with the close 10 to their right
     Label        Label caps, in the status text tone
@@ -90,6 +90,7 @@ Section message  padding 10/15, gap 5, radius 5
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Padding and gap on the even scale: 10/16 and 6 (were 10/15 and 5) |
 | 14 Dec 2026 | Colours follow the merged colour set: every tint is 15 %; the Warning and Error labels meet 4.5:1 |
 | 4 Dec 2026 | Full page: without a title, without the close, anatomy, colours, Properties and Accessibility. The close is the Small `close` icon, as in the library (it was `close_small`) |
 | 3 Dec 2026 | Renamed from Callout; Type is now Appearance |

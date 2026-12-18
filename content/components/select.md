@@ -216,7 +216,7 @@ A Select can hold several values (Multiple). They show as Tags on one line at th
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | The menu opens 6 above the field when there isn't room below, as every menu does |
+| 18 Dec 2026 | The menu opens 6 above the field when there isn't room below, as every menu does |
 | 14 Dec 2026 | Multiple: several values as Tags, the tags that fit then a +N tag. Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and 16 icons. The label sits 6 above the field and the menu opens 6 below (were 5). Properties in sentence case |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state and option, the open menu; specs, usage and accessibility |

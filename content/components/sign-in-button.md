@@ -19,10 +19,10 @@ One variant per sign-in provider, each with the provider's logo. The logos aren'
 
 ## On the sign-in screen
 
-Below the Primary button and an "or" divider, stacked 5 apart.
+Below the Primary button and an "or" divider, stacked 6 apart.
 
 ```example On the sign-in screen
-<div class="stack" style="width:293px;gap:15px">
+<div class="stack" style="width:293px;gap:16px">
 <span class="ds-btn ds-btn--primary" style="width:100%">Sign in</span>
 <span class="ds-or">or</span>
 <div class="ds-signin-stack">
@@ -55,7 +55,7 @@ It's built from a Default [Button](#/components/button), so it keeps the button'
 ## Usage
 
 - Use sign-in buttons on the sign-in screen only, below the "or" divider. See [Sign-in screens](#/patterns/auth).
-- Stack them 5 apart, at the width of the form (293).
+- Stack them 6 apart, at the width of the form (293).
 - Use the provider's own logo and name. Don't recolour the logo.
 
 ## Accessibility
@@ -77,5 +77,6 @@ It's built from a Default [Button](#/components/button), so it keeps the button'
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Gap on the even scale: stacked 6 apart (were 5) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Sign In Button |

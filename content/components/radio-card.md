@@ -57,7 +57,7 @@ Cards stack 10 apart and share one width.
 ## Anatomy
 
 ```tree
-Radio card    fills its column (248 in the library), padding 10/15, gap 15
+Radio card    fills its column (248 in the library), padding 10/16, gap 16
               1 px border/default, radius 5, elevation/card
   Radio       optional, 16
   Icon        optional, 19, icon/default
@@ -113,6 +113,7 @@ Radio card    fills its column (248 in the library), padding 10/15, gap 15
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Padding and gap on the even scale: 10/16 and 16 (were 10/15 and 15) |
 | 4 Dec 2026 | The Text message card uses `chat_bubble`: `sms` isn't in the icon set |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Radio Button; Selected is now Checked |

@@ -33,6 +33,6 @@ Filter Bar   H, space-between, full width
 Search       Search field, Default, full width, on its own row 10 below
 ```
 
-- A filter chip: horizontal, padding 6/9, gap 5, radius 5, about 33 high.
+- A filter chip: horizontal, padding 6/10, gap 6, radius 5, about 33 high.
 - Idle chip: `background/input`, 1 px `border/default`; label `Body` `text/secondary`.
 - Active chip: `background/accent-subtle`, no border; label `Body strong` `text/information`; the value as an active Tag.

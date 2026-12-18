@@ -396,6 +396,6 @@ The header's row menu cell is empty, with just its divider. The Row menu button 
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | A focused cell's editor opens 6 above the cell when there isn't room below, as menus do |
+| 18 Dec 2026 | A focused cell's editor opens 6 above the cell when there isn't room below, as menus do |
 | 15 Dec 2026 | One table for the tablet and the desktop: rows are 39 high on the tablet and 40 on the desktop, 48 for two lines and editing. New rows: Group header, Two lines, Editing, Add and Totals, and Row menu on or off. New cells: Group, Button, Field and AI suggestion, and four cell states: Tone, Edited, Focused and AI target. The row menu cell holds the Row menu button and is empty in the header. Padding and the column gap are 16 (were 15), the link's gap 6 (was 5). Dates in words |
 | 4 Dec 2026 | First version: Table row (Header, Default, Selected) and Table cell (ten types) |

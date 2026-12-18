@@ -44,7 +44,7 @@ Only the title is required.
 |---|---|
 | Width | Wide 464; Narrow 304. Centred in its area |
 | Padding | 40/0 |
-| Gap | 15 between image, text and actions; 5 between title and description |
+| Gap | 16 between image, text and actions; 6 between title and description |
 | Image | A Large icon, 24, `icon/default`, until illustrations exist |
 | Title | `Heading`, `text/primary`, centred |
 | Description | `Body`, `text/secondary`, centred |
@@ -74,12 +74,12 @@ Empty state has a required title and an optional description, Primary and Defaul
 - Don't leave an area blank, and don't show only “No data”.
 
 :::do
-<div class="ds-empty ds-empty--narrow" style="padding:15px 0"><div class="ds-empty__text"><div class="ds-empty__title">No tasks match</div><div class="ds-empty__desc">Try another search, or clear the filters.</div></div></div>
+<div class="ds-empty ds-empty--narrow" style="padding:16px 0"><div class="ds-empty__text"><div class="ds-empty__title">No tasks match</div><div class="ds-empty__desc">Try another search, or clear the filters.</div></div></div>
 ---
 Say what's missing and what to do next.
 :::
 :::dont
-<div class="ds-empty ds-empty--narrow" style="padding:15px 0"><div class="ds-empty__text"><div class="ds-empty__desc">No data</div></div></div>
+<div class="ds-empty ds-empty--narrow" style="padding:16px 0"><div class="ds-empty__text"><div class="ds-empty__desc">No data</div></div></div>
 ---
 Don't show a bare “No data”.
 :::
@@ -106,5 +106,6 @@ Don't show a bare “No data”.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Gaps on the even scale: 16 between image, text and actions (was 15), 6 between title and description (was 5) |
 | 4 Dec 2026 | Full page: title only, Properties and Accessibility |
 | 4 Dec 2026 | First version |

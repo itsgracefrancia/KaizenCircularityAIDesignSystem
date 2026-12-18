@@ -40,7 +40,7 @@ It floats at the bottom centre of the screen, over the content, while rows are s
 # Specs
 
 ```tree
-Bulk action bar   hugs its content; padding 10/15, gap 10
+Bulk action bar   hugs its content; padding 10/16, gap 10
                   background/control, 1 px border/default, radius 5, elevation/floating
 ├ Selection       a checked Checkbox with the count (“2 selected”)
 ├ Divider         1 × 24, border/divider
@@ -83,4 +83,5 @@ It has the same look as the floating action panel.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Padding on the even scale: 10/16 (was 10/15) |
 | 4 Dec 2026 | First version |

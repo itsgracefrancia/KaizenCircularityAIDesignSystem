@@ -107,5 +107,5 @@ Period navigator   hugs its parts, 10 apart (space/control-gap); Default 39 or C
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | The Calendar opens 6 above the period when there isn't room below, as menus do |
+| 18 Dec 2026 | The Calendar opens 6 above the period when there isn't room below, as menus do |
 | 15 Dec 2026 | New, for the tablet and the desktop: Today, Previous, the period (it opens the Calendar) and Next, at the Default or Compact button height |

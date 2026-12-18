@@ -57,7 +57,7 @@ With the other fields of a dialog.
 # Specs
 
 ```tree
-Range slider   280 wide in the library; V, gap 5
+Range slider   280 wide in the library; V, gap 6
 ├ Label row    the label (Field label, text/primary) · the current value at the right (Body, text/secondary)
 └ Control      39 high, for touch
    ├ Track     4 high, fully round, border/default
@@ -98,5 +98,6 @@ The track is drawn like the [Progress bar](#/components/progress-bar), and the t
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Gap on the even scale: 6 (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | First version: one or two thumbs, Default and Disabled |

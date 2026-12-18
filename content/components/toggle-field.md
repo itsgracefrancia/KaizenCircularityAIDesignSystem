@@ -35,8 +35,8 @@ The row is raised, the label turns primary and the field appears below.
 
 ```tree
 Toggle field   fills its column, 1 px border/default, radius 5
-  Off          39 high, padding 0/15; no fill
-  On           padding 10/15, gap 15; background/control-raised
+  Off          39 high, padding 0/16; no fill
+  On           padding 10/16, gap 16; background/control-raised
   Header       label at the left, the Toggle at the right
     Label      Body; text/secondary when off, text/primary when on
     Toggle     40 × 20
@@ -72,5 +72,6 @@ Toggle field   fills its column, 1 px border/default, radius 5
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Padding and gap on the even scale: 0/16 off and 10/16 on, gap 16 (were 0/15, 10/15 and 15) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Switch Input; On is now Checked |
