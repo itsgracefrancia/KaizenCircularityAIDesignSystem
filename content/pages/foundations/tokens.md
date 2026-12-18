@@ -82,7 +82,7 @@ The tablet's colour tokens took new names when the tablet and desktop colours be
 | `accent/primary` | `background/accent` as a fill; `text/accent` as text; `border/accent` as a border; `icon/information` as an information mark; `background/information-bold` as a bold fill; `chart/category-1` in charts |
 | `accent/primary-deep` | `text/information` |
 | `accent/primary-surface` | `background/accent-subtle` |
-| `accent/primary-soft` | `background/accent-soft` otherwise; `background/information-subtle` as the Information Lozenge and boxed value fill |
+| `accent/primary-soft` | `background/information-subtle` as the Information Lozenge and boxed value fill; nothing else (its other replacement, `background/accent-soft`, was removed on 18 Dec 2026, unused) |
 | `accent/neutral` | `chart/target` |
 | `status/complete` | `icon/success` |
 | `status/complete-text` | `text/success` otherwise; `background/success-bold` as a bold fill |

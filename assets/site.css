@@ -280,7 +280,7 @@ a.card:hover { text-decoration: none; border-color: var(--border-accent); }
 .tok-group-title { margin-top: 34px !important; }
 
 /* ---------- Spacing, radius, elevation, type, icons ---------- */
-.space-bar { height: 16px; border-radius: 2px; background: var(--background-accent-soft); border: 1px solid var(--border-accent); }
+.space-bar { height: 16px; border-radius: 2px; background: var(--background-information-subtle); border: 1px solid var(--border-accent); }
 .radius-demo { width: 64px; height: 44px; border: 2px solid var(--border-accent); background: var(--background-accent-subtle); }
 .elev-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 24px; margin: 18px 0 26px; padding: 26px; background: var(--background-page); border: 1px solid var(--border-default); border-radius: var(--r); }
 .elev-card { height: 90px; border-radius: var(--r); background: var(--background-card); display: flex; align-items: flex-end; padding: 10px 12px; font: 500 12.5px/1.2 var(--mono); color: var(--text-secondary); }

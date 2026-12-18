@@ -44,7 +44,7 @@ Radio items in a [Dropdown menu](#/components/dropdown-menu), for one choice suc
 ## Anatomy
 
 ```tree
-Radio       16 × 16, round
+Radio       16 × 16 on both platforms, round
   Checked   border/accent ring (2), then a 3 px background/radio-ring, then the background/radio-dot centre
   Unchecked 1 px border/control, no fill
 ```
@@ -80,5 +80,6 @@ There's no Disabled, Invalid or Required state. Inside a disabled menu row, the 
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: 16 × 16 on both platforms, as on the tablet |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility. The checked radio now shows its 2 px accent ring |
 | 3 Dec 2026 | Renamed values: Selected is now Checked |

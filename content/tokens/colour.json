@@ -255,12 +255,6 @@
           "use": "Active filter chip"
         },
         {
-          "name": "background/accent-soft",
-          "light": "#9aceff a0.71",
-          "dark": "#0091ff a0.3",
-          "use": "No component uses it: the active Tag moved to `background/input` on 14 Dec 2026"
-        },
-        {
           "name": "background/track",
           "light": "#c4c7cb",
           "dark": "#48484a",

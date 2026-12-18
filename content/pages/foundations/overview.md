@@ -1,6 +1,6 @@
 ---
 title: Foundations
-lead: The visual language every screen shares. Each page gives the rules first, then the tablet's values.
+lead: The visual language every screen shares. Each page gives the rules first, then the values, for both platforms where they differ.
 ---
 {{section-cards section="foundations"}}
 

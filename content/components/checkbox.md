@@ -80,6 +80,8 @@ Checkbox    hugs its content, gap 8
 Count       optional, Label, text/tertiary, at the far right
 ```
 
+A checkbox is 19 high on both platforms, the height of its box; with a Tag it's 20 on the tablet, where the Tag is 20 high. The label follows Body (12/17 on the tablet, 14/18 on the desktop) and the count follows Label (11/16 and 12/14).
+
 ## States
 
 | State | Box | Label |
@@ -135,5 +137,6 @@ There's no Invalid or Required state.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: the box, gap and marks are the same on both platforms; the label, count and Tag follow their text styles |
 | 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue |

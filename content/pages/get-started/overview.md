@@ -11,10 +11,10 @@ Everything here is a draft until it's reviewed. [Release phases](#/get-started/r
 | Platform | Screen | Values on this site |
 |---|---|---|
 | Tablet | 1194 × 834, landscape | Yes |
-| Desktop | — | Not yet |
+| Desktop | 1536 × 864 | In progress: the foundations, and the components whose Specs give desktop values |
 
 - **Rules** hold on every platform and are written once.
-- **Values** (token values and sizes) belong to a platform. The values here are the tablet's; the desktop's come next.
+- **Values** (token values and sizes) belong to a platform. Where the platforms differ, a page gives both; the examples show the tablet's.
 
 ## What's here
 

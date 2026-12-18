@@ -66,6 +66,8 @@ Radio card    fills its column (248 in the library), padding 10/16, gap 16
     Description  optional, Body, text/secondary
 ```
 
+The padding, gap, radio and icon are the same on both platforms. The text follows Body strong and Body (12/17 on the tablet, 14/18 on the desktop), so a one-line card is 37 high on the tablet and 38 on the desktop, and one with a description 56 and 58.
+
 ## States
 
 | State | Fill | Label |
@@ -113,7 +115,7 @@ Radio card    fills its column (248 in the library), padding 10/16, gap 16
 
 | Date | Change |
 |---|---|
-| 18 Dec 2026 | Padding and gap on the even scale: 10/16 and 16 (were 10/15 and 15) |
+| 18 Dec 2026 | Padding and gap on the even scale: 10/16 and 16 (were 10/15 and 15). Desktop values: the same padding, gap and sizes; a one-line card is 38 high on the desktop (37 on the tablet), 58 with a description (56) |
 | 4 Dec 2026 | The Text message card uses `chat_bubble`: `sms` isn't in the icon set |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Radio Button; Selected is now Checked |

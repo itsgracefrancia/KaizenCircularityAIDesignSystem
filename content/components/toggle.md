@@ -40,7 +40,7 @@ The label and its description sit at the left, the toggle at the right.
 ## Anatomy
 
 ```tree
-Toggle    40 × 20, padding 2, fully round
+Toggle    40 × 20 on both platforms, padding 2, fully round
   Track   off: background/toggle-off; on: background/accent
   Knob    16, text/on-bold; at the left when off, the right when on
 ```
@@ -88,5 +88,6 @@ Don't repeat the state in the label.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: 40 × 20 on both platforms, as on the tablet |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Switch; On is now Checked |
