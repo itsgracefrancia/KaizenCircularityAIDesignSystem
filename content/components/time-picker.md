@@ -51,7 +51,7 @@ A 2 px red border and a message that says how to fix it.
 
 ## Open
 
-A Dropdown menu at the field's width, 6 below it. The chosen time, or the next one after now, is selected and scrolled into view.
+A Dropdown menu at the field's width, 6 below it, or 6 above it when there isn't room below. The chosen time, or the next one after now, is selected and scrolled into view.
 
 ```example Menu open
 <div style="display:flex;flex-direction:column;gap:5px;width:220px">
@@ -86,7 +86,7 @@ A [Text field](#/components/text-field) with an icon after the value.
 
 | Part | Value |
 |---|---|
-| Menu | A [Dropdown menu](#/components/dropdown-menu) at the field's width, 6 below it, with no scrim |
+| Menu | A [Dropdown menu](#/components/dropdown-menu) at the field's width, 6 below it, or 6 above it when there isn't room below, with no scrim |
 | Items | Default items, one per 15 minutes |
 | Height | About six items on view; the rest scroll |
 | Selected | The chosen time, with a check |
@@ -144,6 +144,7 @@ Don't use another time format.
 
 | Date | Change |
 |---|---|
+| 17 Dec 2026 | The menu opens 6 above the field when there isn't room below, as every menu does |
 | 14 Dec 2026 | Fields take the shared padding: 0/16, and 0/10 with a 6 gap and a 16 icon when Compact. The menu opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, Compact, Properties and Accessibility |

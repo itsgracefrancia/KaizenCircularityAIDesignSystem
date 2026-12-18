@@ -826,6 +826,8 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-anchor { display: inline-flex; flex-direction: column; gap: 6px; vertical-align: top; }
 /* A Select's menu is as wide as its field. */
 .ds-anchor--match > .ds-menu { align-self: stretch; }
+/* A menu that opens above its anchor, when there isn't room below. */
+.ds-anchor.ds-anchor--above { flex-direction: column-reverse; }
 
 
 /* Date range picker and the range calendar */

@@ -1,6 +1,6 @@
 ---
 title: Menus
-lead: Floating menus for selectors and row actions. They open 6 below their anchor and close on a click outside.
+lead: Floating menus for selectors and row actions. They open 6 below their anchor, or above it when there isn't room, and close on a click outside.
 ---
 ## Rules
 
@@ -9,7 +9,7 @@ lead: Floating menus for selectors and row actions. They open 6 below their anch
 - Width: the anchor's width for selectors; one fixed width for row action menus.
 - Rows: side padding 16, gap 10 (16 with a leading icon), body text. Group labels in the overline style, tertiary text.
 - Hover: {{token:background/hover}}. The selected row: {{token:background/menu-selected}} and body strong, plus a blue check in selectors.
-- Opens 6 below its anchor, with no scrim. A click outside closes it.
+- Opens 6 below its anchor, with no scrim. When there isn't room below in the visible scroll area and there's more room above, it opens 6 above; if it fits neither way, it opens on the side with more room, no taller than that room, and scrolls. A click outside closes it. {{decision:17 Dec 2026}}
 
 ```example Row action menu
 <div class="ds-menu" style="width:238px">

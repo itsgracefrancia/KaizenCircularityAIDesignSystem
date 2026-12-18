@@ -70,7 +70,7 @@ The prefix shows the country's flag and dial code. Picking a country changes bot
 
 ## Country menu
 
-Opens 6 below the field. The current country has a check; the others keep its space so the dial codes line up.
+Opens 6 below the field, or 6 above it when there isn't room below. The current country has a check; the others keep its space so the dial codes line up.
 
 ```example Country menu
 <span class="ds-anchor">
@@ -106,7 +106,7 @@ Message           optional, Body, text/secondary
 
 | Part | Value |
 |---|---|
-| Menu | 280 wide; a [Dropdown menu](#/components/dropdown-menu) surface, 6 below the field |
+| Menu | 280 wide; a [Dropdown menu](#/components/dropdown-menu) surface, 6 below the field, or 6 above it when there isn't room below |
 | Row | 38 high, padding 0/16, gap 10: flag, name (`Body`), dial code (`text/secondary`), check |
 | Hover | `background/hover` |
 | Selected | `background/menu-selected`, name in `Body strong`, a check. Other rows keep the check's space |
@@ -155,7 +155,7 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | The country menu's rows have 16 at the sides (were 15), as every menu row has |
+| 17 Dec 2026 | The country menu's rows have 16 at the sides (were 15), as every menu row has; the menu opens 6 above the field when there isn't room below |
 | 14 Dec 2026 | Padding 0/16/0/0 and gap 16 (were 15); Compact 0/10/0/0 and gap 10, with 16 icons. The menu opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, the countries and the country menu; specs, usage and accessibility |

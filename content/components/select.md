@@ -1,5 +1,5 @@
 ---
-lead: Picks one option, or several, from a list that opens below the field.
+lead: Picks one option, or several, from a list that opens below the field, or above it when there isn't room.
 ---
 # Examples
 
@@ -83,7 +83,7 @@ Several values show as Tags, 6 apart, on one line at the field's height: the tag
 
 ## Open
 
-The list is a [Dropdown menu](#/components/dropdown-menu), 6 below the field and as wide as it. The current option is selected.
+The list is a [Dropdown menu](#/components/dropdown-menu) as wide as the field, 6 below it, or 6 above it when there isn't room below. The current option is selected.
 
 ```example Open
 <span class="ds-anchor ds-anchor--match" style="width:220px">
@@ -151,7 +151,7 @@ Field         39 high (Default): padding 0/16, gap 10, icons 19
               Multiple: Tags 6 apart on one line, then a +N tag
   Chevron     expand_more, icon/default
 Message       optional, Body, text/secondary
-Menu          a Dropdown menu, 6 below, as wide as the field; checkbox items when Multiple
+Menu          a Dropdown menu, 6 below (6 above when there isn't room below), as wide as the field; checkbox items when Multiple
 ```
 
 ## States
@@ -216,6 +216,7 @@ A Select can hold several values (Multiple). They show as Tags on one line at th
 
 | Date | Change |
 |---|---|
+| 17 Dec 2026 | The menu opens 6 above the field when there isn't room below, as every menu does |
 | 14 Dec 2026 | Multiple: several values as Tags, the tags that fit then a +N tag. Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and 16 icons. The label sits 6 above the field and the menu opens 6 below (were 5). Properties in sentence case |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state and option, the open menu; specs, usage and accessibility |

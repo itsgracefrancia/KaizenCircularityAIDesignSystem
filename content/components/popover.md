@@ -45,7 +45,7 @@ Show title off leaves the fields and the footer, for one field whose label names
 
 ## From its control
 
-The popover opens 6 below the control that opens it, aligned to its left edge. It has no pointer.
+The popover opens 6 below the control that opens it, aligned to its left edge, or 6 above it when there isn't room below. It has no pointer.
 
 ```example From its control
 <span class="ds-popover-demo"><button class="ds-btn ds-btn--compact" aria-expanded="true">Set a target</button><span class="ds-popover" role="dialog" aria-label="Set a target"><span class="ds-popover__head"><span>Set a target</span><i class="i" data-i="close"></i></span><label class="ds-field"><span class="ds-field__label">Daily target</span><span class="ds-input ds-input--compact"><span>120</span></span></label><span class="ds-popover__foot"><button class="ds-btn ds-btn--compact">Cancel</button><button class="ds-btn ds-btn--primary ds-btn--compact">Save</button></span></span></span>
@@ -87,7 +87,7 @@ Popover     180 to 420 wide (300 by default); hugs its height
 
 | | |
 |---|---|
-| Position | 6 below its control, aligned to its left edge; above it when there isn't room |
+| Position | 6 below its control, aligned to its left edge. When there isn't room below in the visible scroll area and there's more room above, 6 above it; if it fits neither way, the side with more room, no taller than that room, scrolling |
 | Background | None: the screen stays in view |
 | Closing | Cancel, the close or Escape close it without saving; the action saves and closes it |
 
@@ -138,4 +138,5 @@ Don't put both buttons at the right.
 
 | Date | Change |
 |---|---|
+| 17 Dec 2026 | Where it opens is worded as for menus: 6 above its control when there isn't room below and there's more room above; if it fits neither way, the side with more room |
 | 14 Dec 2026 | First version: Form and List, for the tablet and the desktop |

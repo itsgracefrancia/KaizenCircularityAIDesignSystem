@@ -73,7 +73,7 @@ Don't left-align numbers, drop the space before the unit or leave an empty cell 
 
 ## Variants
 
-- **Editable tables:** an Editing row, with Compact fields and its own Cancel and Save; or one value at a time, its cell focused and its editor 6 below.
+- **Editable tables:** an Editing row, with Compact fields and its own Cancel and Save; or one value at a time, its cell focused and its editor 6 below, or 6 above when there isn't room below.
 - **Reorderable lists:** `drag_handle`, then `do_not_disturb_on`, then the row's controls, and “+ Add” at the right end of the section title.
 - **Spreadsheet tables:** rows such as Min, Target and Max, with columns whose headers keep their own case (`Symbol`).
 - **Collapsible tables:** a title band with `arrow_drop_down` that the card collapses to.

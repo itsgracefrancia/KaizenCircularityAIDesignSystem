@@ -136,6 +136,21 @@ A filter menu with a long list adds a search field at the top and a Clear footer
 </div>
 ```
 
+## Opens above
+
+When there isn't room below its anchor and there's more room above, the menu opens 6 above it.
+
+```example Opens above
+<span class="ds-anchor ds-anchor--match ds-anchor--above" style="width:220px">
+<span class="ds-input is-focused">Weekly<i class="i ds-input__after" data-i="expand_more"></i></span>
+<div class="ds-menu">
+<div class="ds-menu__row">Daily</div>
+<div class="ds-menu__row is-selected">Weekly<i class="i ds-menu__check" data-i="check"></i></div>
+<div class="ds-menu__row">Monthly</div>
+</div>
+</span>
+```
+
 # Specs
 
 ## Parts
@@ -155,7 +170,7 @@ A filter menu with a long list adds a search field at the top and a Clear footer
 | Elevation | `elevation/floating` |
 | Padding | 6/0 |
 | Width | 238 for row action menus; the anchor's width for selectors |
-| Position | 6 below its anchor, with no scrim |
+| Position | 6 below its anchor, with no scrim. When there isn't room below in the visible scroll area and there's more room above, 6 above it; if it fits neither way, the side with more room, no taller than that room, scrolling |
 | Search | A Compact Search field, padding 6/10 |
 | Footer | Padding 10/16/6, a 1 px `border/default` rule above, a Subtle Clear button |
 
@@ -205,6 +220,7 @@ Dropdown item has three types (Default, Checkbox, Radio), a Danger appearance fo
 - **One choice from a list:** Radio items, or Default items with a check on the selected one.
 - Group items under group labels when there are more than about 7.
 - A disabled item stays in place so the menu doesn't change shape. Say why in the screen if it isn't clear.
+- A menu opens 6 below its anchor. When there isn't room below in the visible scroll area and there's more room above, it opens 6 above; if it fits neither way, it opens on the side with more room, no taller than that room, and scrolls. {{decision:17 Dec 2026}}
 
 :::do
 <div class="ds-menu" style="width:200px"><div class="ds-menu__row"><i class="i" data-i="edit"></i>Edit</div><div class="ds-menu__row ds-menu__row--danger"><i class="i" data-i="delete_forever"></i>Delete</div></div>
@@ -240,7 +256,7 @@ Don't put a destructive action first, or in the default colour.
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | Padding and gaps on the even scale: the menu's padding is 6/0 (was 5/0), an item's 0/16 with 16 after an icon (were 15), a group label's 0/16, the search row's 6/10 and the footer's 10/16/6 (was 10/15/5). The menu opens 6 below its anchor (was 5), as on [Motion and interaction](#/foundations/motion) |
+| 17 Dec 2026 | Padding and gaps on the even scale: the menu's padding is 6/0 (was 5/0), an item's 0/16 with 16 after an icon (were 15), a group label's 0/16, the search row's 6/10 and the footer's 10/16/6 (was 10/15/5). The menu opens 6 below its anchor (was 5), as on [Motion and interaction](#/foundations/motion), and 6 above it when there isn't room below; a new example shows it |
 | 4 Dec 2026 | Full page: every item type and state as an example, group labels, Properties and Accessibility. A disabled checkbox row takes the Checkbox's Disabled state, not 40 %; selected and hover uses the hover fill; selected and disabled has no fill |
 | 4 Dec 2026 | Hover uses the new `surface/menu-hover`, so it shows in light mode too. It applies to every menu row: Dropdown item, Code and name item and Country menu item |
 | 4 Dec 2026 | Dropdown item gets Checkbox and Radio types, a Danger appearance, Hover and Disabled states and an icon before. New Dropdown group label; optional search and Clear footer. The selector row is now the Code and name item |

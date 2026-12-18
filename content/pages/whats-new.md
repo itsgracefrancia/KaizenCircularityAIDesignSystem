@@ -10,6 +10,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **Icon before.** A Lozenge can show a Small (16) icon before its label, in the dot's place and the label colour, such as a warning on a Danger bold lozenge for a live reading out of range. [Lozenge](#/components/lozenge)
 - **A Popup can have a close.** Show close adds a close at the right of the title row, `icon/default`, for a popup that stays open until it's closed, such as one over a live reading. [Popup](#/components/popup)
 - **Menus on the even scale.** A menu's padding is 6/0 (it was 5/0), and its rows have 16 at the sides and 16 after an icon (they were 15); group labels, the search row and the Clear footer follow. The Dropdown menu, Menus and Context selector pages now open menus 6 below their anchor, as decided on 14 Dec. [Dropdown menu](#/components/dropdown-menu) · [Menus](#/patterns/menus)
+- **Menus and pickers open above when there isn't room below.** Menus, lists, calendars, popovers and a table cell's editor open 6 below the control that opens them. When there isn't room below in the visible scroll area and there's more room above, they open 6 above; if they fit neither way, they open on the side with more room, no taller than that room, and scroll. [Motion and interaction](#/foundations/motion) · [Dropdown menu](#/components/dropdown-menu) · [Menus](#/patterns/menus)
 
 ## 16 Dec 2026
 

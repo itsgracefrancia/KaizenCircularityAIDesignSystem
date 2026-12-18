@@ -37,7 +37,7 @@ When the view can change its span, a zoom [Segmented control](#/components/segme
 
 ## Picking a period
 
-The period opens the [Calendar](#/components/calendar), 6 below it, to pick another period of the same span: a week in the week view.
+The period opens the [Calendar](#/components/calendar), 6 below it or 6 above it when there isn't room below, to pick another period of the same span: a week in the week view.
 
 ```example Picking a period {block}
 <div style="display:flex;flex-direction:column;align-items:flex-start;gap:6px">
@@ -107,4 +107,5 @@ Period navigator   hugs its parts, 10 apart (space/control-gap); Default 39 or C
 
 | Date | Change |
 |---|---|
+| 17 Dec 2026 | The Calendar opens 6 above the period when there isn't room below, as menus do |
 | 15 Dec 2026 | New, for the tablet and the desktop: Today, Previous, the period (it opens the Calendar) and Next, at the Default or Compact button height |

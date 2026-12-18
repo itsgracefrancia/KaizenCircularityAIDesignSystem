@@ -66,7 +66,7 @@ Context selector   352 × 39, padding 0/15/0/0, gap 15
 
 | Part | Value |
 |---|---|
-| Menu | As wide as the selector (352), 6 below it, padding 10/0; a [Dropdown menu](#/components/dropdown-menu) surface |
+| Menu | As wide as the selector (352), 6 below it (6 above when there isn't room below), padding 10/0; a [Dropdown menu](#/components/dropdown-menu) surface |
 | Group label | `Label caps`, `text/tertiary` |
 | Row | A code and name item: 38 high, padding 0/16, gap 10; the code in a 56 column (`text/secondary`), the name in `text/primary` |
 | Hover | `background/hover` |
@@ -103,7 +103,7 @@ Context selector   352 × 39, padding 0/15/0/0, gap 15
 
 | Date | Change |
 |---|---|
-| 17 Dec 2026 | Its menu's rows have 16 at the sides (were 15), and the menu opens 6 below the selector (was 5), as every menu does |
+| 17 Dec 2026 | Its menu's rows have 16 at the sides (were 15), and the menu opens 6 below the selector (was 5), or 6 above it when there isn't room below, as every menu does |
 | 4 Dec 2026 | Full page: Default, Open with its menu, without the code, in the app bar; specs, usage and accessibility |
 | 4 Dec 2026 | Its menu's rows hover in `surface/menu-hover` |
 | 3 Dec 2026 | Added to the catalogue |
