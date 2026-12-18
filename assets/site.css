@@ -1131,7 +1131,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-tl-bar--stop { --tl-fill: var(--chart-stop); --tl-text: var(--text-on-bold); }
 .ds-tl-bar.ds-tl-bar--join-end { border-top-right-radius: 0; border-bottom-right-radius: 0; }
 .ds-tl-delay { border-radius: 0 2px 2px 0; color: var(--text-primary); background: repeating-linear-gradient(135deg, var(--chart-delay) 0 1.41px, transparent 1.41px 3.54px), var(--background-card); box-shadow: inset 0 0 0 2px var(--tl-join, var(--chart-now)); }
-.ds-tl-window { position: absolute; z-index: 1; top: calc(var(--bar-top) + 25px); height: 4px; border-radius: 2px; background: var(--chart-planned); }
+.ds-tl-window { position: absolute; z-index: 1; top: calc(var(--bar-top) + 26px); height: 4px; border-radius: 2px; background: var(--chart-planned); }
 .ds-tl-window--now { background: var(--chart-now); }
 .ds-tl-marker { --mk: var(--chart-marker-planned); position: absolute; z-index: 1; bottom: calc(100% - var(--bar-top) + 4px); display: flex; flex-direction: column; align-items: center; gap: 2px; transform: translateX(-50%); font: 400 11px/16px var(--font); color: var(--text-primary); white-space: nowrap; }
 .ds-tl-marker::after { content: ""; width: 10px; height: 8px; background: var(--mk); clip-path: polygon(0 0, 100% 0, 50% 100%); }
