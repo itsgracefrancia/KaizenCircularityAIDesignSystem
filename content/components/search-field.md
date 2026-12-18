@@ -69,6 +69,8 @@ Field       39 high (Default): padding 0/16, gap 10
   Clear     Filled and Focused only: cancel, 19 (16 Compact), icon/default
 ```
 
+The library's field is 280 wide. It's 39 high (31 Compact) on both platforms, and the text follows Body (12/17 on the tablet, 14/18 on the desktop). With its label on, add the Field label and 6: 64 and 56 high on the tablet, 63 and 55 on the desktop.
+
 ## States
 
 | State | Look |
@@ -86,9 +88,9 @@ There's no Invalid or Inactive state.
 |---|---|
 | State | Placeholder (default), Filled, Focused, Disabled |
 | Spacing | Default, Compact |
-| Label, Show Label | Off by default |
+| Label, Show label | Off by default |
 | Value | The placeholder or the typed text |
-| Show Clear | On; shows in Filled and Focused |
+| Show clear | On; shows in Filled and Focused |
 
 # Usage
 
@@ -118,6 +120,7 @@ There's no Invalid or Inactive state.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: 39 high (31 Compact) on both platforms; the text follows Body. Property names in sentence case: Show label, Show clear |
 | 14 Dec 2026 | Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and a 16 icon |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |

@@ -15,7 +15,7 @@
     },
     {
       "slug": "checkbox", "name": "Checkbox", "group": "Forms and input", "status": "draft", "doc": "components/checkbox.md",
-      "variants": "Unchecked, Checked or Indeterminate × State Default / Disabled. Properties: Label, Show Tag, Show Count, Count.",
+      "variants": "Unchecked, Checked or Indeterminate × State Default / Disabled. Properties: Label, Show tag, Show count, Count.",
       "use": "Multi-select options and facet filters (a Tag before the label, a count at the right); Remember me.",
       "thumb": "<span style=\"display:flex;flex-direction:column;gap:10px\"><span class=\"ds-checkbox is-checked\"><span class=\"ds-checkbox__choice\"><span class=\"ds-cb is-on\"><i class=\"i\" data-i=\"check\"></i></span><span class=\"ds-checkbox__label\">Remember me</span></span></span><span class=\"ds-checkbox\"><span class=\"ds-checkbox__choice\"><span class=\"ds-cb\"></span><span class=\"ds-checkbox__label\">Email alerts</span></span></span></span>"
     },
@@ -27,7 +27,7 @@
     },
     {
       "slug": "radio-card", "name": "Radio card", "group": "Forms and input", "status": "draft", "doc": "components/radio-card.md",
-      "variants": "Checked. Properties: Label, Icon, Description, Show Radio.",
+      "variants": "Checked. Properties: Label, Icon, Description, Show radio.",
       "use": "Option rows. The checked card is raised (`background/control-raised`); the others are outlined.",
       "thumb": "<span style=\"display:flex;flex-direction:column;gap:5px\"><span class=\"ds-radio-card is-checked\" style=\"width:206px\"><span class=\"ds-radio is-on\"></span><i class=\"i\" data-i=\"encrypted\"></i><span class=\"ds-radio-card__text\">Authenticator app</span></span><span class=\"ds-radio-card\" style=\"width:206px\"><span class=\"ds-radio\"></span><i class=\"i\" data-i=\"chat_bubble\"></i><span class=\"ds-radio-card__text\">Text message</span></span></span>"
     },

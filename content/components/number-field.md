@@ -110,7 +110,7 @@ Field         39 high (Default) or 31 (Compact); background/input, 1 px border/d
 Message       optional, Body, text/secondary
 ```
 
-The library's Default field is 280 wide; in a form it fills its column.
+The library's Default field is 280 wide; in a form it fills its column. With its label, a Default field is 64 high and a Compact one 56 on the tablet; 63 and 55 on the desktop.
 
 ## States
 
@@ -130,10 +130,10 @@ The library's Default field is 280 wide; in a form it fills its column.
 | State | Placeholder (default), Filled, Focused, Disabled, Invalid, Inactive |
 | Spacing | Default, Compact |
 | Stepper | False (default), True |
-| Label, Show Label, Required | Label shown by default |
-| Value; Show Unit, Unit | Unit shown by default |
-| Show Previous, Previous | Off by default |
-| Show Message, Message | Off by default |
+| Label, Show label, Required | Label shown by default |
+| Value; Show unit, Unit | Unit shown by default |
+| Show previous, Previous | Off by default |
+| Show message, Message | Off by default |
 
 # Usage
 
@@ -165,6 +165,7 @@ The library's Default field is 280 wide; in a form it fills its column.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: the same sizes on both platforms; with its label, 63 high on the desktop (64 on the tablet) and 55 Compact (56). Property names in sentence case: Show label, Show unit, Show previous, Show message |
 | 14 Dec 2026 | Padding 0/16 in the value area and the unit (was 0/15); Compact 0/10 with a 6 gap. The label sits 6 above the field (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 14 Dec 2026 | The previous value is `text/ai`, which meets 4.5:1 in both modes (it was 3.9:1 in dark) |

@@ -81,9 +81,9 @@ The padding, gap, radio and icon are the same on both platforms. The text follow
 |---|---|
 | Checked | True (default), False |
 | Label | The option |
-| Show Icon, Icon | Off by default |
-| Show Description, Description | Off by default |
-| Show Radio | On by default |
+| Show icon, Icon | Off by default |
+| Show description, Description | Off by default |
+| Show radio | On by default |
 
 # Usage
 
@@ -115,7 +115,7 @@ The padding, gap, radio and icon are the same on both platforms. The text follow
 
 | Date | Change |
 |---|---|
-| 18 Dec 2026 | Padding and gap on the even scale: 10/16 and 16 (were 10/15 and 15). Desktop values: the same padding, gap and sizes; a one-line card is 38 high on the desktop (37 on the tablet), 58 with a description (56) |
+| 18 Dec 2026 | Padding and gap on the even scale: 10/16 and 16 (were 10/15 and 15). Desktop values: the same padding, gap and sizes; a one-line card is 38 high on the desktop (37 on the tablet), 58 with a description (56). Property names in sentence case: Show icon, Show description, Show radio |
 | 4 Dec 2026 | The Text message card uses `chat_bubble`: `sms` isn't in the icon set |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Radio Button; Selected is now Checked |

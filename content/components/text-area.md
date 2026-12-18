@@ -72,6 +72,8 @@ Field         69 high, padding 10/16; background/input, 1 px border/default, rad
 Message       optional, Body, text/secondary
 ```
 
+The library's field is 280 wide; in a form it fills its column. The field is 69 high on both platforms; with its label, a text area is 94 high on the tablet and 93 on the desktop.
+
 ## States
 
 The same as the [Text field](#/components/text-field): Placeholder, Filled, Focused (2 px `border/focus`), Disabled, Invalid (2 px `border/invalid` and a red message) and Inactive (no fill, `border/subtle`, `text/disabled`).
@@ -81,9 +83,9 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 | Property | Values |
 |---|---|
 | State | Placeholder (default), Filled, Focused, Disabled, Invalid, Inactive |
-| Label, Show Label, Required | Label shown by default |
+| Label, Show label, Required | Label shown by default |
 | Value | The placeholder or the text |
-| Show Message, Message | Off by default |
+| Show message, Message | Off by default |
 
 # Usage
 
@@ -112,6 +114,7 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: the field is 69 high on both platforms; with its label, 93 high on the desktop (94 on the tablet). Property names in sentence case: Show label, Show message |
 | 14 Dec 2026 | Padding 10/16 (was 10/15); the label sits 6 above the field (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |

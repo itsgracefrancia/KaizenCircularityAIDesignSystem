@@ -76,7 +76,7 @@ A [Text field](#/components/text-field) with an icon after the value.
 
 | Part | Value |
 |---|---|
-| Height | 39; Compact 31 |
+| Height | 39; Compact 31, on both platforms. With its label, 64 (56 Compact) on the tablet and 63 (55) on the desktop |
 | Value | 02:30PM: two-digit hour, no space before AM or PM; `Body` |
 | Placeholder | A sample time, `text/placeholder` |
 | Icon after | `schedule`, Default 19 (Small 16 when Compact), `icon/default` |
@@ -97,7 +97,9 @@ A [Text field](#/components/text-field) with an icon after the value.
 |---|---|
 | State | Placeholder (default), Filled, Focused, Disabled, Invalid |
 | Spacing | Default (default), Compact |
-| Label, Value, Required, Message | From the [Text field](#/components/text-field) it's built on |
+| Label, Show label, Required | As in the [Text field](#/components/text-field) |
+| Value, Placeholder | “09:30AM” and “12:00PM” by default |
+| Show message, Message | Off by default |
 
 # Usage
 
@@ -144,7 +146,7 @@ Don't use another time format.
 
 | Date | Change |
 |---|---|
-| 18 Dec 2026 | The menu opens 6 above the field when there isn't room below, as every menu does |
+| 18 Dec 2026 | The menu opens 6 above the field when there isn't room below, as every menu does. Desktop values: 39 and 31 high on both platforms; with its label, 63 (55 Compact) on the desktop and 64 (56) on the tablet. Its properties are now the Date picker's: Label, Show label, Required, Value, Placeholder, Show message, Message |
 | 14 Dec 2026 | Fields take the shared padding: 0/16, and 0/10 with a 6 gap and a 16 icon when Compact. The menu opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, Compact, Properties and Accessibility |

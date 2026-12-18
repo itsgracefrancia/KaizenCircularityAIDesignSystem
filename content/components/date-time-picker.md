@@ -55,6 +55,7 @@ Both fields turn red, with one message under them that names what's missing.
 | Label | As [Text field](#/components/text-field): `Field label`, with the required mark |
 | Fields | A [Date picker](#/components/date-picker) that fills the row and a [Time picker](#/components/time-picker) 120 wide, 10 apart, without their own labels |
 | Width | 280 by default |
+| Height | Fields 39 high (Compact 31) on both platforms. With the label, 64 (56) on the tablet and 63 (55) on the desktop, plus the message when Invalid |
 | Message | One, under both fields, as in Text field |
 | States | Placeholder, Filled, Disabled, Invalid; Spacing Default or Compact. Each field also has its own states, such as Focused on the one being edited |
 
@@ -112,6 +113,7 @@ Don't label the two halves of one moment separately.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: fields 39 high (31 Compact) on both platforms; with the label, 63 high on the desktop (64 on the tablet) and 55 Compact (56) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | Full page: each state as its own example, Compact, Properties and Accessibility |
 | 4 Dec 2026 | First version |

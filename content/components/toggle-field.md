@@ -43,11 +43,14 @@ Toggle field   fills its column, 1 px border/default, radius 5
   Field        on only: a Number field, Filled
 ```
 
+Off, a toggle field is 39 high on both platforms. On, it grows with its Number field: 120 high on the tablet and 119 on the desktop. The label follows Body (12/17 on the tablet, 14/18 on the desktop).
+
 ## Properties
 
 | Property | Values |
 |---|---|
 | Checked | False (default), True |
+| Label | “Set a custom threshold” by default |
 
 # Usage
 
@@ -72,6 +75,6 @@ Toggle field   fills its column, 1 px border/default, radius 5
 
 | Date | Change |
 |---|---|
-| 18 Dec 2026 | Padding and gap on the even scale: 0/16 off and 10/16 on, gap 16 (were 0/15, 10/15 and 15) |
+| 18 Dec 2026 | Padding and gap on the even scale: 0/16 off and 10/16 on, gap 16 (were 0/15, 10/15 and 15). Desktop values: off 39 high on both platforms; on 119 high on the desktop (120 on the tablet). New Label property for the setting's name |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Switch Input; On is now Checked |

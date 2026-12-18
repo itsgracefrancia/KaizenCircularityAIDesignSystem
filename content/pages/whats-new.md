@@ -7,6 +7,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **Menus and pickers open above when there isn't room below.** Menus, lists, calendars, popovers and a table cell's editor open 6 below the control that opens them. When there isn't room below in the visible scroll area and there's more room above, they open 6 above; if they fit neither way, they open on the side with more room, no taller than that room, and scroll. [Motion and interaction](#/foundations/motion) · [Dropdown menu](#/components/dropdown-menu) · [Menus](#/patterns/menus)
 - **The last 15s and 5s move to the scale.** Component and pattern pages take the spacing scale decided on 14 Dec: 15 → 16, 5 → 6, 9 → 10 (a filter chip's 6/9) and 3 → 4 (a timeline marker above its bars and a window under them). Parts get about 1 px more on each side, settings rows are 51 high (were 49) and the calendar is 2 wider. [Spacing](#/foundations/spacing)
 - **`background/accent-soft` is removed.** Nothing used it after the active Tag moved to `background/input` on 14 Dec. [Colour](#/foundations/colour)
+- **Selection controls and fields for both platforms.** Checkbox, Radio, Radio card, Toggle, Toggle field, Text field, Number field, Search field, Text area, Time picker and Date time picker keep their sizes on the desktop, and their text follows the text styles: a field with its label is 64 high on the tablet and 63 on the desktop. Their properties are named in sentence case (Show label, Show message). [Text field](#/components/text-field)
 
 ## 17 Dec 2026
 

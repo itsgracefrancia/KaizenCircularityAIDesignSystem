@@ -100,9 +100,9 @@ When disabled, the tag shows at 50 % and the count in `text/disabled`.
 |---|---|
 | Checked | False (default), True, Indeterminate |
 | State | Default, Disabled |
-| Label, Show Label | The label text; shown by default |
-| Show Tag | Off by default; edit the nested Tag |
-| Show Count, Count | Off by default |
+| Label, Show label | The label text; shown by default |
+| Show tag | Off by default; edit the nested Tag |
+| Show count, Count | Off by default |
 
 There's no Invalid or Required state.
 
@@ -137,6 +137,6 @@ There's no Invalid or Required state.
 
 | Date | Change |
 |---|---|
-| 18 Dec 2026 | Desktop values: the box, gap and marks are the same on both platforms; the label, count and Tag follow their text styles |
+| 18 Dec 2026 | Desktop values: the box, gap and marks are the same on both platforms; the label, count and Tag follow their text styles. Property names in sentence case: Show label, Show tag, Show count |
 | 4 Dec 2026 | Full page: an example of each state, specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue |
