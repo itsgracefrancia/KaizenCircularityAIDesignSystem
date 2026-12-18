@@ -153,19 +153,19 @@ A filter menu with a long list adds a search field at the top and a Clear footer
 |---|---|
 | Fill and border | `background/panel`, 1 px `border/default`, radius 5 |
 | Elevation | `elevation/floating` |
-| Padding | 5/0 |
+| Padding | 6/0 |
 | Width | 238 for row action menus; the anchor's width for selectors |
-| Position | 5 below its anchor, with no scrim |
-| Search | A Compact Search field, padding 5/10 |
-| Footer | Padding 10/15/5, a 1 px `border/default` rule above, a Subtle Clear button |
+| Position | 6 below its anchor, with no scrim |
+| Search | A Compact Search field, padding 6/10 |
+| Footer | Padding 10/16/6, a 1 px `border/default` rule above, a Subtle Clear button |
 
 ## Item
 
 | Part | Value |
 |---|---|
 | Height | 38 |
-| Padding | 0/15 |
-| Gap | 15 after an icon; 10 after a checkbox or radio |
+| Padding | 0/16 |
+| Gap | 16 after an icon; 10 after a checkbox or radio |
 | Text | `Body`, `text/primary` |
 | Icon before | Default 19, `icon/default` |
 | Hover | `background/hover` |
@@ -174,7 +174,7 @@ A filter menu with a long list adds a search field at the top and a Clear footer
 | Selected and disabled | No fill; text and check `text/disabled` |
 | Danger | Text and icon `text/danger` |
 | Disabled | Text and icon `text/disabled`; a checkbox takes its Disabled state and a radio is at 40 % |
-| Group label | `Label caps`, `text/tertiary`, padding 0/15 |
+| Group label | `Label caps`, `text/tertiary`, padding 0/16 |
 
 ## Properties
 
@@ -240,6 +240,7 @@ Don't put a destructive action first, or in the default colour.
 
 | Date | Change |
 |---|---|
+| 17 Dec 2026 | Padding and gaps on the even scale: the menu's padding is 6/0 (was 5/0), an item's 0/16 with 16 after an icon (were 15), a group label's 0/16, the search row's 6/10 and the footer's 10/16/6 (was 10/15/5). The menu opens 6 below its anchor (was 5), as on [Motion and interaction](#/foundations/motion) |
 | 4 Dec 2026 | Full page: every item type and state as an example, group labels, Properties and Accessibility. A disabled checkbox row takes the Checkbox's Disabled state, not 40 %; selected and hover uses the hover fill; selected and disabled has no fill |
 | 4 Dec 2026 | Hover uses the new `surface/menu-hover`, so it shows in light mode too. It applies to every menu row: Dropdown item, Code and name item and Country menu item |
 | 4 Dec 2026 | Dropdown item gets Checkbox and Radio types, a Danger appearance, Hover and Disabled states and an icon before. New Dropdown group label; optional search and Clear footer. The selector row is now the Code and name item |

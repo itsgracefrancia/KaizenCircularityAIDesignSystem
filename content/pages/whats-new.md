@@ -9,6 +9,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **An unplanned stop is red.** In a day grid every outage type takes a chart category, but an unplanned stop takes `chart/stop`, the red a timeline uses for a stop. [Timeline](#/components/timeline)
 - **Icon before.** A Lozenge can show a Small (16) icon before its label, in the dot's place and the label colour, such as a warning on a Danger bold lozenge for a live reading out of range. [Lozenge](#/components/lozenge)
 - **A Popup can have a close.** Show close adds a close at the right of the title row, `icon/default`, for a popup that stays open until it's closed, such as one over a live reading. [Popup](#/components/popup)
+- **Menus on the even scale.** A menu's padding is 6/0 (it was 5/0), and its rows have 16 at the sides and 16 after an icon (they were 15); group labels, the search row and the Clear footer follow. The Dropdown menu, Menus and Context selector pages now open menus 6 below their anchor, as decided on 14 Dec. [Dropdown menu](#/components/dropdown-menu) · [Menus](#/patterns/menus)
 
 ## 16 Dec 2026
 

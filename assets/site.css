@@ -559,9 +559,9 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-setting__desc { color: var(--text-secondary); }
 
 /* Menus */
-.ds-menu { padding: 5px 0; background: var(--background-panel); border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-floating); font: 400 12px/1 var(--font); align-self: flex-start; }
-.ds-menu__group { padding: 8px 15px 6px; font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-tertiary); }
-.ds-menu__row { height: 38px; display: flex; align-items: center; gap: 15px; padding: 0 15px; color: var(--text-primary); }
+.ds-menu { padding: 6px 0; background: var(--background-panel); border: 1px solid var(--border-default); border-radius: 5px; box-shadow: var(--elev-floating); font: 400 12px/1 var(--font); align-self: flex-start; }
+.ds-menu__group { padding: 8px 16px 6px; font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-tertiary); }
+.ds-menu__row { height: 38px; display: flex; align-items: center; gap: 16px; padding: 0 16px; color: var(--text-primary); }
 .ds-menu__row svg.i { font-size: 19px; color: var(--icon-default); }
 .ds-menu__row.is-selected { background: var(--background-menu-selected); font-weight: 600; }
 .ds-menu__check { margin-left: auto; color: var(--background-accent) !important; }
@@ -581,11 +581,11 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-menu__row.is-disabled, .ds-menu__row.is-disabled svg.i { color: var(--text-disabled); }
 .ds-menu__row--danger, .ds-menu__row--danger svg.i { color: var(--text-danger); }
 .ds-menu__row--control { gap: 10px; }
-.ds-menu__search { padding: 5px 10px; }
+.ds-menu__search { padding: 6px 10px; }
 .ds-menu__search .ds-input { height: 31px; }
-.ds-menu__foot { display: flex; padding: 10px 15px 5px; border-top: 1px solid var(--border-default); }
+.ds-menu__foot { display: flex; padding: 10px 16px 6px; border-top: 1px solid var(--border-default); }
 .ds-menu--scroll { max-height: 236px; overflow-y: auto; }
-.ds-menu .ds-menu__group { padding: 0 15px; line-height: 14px; }
+.ds-menu .ds-menu__group { padding: 0 16px; line-height: 14px; }
 .ds-cb, .ds-radio { flex: none; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border-control); background: var(--background-control); }
 .ds-cb { width: 19px; height: 19px; border-radius: 5px; }
 .ds-radio { width: 16px; height: 16px; border-radius: 50%; }
