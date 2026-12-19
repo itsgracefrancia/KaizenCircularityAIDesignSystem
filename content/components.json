@@ -267,7 +267,7 @@
     },
     {
       "slug": "context-selector", "name": "Context selector", "group": "Navigation", "status": "draft", "doc": "components/context-selector.md",
-      "variants": "State Default / Open. Properties: Code, Show Code, Name.",
+      "variants": "State Default / Open. Properties: Code, Show code, Name.",
       "use": "Switches the location or unit a whole page is about, in the app bar.",
       "thumb": "<span class=\"ds-context\" style=\"width:206px\"><span class=\"ds-context__code\">WH-01</span><span class=\"ds-context__name\">North</span><i class=\"i\" data-i=\"expand_more\"></i></span>"
     },

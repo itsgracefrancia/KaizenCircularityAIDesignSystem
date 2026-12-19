@@ -163,10 +163,10 @@ The same as the [Select](#/components/select): Placeholder, Filled, Focused, Dis
 |---|---|
 | State | Placeholder (default), Filled, Focused, Disabled, Invalid, Inactive |
 | Spacing | Default, Compact |
-| Preset, Show Preset | The preset's name; shown by default |
-| Start Date, End Date | MM/DD/YY |
-| Label, Show Label, Required | Label shown by default |
-| Show Message, Message | Off by default |
+| Preset, Show preset | The preset's name; shown by default |
+| Start date, End date | MM/DD/YY |
+| Label, Show label, Required | Label shown by default |
+| Show message, Message | Off by default |
 
 # Usage
 
@@ -197,6 +197,7 @@ The same as the [Select](#/components/select): Placeholder, Filled, Focused, Dis
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Property names in sentence case: Show preset, Start date, End date, Show label, Show message |
 | 18 Dec 2026 | The preset menu and the range calendar open 6 below the field, or 6 above it when there isn't room below, as menus do |
 | 14 Dec 2026 | Padding 0/16 (was 0/15); Compact 0/10, with a 6 gap and 16 icons. The menu opens 6 below (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |

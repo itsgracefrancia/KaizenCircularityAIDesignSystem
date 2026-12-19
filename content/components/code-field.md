@@ -80,8 +80,8 @@ Message       optional, Body, text/secondary
 |---|---|
 | Digits | 4 (default), 6 |
 | State | Default, Invalid (every box and the message) |
-| Label, Show Label, Required | "Code", shown |
-| Show Message, Message | Off by default |
+| Label, Show label, Required | "Code", shown |
+| Show message, Message | Off by default |
 | Code digit: Digit, State, Error | Set on each nested box: Empty, Filled or Focused; Error True or False |
 
 # Usage
@@ -113,6 +113,7 @@ Message       optional, Body, text/secondary
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Property names in sentence case: Show label, Show message |
 | 18 Dec 2026 | Gap on the even scale: the digits are 6 apart (were 5) |
 | 14 Dec 2026 | Digits take Key value, Medium on both platforms (they were Bold) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |

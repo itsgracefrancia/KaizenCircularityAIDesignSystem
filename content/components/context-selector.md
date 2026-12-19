@@ -55,6 +55,8 @@ Context selector   352 × 39, padding 0/16/0/0, gap 16
   Chevron          expand_more, 19
 ```
 
+The selector is 352 × 39 on both platforms. The code and the name are `Heading` on both: 16/23 on the tablet and 16/20 on the desktop.
+
 ## States
 
 | State | Look |
@@ -77,7 +79,7 @@ Context selector   352 × 39, padding 0/16/0/0, gap 16
 | Property | Values |
 |---|---|
 | State | Default, Open |
-| Code, Show Code | Shown by default |
+| Code, Show code | Shown by default |
 | Name | The location or unit |
 
 # Usage
@@ -103,6 +105,7 @@ Context selector   352 × 39, padding 0/16/0/0, gap 16
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: 352 × 39 on both platforms, the code and name in `Heading` (16/20 on the desktop). Show code in sentence case |
 | 18 Dec 2026 | The menu opens 6 above the selector when there isn't room below, as every menu does. Padding and gap on the even scale: the selector's padding is 0/16/0/0 with a 16 gap, the code box's 0/16 (were 15) |
 | 17 Dec 2026 | Its menu's rows have 16 at the sides (were 15), and the menu opens 6 below the selector (was 5), as every menu does |
 | 4 Dec 2026 | Full page: Default, Open with its menu, without the code, in the app bar; specs, usage and accessibility |

@@ -207,6 +207,8 @@ An item is 38 high on both platforms; the text follows its styles (`Body` is 12/
 | | Label | "Edit" by default |
 | | Show icon | Off by default; swap the nested icon |
 | Dropdown group label | Label | "Actions" by default |
+| Code and name item | State | Default (default), Hover, Selected |
+| | Code, Name | "WH-01" and "Warehouse 01, North" by default; an empty Code keeps its column |
 
 # Usage
 
@@ -258,6 +260,7 @@ Don't put a destructive action first, or in the default colour.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | The Code and name item's properties are listed: State, Code and Name |
 | 18 Dec 2026 | Desktop values: items are 38 high on both platforms; the text follows its styles. The icon is swapped on the nested icon; Show icon is its only property |
 | 18 Dec 2026 | The menu opens 6 above its anchor when there isn't room below; a new example, Opens above, shows it |
 | 17 Dec 2026 | Padding and gaps on the even scale: the menu's padding is 6/0 (was 5/0), an item's 0/16 with 16 after an icon (were 15), a group label's 0/16, the search row's 6/10 and the footer's 10/16/6 (was 10/15/5). The menu opens 6 below its anchor (was 5), as on [Motion and interaction](#/foundations/motion) |
