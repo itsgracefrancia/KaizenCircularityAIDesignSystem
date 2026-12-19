@@ -128,6 +128,8 @@ Calendar        background/panel, 1 px border/default, radius 5, elevation/float
                 the range (Body strong), its length (text/secondary), Cancel and Apply
 ```
 
+The sizes are the same on both platforms; the text follows its styles (`Body` is 12/17 on the tablet and 14/18 on the desktop).
+
 ## Day states
 
 | State | Look |
@@ -155,9 +157,14 @@ Every month is 91 × 39 with radius 5.
 
 ## Properties
 
-| Property | Values |
-|---|---|
-| Select | Day (default), Week, Month: what the one-month calendar picks |
+| Part | Property | Values |
+|---|---|---|
+| Calendar | Select | Day (default), Week, Month: what the one-month calendar picks |
+| Two-month calendar | Range, Length | The range and its length in the footer: “11/09/26 → 12/01/26” and “· 23 days” |
+| Calendar day | State | Default (default), Today, Selected, In range, Range start, Range end, Disabled, Empty |
+| | Label | The day of the month |
+| Calendar month | State | Default (default), Current, Selected, Disabled |
+| | Label | The month: “Jan” |
 
 # Usage
 
@@ -187,6 +194,7 @@ The Calendar picks a week or a month as well as a day. The Date picker opens it,
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: the same sizes on both platforms; the text follows its styles. The parts are listed under Properties: Calendar, Two-month calendar, Calendar day and Calendar month |
 | 18 Dec 2026 | Padding on the even scale: 16 (was 15) on one month, two months and the footer, so one month and Month are 307 wide (were 305), Week 338 (was 336) and two months 610 (was 608) |
 | 4 Dec 2026 | Week and Month: the Select property picks a day, a week (Monday first, ISO week numbers) or a month (a year of 12) |
 | 4 Dec 2026 | Full page: one month, two months, the day states and disabled days; specs, usage and accessibility. The month's title is now heading/h3 (13) |

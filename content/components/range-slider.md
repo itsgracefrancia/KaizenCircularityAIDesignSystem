@@ -67,6 +67,8 @@ Range slider   280 wide in the library; V, gap 6
 
 The track is drawn like the [Progress bar](#/components/progress-bar), and the thumbs like the [Toggle](#/components/toggle)'s knob.
 
+The control is 39 high on both platforms. With its label, a range slider is 64 high on the tablet and 63 on the desktop; the text follows its styles.
+
 ## Properties
 
 | Property | Values |
@@ -98,6 +100,7 @@ The track is drawn like the [Progress bar](#/components/progress-bar), and the t
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: the control is 39 high on both platforms; with its label, 63 high on the desktop (64 on the tablet) |
 | 18 Dec 2026 | Gap on the even scale: 6 (was 5) |
 | 14 Dec 2026 | Text styles take the merged names; the field label is in sentence case, as typed (it was upper case) |
 | 4 Dec 2026 | First version: one or two thumbs, Default and Disabled |

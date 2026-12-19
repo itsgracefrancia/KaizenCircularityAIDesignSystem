@@ -58,7 +58,7 @@ A chip opens its options in a [Dropdown menu](#/components/dropdown-menu): Check
 
 | Part | Value |
 |---|---|
-| Size | 33 high; hugs its content |
+| Size | 33 high on both platforms; hugs its content, so it's a little wider on the desktop, where the text is larger |
 | Padding | 6/10; gap 6 |
 | Radius | 5 |
 | Idle | `background/input`, 1 px `border/default`; label `Body`, `text/secondary`; `expand_more` (Small 16, `icon/default`) |
@@ -97,6 +97,7 @@ A chip opens its options in a [Dropdown menu](#/components/dropdown-menu): Check
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: 33 high on both platforms; the text follows its styles |
 | 18 Dec 2026 | Padding and gap on the even scale: 6/10 and 6 (were 6/9 and 5) |
 | 14 Dec 2026 | Icons are Small 16 (they were Default 19), like every icon inside a lozenge or chip |
 | 4 Dec 2026 | First version: Idle and Active. On an active chip, `close_small` is `icon/default` |

@@ -129,7 +129,7 @@
     },
     {
       "slug": "calendar", "name": "Calendar", "group": "Forms and input", "status": "draft", "doc": "components/calendar.md",
-      "variants": "Two calendars: one month (Select Day, Week or Month; no footer) and two months for a range (with a footer). Their day: Default, Today, In Range, Range Start, Range End, Selected, Disabled, Empty; 39 × 39.",
+      "variants": "Two calendars: one month (Select Day, Week or Month; no footer) and two months for a range (with a footer). Their day: Default, Today, In range, Range start, Range end, Selected, Disabled, Empty; 39 × 39.",
       "use": "The calendars the Date picker and the Date range picker open: a date, a week or a month, or a range.",
       "thumb": "<div class=\"ds-calendar\" style=\"zoom:.62\"><div class=\"ds-calendar__head\"><i class=\"i\" data-i=\"chevron_left\"></i><span>December 2026</span><i class=\"i\" data-i=\"chevron_right\"></i></div><div class=\"ds-calendar__grid\"><span class=\"ds-calendar__wd\">Su</span><span class=\"ds-calendar__wd\">Mo</span><span class=\"ds-calendar__wd\">Tu</span><span class=\"ds-calendar__wd\">We</span><span class=\"ds-calendar__wd\">Th</span><span class=\"ds-calendar__wd\">Fr</span><span class=\"ds-calendar__wd\">Sa</span><span class=\"ds-calendar__day\">13</span><span class=\"ds-calendar__day\">14</span><span class=\"ds-calendar__day\">15</span><span class=\"ds-calendar__day\">16</span><span class=\"ds-calendar__day\">17</span><span class=\"ds-calendar__day is-selected\">18</span><span class=\"ds-calendar__day\">19</span></div></div>"
     },
@@ -141,7 +141,7 @@
     },
     {
       "slug": "dropdown-menu", "name": "Dropdown menu", "group": "Forms and input", "status": "draft", "doc": "components/dropdown-menu.md",
-      "variants": "Dropdown menu, Dropdown item and Dropdown group label. Item: Type Default / Checkbox / Radio × State Default / Hover / Disabled × Selected; Appearance Default / Danger. Properties: Label, Show icon, Icon. Menu: Show search, Show group label, Show footer. Selector menus keep the Code and name item (Code, Name; Default, Hover, Selected).",
+      "variants": "Dropdown menu, Dropdown item and Dropdown group label. Item: Type Default / Checkbox / Radio × State Default / Hover / Disabled × Selected; Appearance Default / Danger. Properties: Label, Show icon. Menu: Show search, Show group label, Show footer. Selector menus keep the Code and name item (Code, Name; Default, Hover, Selected).",
       "use": "A floating list of actions or options under its trigger: row action menus, filter menus and selectors.",
       "thumb": "<span class=\"ds-menu\" style=\"display:inline-block;width:150px\"><span class=\"ds-menu__row\" style=\"height:30px\">Edit</span><span class=\"ds-menu__row ds-menu__row--danger\" style=\"height:30px\">Delete</span></span>"
     },
@@ -255,7 +255,7 @@
     },
     {
       "slug": "menu-item", "name": "Menu item", "group": "Navigation", "status": "draft", "doc": "components/menu-item.md",
-      "variants": "Selected × Spacing (Default: 39 with an icon, 43 with a Text Icon; Compact 31). Properties: Icon, Label, Text Icon.",
+      "variants": "Selected × Spacing (Default: 39 with an icon, 43 with a text icon, 40 on the desktop; Compact 31). Properties: Show icon, Show text icon, Text icon, Label.",
       "use": "Items in the drawer and side navs. Selected: `background/selected`, `Body strong`, `text/selected`.",
       "thumb": "<span style=\"width:190px;display:flex;flex-direction:column;gap:0px\"><span class=\"ds-nav-item is-selected\"><i class=\"i\" data-i=\"house\"></i>Home</span><span class=\"ds-nav-item\"><i class=\"i\" data-i=\"settings\"></i>Settings</span></span>"
     },

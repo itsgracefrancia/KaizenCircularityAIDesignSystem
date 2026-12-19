@@ -191,6 +191,8 @@ When there isn't room below its anchor and there's more room above, the menu ope
 | Disabled | Text and icon `text/disabled`; a checkbox takes its Disabled state and a radio is at 40 % |
 | Group label | `Label caps`, `text/tertiary`, padding 0/16 |
 
+An item is 38 high on both platforms; the text follows its styles (`Body` is 12/17 on the tablet and 14/18 on the desktop).
+
 ## Properties
 
 | Part | Property | Values |
@@ -203,7 +205,7 @@ When there isn't room below its anchor and there's more room above, the menu ope
 | | State | Default (default), Hover, Disabled |
 | | Selected | False (default), True |
 | | Label | "Edit" by default |
-| | Show icon, Icon | Off by default |
+| | Show icon | Off by default; swap the nested icon |
 | Dropdown group label | Label | "Actions" by default |
 
 # Usage
@@ -256,6 +258,7 @@ Don't put a destructive action first, or in the default colour.
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: items are 38 high on both platforms; the text follows its styles. The icon is swapped on the nested icon; Show icon is its only property |
 | 18 Dec 2026 | The menu opens 6 above its anchor when there isn't room below; a new example, Opens above, shows it |
 | 17 Dec 2026 | Padding and gaps on the even scale: the menu's padding is 6/0 (was 5/0), an item's 0/16 with 16 after an icon (were 15), a group label's 0/16, the search row's 6/10 and the footer's 10/16/6 (was 10/15/5). The menu opens 6 below its anchor (was 5), as on [Motion and interaction](#/foundations/motion) |
 | 4 Dec 2026 | Full page: every item type and state as an example, group labels, Properties and Accessibility. A disabled checkbox row takes the Checkbox's Disabled state, not 40 %; selected and hover uses the hover fill; selected and disabled has no fill |

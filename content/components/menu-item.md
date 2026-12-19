@@ -58,7 +58,7 @@ Groups of items under overline labels, 10 apart. Sign out is in destructive text
 
 ```tree
 Menu item    238 wide (fills the drawer column), padding 10, gap 10, radius 5
-             39 high with an icon, 43 with a text icon; Compact 31 (padding 6/10)
+             39 high with an icon, 43 with a text icon (40 on the desktop); Compact 31 (padding 6/10)
   Icon       19 (16 Compact), or
   Text icon  Heading (Body strong Compact); text/secondary, text/information when selected
   Label      Body, text/primary
@@ -77,8 +77,8 @@ Menu item    238 wide (fills the drawer column), padding 10, gap 10, radius 5
 |---|---|
 | Selected | True (default), False |
 | Spacing | Default, Compact |
-| Show Icon, Icon | Shown by default |
-| Show Text Icon, Text Icon | Off by default; turn the icon off when you use it |
+| Show icon | Shown by default; swap the nested icon |
+| Show text icon, Text icon | Off by default; turn the icon off when you use it |
 | Label | The page's name |
 
 # Usage
@@ -105,5 +105,6 @@ Menu item    238 wide (fills the drawer column), padding 10, gap 10, radius 5
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Desktop values: 39 high with an icon and Compact 31 on both platforms; with a text icon, 40 on the desktop (43 on the tablet). Property names in sentence case; the icon is swapped on the nested icon, not through a property |
 | 4 Dec 2026 | Full page: an example of each state and size, the text icon and the drawer; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Navigation Button; Size is now Spacing |
