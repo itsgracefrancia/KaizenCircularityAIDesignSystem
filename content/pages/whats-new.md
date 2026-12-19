@@ -7,6 +7,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **Chip, Logo and Panel for both platforms.** They keep their sizes on the desktop, and their text follows the text styles: the Chip's title is `Heading` (16/20 on the desktop) and the Panel's title is `Panel title` (20/24). The Chip gains a Title property. [Chip](#/components/chip)
 - **Clock and Avatar for both platforms.** The Clock hugs its text, so a longer date such as Wed Jan 13 fits, and gains a Date property. The Avatar is a light tile with a border and dark initials, 15.7:1 in light mode (the white initials were 2.2:1), and gains an Initials property. [Avatar](#/components/avatar)
 - **A new text style, Initials small.** SemiBold 10/14 on both platforms, for the Row avatar's initials: at the desktop's smallest size, 12, two wide letters such as MW fill its 20 × 20 tile. [Typography](#/foundations/typography)
+- **Section message and Empty state properties.** The Section message gains Title and Message properties, and its label comes with the appearance. The Empty state gains Show actions, which hides both buttons and the space they take. [Section message](#/components/section-message)
 
 ## 18 Dec 2026
 

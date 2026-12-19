@@ -63,8 +63,10 @@ Section message  padding 10/16, gap 6, radius 5
 | Property | Values |
 |---|---|
 | Appearance | Warning (default), Error, Success, Information |
-| Label | Each appearance has its own: System recommendation, Error, Success, Information |
+| Label | Comes with the appearance: System recommendation, Error, Success, Information. Edit the text to change it |
+| Title | The heading; [Title] by default |
 | Show title | True (default), False |
+| Message | The text; [Message about what changed and what to do next.] by default |
 | Show close | True (default), False |
 
 # Usage
@@ -90,6 +92,7 @@ Section message  padding 10/16, gap 6, radius 5
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | Title and Message properties. The label comes with the appearance: edit its text to change it |
 | 18 Dec 2026 | Padding and gap on the even scale: 10/16 and 6 (were 10/15 and 5) |
 | 14 Dec 2026 | Colours follow the merged colour set: every tint is 15 %; the Warning and Error labels meet 4.5:1 |
 | 4 Dec 2026 | Full page: without a title, without the close, anatomy, colours, Properties and Accessibility. The close is the Small `close` icon, as in the library (it was `close_small`) |

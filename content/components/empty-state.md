@@ -59,6 +59,7 @@ Only the title is required.
 | Description, Show description | Shown by default |
 | Image, Show image | `description` by default; shown |
 | Show primary action, Show default action | Shown by default |
+| Show actions | Shown by default. Off hides both buttons and the space they take |
 
 # Usage
 
@@ -106,6 +107,7 @@ Don't show a bare “No data”.
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | A Show actions property: off hides both buttons and the space they take |
 | 18 Dec 2026 | Gaps on the even scale: 16 between image, text and actions (was 15), 6 between title and description (was 5) |
 | 4 Dec 2026 | Full page: title only, Properties and Accessibility |
 | 4 Dec 2026 | First version |

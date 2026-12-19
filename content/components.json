@@ -225,7 +225,7 @@
     },
     {
       "slug": "section-message", "name": "Section message", "group": "Messaging", "status": "draft", "doc": "components/section-message.md",
-      "variants": "Appearance Information / Warning / Error / Success. Properties: Show Title, Show Close.",
+      "variants": "Appearance Warning / Error / Success / Information. Properties: Title, Show title, Message, Show close.",
       "use": "A message in context, inside a panel, form or dialog. It isn't a modal.",
       "thumb": "<span class=\"ds-section-message\" style=\"width:200px\"><span class=\"ds-section-message__label\">Information</span><span class=\"ds-section-message__title\">[Title]</span></span>"
     },
@@ -237,7 +237,7 @@
     },
     {
       "slug": "empty-state", "name": "Empty state", "group": "Messaging", "status": "draft", "doc": "components/empty-state.md",
-      "variants": "Width Wide (464) / Narrow (304). Title; optional description, Primary and Default actions and an image.",
+      "variants": "Width Wide (464) / Narrow (304). Title; optional description, image, and Primary and Default actions (Show actions hides both).",
       "use": "What a page, table, list or panel shows when it has nothing to show.",
       "thumb": "<div class=\"ds-empty ds-empty--narrow\" style=\"zoom:.65;padding:0\"><i class=\"i\" data-i=\"description\"></i><div class=\"ds-empty__text\"><div class=\"ds-empty__title\">No tasks yet</div><div class=\"ds-empty__desc\">Tasks you create show here.</div></div></div>"
     },
