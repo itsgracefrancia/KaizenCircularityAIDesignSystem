@@ -124,9 +124,10 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 | State | Placeholder (default), Filled, Focused, Disabled, Invalid, Inactive |
 | Spacing | Default, Compact |
 | Country (on the nested prefix) | United States (default), Canada, Mexico, United Kingdom |
-| Label, Show Label, Required | "Phone number", shown |
-| Show Icon after, Icon after | Off by default |
-| Show Message, Message | Off by default |
+| Label, Show label, Required | "Phone number", shown |
+| Value | The number, or the placeholder |
+| Icon after | Off by default; `visibility` by default |
+| Show message, Message | Off by default |
 
 # Usage
 
@@ -155,6 +156,7 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 
 | Date | Change |
 |---|---|
+| 18 Dec 2026 | Property names in sentence case; a Value property, and Icon after is on or off, as on the Text field |
 | 18 Dec 2026 | The country menu opens 6 above the field when there isn't room below, as every menu does |
 | 17 Dec 2026 | The country menu's rows have 16 at the sides (were 15), as every menu row has |
 | 14 Dec 2026 | Padding 0/16/0/0 and gap 16 (were 15); Compact 0/10/0/0 and gap 10, with 16 icons. The menu opens 6 below (was 5) |

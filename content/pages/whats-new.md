@@ -10,6 +10,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **Selection controls and fields for both platforms.** Checkbox, Radio, Radio card, Toggle, Toggle field, Text field, Number field, Search field, Text area, Time picker and Date time picker keep their sizes on the desktop, and their text follows the text styles: a field with its label is 64 high on the tablet and 63 on the desktop. Their properties are named in sentence case (Show label, Show message). [Text field](#/components/text-field)
 - **Menus, calendars and pagination for both platforms.** Calendar, Dropdown menu, Filter chip, Menu item, Pagination and Range slider keep their sizes on the desktop, and their text follows the text styles: a menu item with a text icon is 43 high on the tablet and 40 on the desktop. [Calendar](#/components/calendar)
 - **Context selector for both platforms.** It's 352 × 39 on both, with its code and name in `Heading`. The Code and name item, Date range picker and Code field list their properties in sentence case. [Context selector](#/components/context-selector)
+- **Phone field properties.** Its properties are in sentence case, with a Value, and Icon after is on or off, as on the Text field. [Phone field](#/components/phone-field)
 
 ## 17 Dec 2026
 
