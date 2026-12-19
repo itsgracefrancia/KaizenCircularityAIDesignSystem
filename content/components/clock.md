@@ -22,16 +22,19 @@ At the right, before Notifications and the avatar.
 ## Anatomy
 
 ```tree
-Clock    86 × 39, padding 0/16; background/panel, 1 px border/default, radius 5
+Clock    39 high, padding 0/16, as wide as its text; background/panel, 1 px border/default, radius 5
          The fill is the app bar's, so in the bar it reads as an outline
   Date   Body, text/secondary
   Time   Body, text/primary
 ```
 
+The clock is 39 high on both platforms and as wide as its longer line, so its width follows the date. Its text is `Body`: 12/17 on the tablet and 14/18 on the desktop.
+
 ## Properties
 
 | Property | Values |
 |---|---|
+| Date | The current date, such as Fri Dec 4 |
 | Time | The current time, such as 11:05 AM |
 
 # Usage
@@ -55,6 +58,7 @@ Clock    86 × 39, padding 0/16; background/panel, 1 px border/default, radius 5
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | Desktop values. It hugs its text on both platforms (it was 86 wide, too narrow for a date such as Wed Jan 13). A Date property |
 | 18 Dec 2026 | Padding on the even scale: 0/16 (was 0/15) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue |

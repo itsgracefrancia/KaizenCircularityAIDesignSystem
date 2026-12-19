@@ -422,6 +422,21 @@
       "sample": "AB"
     },
     {
+      "name": "Initials small",
+      "tablet": {
+        "weight": "SemiBold",
+        "size": 10,
+        "lineHeight": 14
+      },
+      "desktop": {
+        "weight": "SemiBold",
+        "size": 10,
+        "lineHeight": 14
+      },
+      "use": "Initials in the Row avatar, 20 × 20",
+      "sample": "AB"
+    },
+    {
       "name": "TV label",
       "tablet": {
         "weight": "SemiBold",

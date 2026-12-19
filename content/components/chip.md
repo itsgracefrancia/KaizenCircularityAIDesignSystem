@@ -27,11 +27,14 @@ Chip     39 high, padding 0/16; hugs its text
   Title  Heading, text/primary
 ```
 
+The chip is 39 high on both platforms. Its title is `Heading`: 16/23 on the tablet and 16/20 on the desktop.
+
 ## Properties
 
 | Property | Values |
 |---|---|
 | Variant | Default |
+| Title | The page's name; "Settings" by default |
 
 # Usage
 
@@ -53,6 +56,7 @@ Chip     39 high, padding 0/16; hugs its text
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | Desktop values: 39 high on both platforms, the title in `Heading` (16/20 on the desktop). A Title property |
 | 18 Dec 2026 | Padding on the even scale: 0/16 (was 0/15) |
 | 4 Dec 2026 | Full page: examples, specs, usage and accessibility |
 | 3 Dec 2026 | Added to the catalogue |

@@ -43,7 +43,7 @@ The mark at 39 and the wordmark without AI, 16 apart.
 | Wordmark | 219 × 24 | `logo/text` |
 | Wordmark without AI | 194 × 24 | `logo/text` |
 
-`logo/text` is near-black in light mode and white in dark mode; the other logo colours stay the same in both.
+`logo/text` is near-black in light mode and white in dark mode; the other logo colours stay the same in both. The sizes are the same on both platforms.
 
 ## Properties
 
@@ -74,6 +74,7 @@ The mark at 39 and the wordmark without AI, 16 apart.
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | Desktop values: the same sizes on both platforms |
 | 18 Dec 2026 | Gap on the even scale: the mark and the wordmark are 16 apart (were 15) |
 | 4 Dec 2026 | Full page: the mark, the wordmark with and without AI, the drawer lockup; specs, usage and accessibility. The artwork is in `assets/logo.svg` |
 | 3 Dec 2026 | Logo Mark and Wordmark are one component on this site, Logo |

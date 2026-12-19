@@ -61,7 +61,7 @@
           "name": "background/chip",
           "light": "#f4f4f5",
           "dark": "#3c3c3c",
-          "use": "Tags; the unit box at the end of a field; the app-bar Chip; a Progress tracker inside a dialog"
+          "use": "Tags; the unit box at the end of a field; the app-bar Chip; avatars; a Progress tracker inside a dialog"
         },
         {
           "name": "background/input-disabled",
@@ -157,7 +157,7 @@
           "name": "background/avatar",
           "light": "#6ab7d6",
           "dark": "#5aa9c9",
-          "use": "Avatar with initials"
+          "use": "Kept for existing designs; the Avatar uses background/chip since 19 Dec 2026"
         },
         {
           "name": "background/avatar-overlay",
@@ -300,7 +300,7 @@
           "name": "text/on-bold",
           "light": "#ffffff",
           "dark": "#ffffff",
-          "use": "On Primary and Danger buttons, bold Badges, avatars, toggle knobs; names on a timeline's Stop bar and on chart colours where white reads"
+          "use": "On Primary and Danger buttons, bold Badges, toggle knobs; names on a timeline's Stop bar and on chart colours where white reads"
         },
         {
           "name": "text/on-chart",
@@ -395,7 +395,7 @@
           "name": "icon/on-bold",
           "light": "→ text/on-bold",
           "dark": "→ text/on-bold",
-          "use": "Icons on bold fills (Primary, Danger, bold lozenges)"
+          "use": "Icons on bold fills (Primary, Danger, bold lozenges) and on the Edit wash of an avatar"
         },
         {
           "name": "icon/success",

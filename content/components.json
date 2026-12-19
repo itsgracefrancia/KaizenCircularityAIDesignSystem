@@ -171,7 +171,7 @@
     },
     {
       "slug": "avatar", "name": "Avatar", "group": "Images and icons", "status": "draft", "doc": "components/avatar.md",
-      "variants": "Default 39 · Edit 34 (a wash and an edit icon) · Row 20.",
+      "variants": "Default 39 · Edit 34 (a wash and an edit icon) · Row 20. Property: Initials.",
       "use": "The app-bar avatar, the profile picture and the avatar in table rows.",
       "thumb": "<span class=\"ds-avatar ds-avatar--default\">FL</span><span class=\"ds-avatar ds-avatar--edit\">FL<i class=\"i\" data-i=\"edit\"></i></span><span class=\"ds-avatar\">AN</span>"
     },
@@ -261,7 +261,7 @@
     },
     {
       "slug": "chip", "name": "Chip", "group": "Navigation", "status": "draft", "doc": "components/chip.md",
-      "variants": "Default.",
+      "variants": "Default. Property: Title.",
       "use": "The page title in the app bar.",
       "thumb": "<span class=\"chip\" style=\"font-size:16px\">Settings</span>"
     },
@@ -357,7 +357,7 @@
     },
     {
       "slug": "clock", "name": "Clock", "group": "Text and data display", "status": "draft", "doc": "components/clock.md",
-      "variants": "",
+      "variants": "Properties: Date, Time.",
       "use": "The clock in the app bar: two lines, outline only.",
       "thumb": "<time class=\"ds-clock\" datetime=\"2026-12-04T11:05\"><span class=\"ds-clock__date\">Fri Dec 4</span><span>11:05 AM</span></time>"
     },

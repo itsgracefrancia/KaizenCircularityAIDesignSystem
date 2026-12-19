@@ -499,7 +499,7 @@ body.no-symbols .font-warning { display: flex; }
 .ds-cell--num { justify-content: flex-end; }
 .ds-cell .sub { color: var(--text-secondary); }
 .ds-cell svg.i { font-size: 19px; color: var(--icon-default); }
-.ds-avatar { width: 20px; height: 20px; border-radius: 5px; background: var(--background-avatar); color: var(--text-on-bold); display: inline-flex; align-items: center; justify-content: center; font: 600 10px/1 var(--font); flex: none; }
+.ds-avatar { width: 20px; height: 20px; border-radius: 5px; background: var(--background-chip); border: 1px solid var(--border-default); color: var(--text-primary); display: inline-flex; align-items: center; justify-content: center; font: 600 10px/1 var(--font); flex: none; }
 
 /* Pagination */
 /* In a narrow container the page controls wrap under the range rather than overflow. */
@@ -961,7 +961,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-kpi-stack__break { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; font: 400 12px/1.4 var(--font); color: var(--text-primary); }
 .ds-kpi-vals { display: inline-flex; gap: 10px; color: var(--text-secondary); }
 .ds-kpi-grid { display: flex; flex-wrap: wrap; gap: 10px; }
-.ds-clock { flex: none; display: inline-flex; flex-direction: column; justify-content: center; align-items: center; width: 86px; height: 39px; padding: 0 16px; background: var(--background-panel); border: 1px solid var(--border-default); border-radius: 5px; font: 400 12px/1.25 var(--font); color: var(--text-primary); white-space: nowrap; }
+.ds-clock { flex: none; display: inline-flex; flex-direction: column; justify-content: center; align-items: center; height: 39px; padding: 0 16px; background: var(--background-panel); border: 1px solid var(--border-default); border-radius: 5px; font: 400 12px/1.25 var(--font); color: var(--text-primary); white-space: nowrap; }
 .ds-clock__date { color: var(--text-secondary); }
 
 /* =====================================================================

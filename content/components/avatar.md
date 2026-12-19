@@ -54,17 +54,18 @@ At the right end of the app bar, after the Notifications button.
 
 | Variant | Size | Initials | Extra |
 |---|---|---|---|
-| Default | 39 × 39 | `Initials` (16), `text/on-bold` | — |
-| Edit | 34 × 34 | `Initials` (16) | A `background/avatar-overlay` wash and an edit icon (19) |
-| Row | 20 × 20 | About 10, `text/on-bold` | — |
+| Default | 39 × 39 | `Initials` (16), `text/primary` | — |
+| Edit | 34 × 34 | `Initials` (16), `text/primary` | A `background/avatar-overlay` wash and an edit icon (19) in `icon/on-bold` |
+| Row | 20 × 20 | `Initials small` (10/14 on both platforms), `text/primary` | — |
 
-Every variant: `background/avatar` fill, radius 5, initials centred.
+Every variant: `background/chip` fill, a 1 px `border/default` border, radius 5, initials centred. The sizes are the same on both platforms; `Initials` is 16/23 on the tablet and 16/20 on the desktop.
 
 ## Properties
 
 | Property | Values |
 |---|---|
 | Variant | Default (default), Edit, Row |
+| Initials | Two letters; FL by default |
 
 # Usage
 
@@ -78,7 +79,7 @@ Every variant: `background/avatar` fill, radius 5, initials centred.
 
 - **Screen reader:** an avatar next to the person's name is decorative: hide it. On its own, name it with the full name. When the avatar is a button, name it by what it does.
 - **Touch:** the app-bar avatar is 39 × 39, a full touch target.
-- **Contrast:** known issue: the white initials are 2.2:1 on the avatar fill in light mode and 2.6:1 in dark, under 4.5:1.
+- **Contrast:** the initials are 15.7:1 on the avatar in light mode and 11.0:1 in dark. The edit icon is 3.1:1 on the Edit wash in light mode and 15.5:1 in dark, above the 3:1 icons need.
 
 ## Related
 
@@ -88,6 +89,7 @@ Every variant: `background/avatar` fill, radius 5, initials centred.
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | A light tile on both platforms: `background/chip`, a 1 px `border/default` border and `text/primary` initials (the white initials on `background/avatar` were 2.2:1). The same sizes on the desktop. An Initials property. The Row avatar's initials take a new style, `Initials small`, so two wide letters fit on the desktop |
 | 14 Dec 2026 | Initials are SemiBold on both platforms (they were Regular on the tablet) |
 | 4 Dec 2026 | Full page: the three variants, the app bar and a table; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from PFP |

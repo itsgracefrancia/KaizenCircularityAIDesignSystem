@@ -27,7 +27,7 @@
         { "path": "foundations", "label": "Overview", "file": "pages/foundations/overview.md" },
         { "path": "foundations/tokens", "label": "All tokens", "group": "Tokens", "file": "pages/foundations/tokens.md", "blurb": "Every colour token with its light and dark value and its use." },
         { "path": "foundations/colour", "label": "Colour", "group": "Styles", "file": "pages/foundations/colour.md", "blurb": "Rules, roles, status tones, data and chart colours." },
-        { "path": "foundations/typography", "label": "Typography", "group": "Styles", "file": "pages/foundations/typography.md", "blurb": "Source Sans 3 and the 21 text styles." },
+        { "path": "foundations/typography", "label": "Typography", "group": "Styles", "file": "pages/foundations/typography.md", "blurb": "Source Sans 3 and the 30 text styles." },
         { "path": "foundations/spacing", "label": "Spacing", "group": "Styles", "file": "pages/foundations/spacing.md", "blurb": "The 5 · 10 · 15 · 20 rhythm and the nine spacing tokens." },
         { "path": "foundations/shape", "label": "Shape and borders", "group": "Styles", "file": "pages/foundations/shape.md", "blurb": "Corner radii, borders and rules." },
         { "path": "foundations/elevation", "label": "Elevation", "group": "Styles", "file": "pages/foundations/elevation.md", "blurb": "The four effect styles and where each goes." },

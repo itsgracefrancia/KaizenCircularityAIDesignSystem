@@ -65,12 +65,14 @@ When there isn't room for 320 of content beside a 320 panel, the panel opens ove
 | Overlay | Over the content when there isn't room for 320 of content and a 320 panel; `elevation/dialog` |
 | Fill and border | `background/panel`, a 1 px `border/default` rule at the left |
 
+The sizes are the same on both platforms; the text follows the text styles.
+
 ## Parts
 
 | Part | Value |
 |---|---|
 | Header | 70 high, padding 20/20/10, gap 10, `background/panel`, a 1 px `border/default` rule below |
-| Title | `Panel title`, `text/primary` |
+| Title | `Panel title`, `text/primary`: 16/23 on the tablet and 20/24 on the desktop |
 | Header buttons | Compact icon-only Default buttons: back (`arrow_left_alt`) before the title; one action (`more_horiz`) and close (`close`) after it |
 | Body | Padding 20, gap 20; scrolls |
 | Footer | 70 high, padding 10/20/20, `background/footer`, a 1 px rule above. Cancel at the left, the primary action at the right |
@@ -131,5 +133,6 @@ Don't add something in a panel: use a dialog.
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | Desktop values: the same sizes on both platforms; the title is `Panel title`, 20/24 on the desktop |
 | 4 Dec 2026 | Full page: Properties and Accessibility |
 | 4 Dec 2026 | First version |

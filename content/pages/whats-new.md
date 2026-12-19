@@ -2,6 +2,12 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 19 Dec 2026
+
+- **Chip, Logo and Panel for both platforms.** They keep their sizes on the desktop, and their text follows the text styles: the Chip's title is `Heading` (16/20 on the desktop) and the Panel's title is `Panel title` (20/24). The Chip gains a Title property. [Chip](#/components/chip)
+- **Clock and Avatar for both platforms.** The Clock hugs its text, so a longer date such as Wed Jan 13 fits, and gains a Date property. The Avatar is a light tile with a border and dark initials, 15.7:1 in light mode (the white initials were 2.2:1), and gains an Initials property. [Avatar](#/components/avatar)
+- **A new text style, Initials small.** SemiBold 10/14 on both platforms, for the Row avatar's initials: at the desktop's smallest size, 12, two wide letters such as MW fill its 20 × 20 tile. [Typography](#/foundations/typography)
+
 ## 18 Dec 2026
 
 - **Menus and pickers open above when there isn't room below.** Menus, lists, calendars, popovers and a table cell's editor open 6 below the control that opens them. When there isn't room below in the visible scroll area and there's more room above, they open 6 above; if they fit neither way, they open on the side with more room, no taller than that room, and scroll. [Motion and interaction](#/foundations/motion) · [Dropdown menu](#/components/dropdown-menu) · [Menus](#/patterns/menus)
