@@ -243,7 +243,7 @@
     },
     {
       "slug": "link", "name": "Link", "group": "Navigation", "status": "draft", "doc": "components/link.md",
-      "variants": "Appearance Default (blue) / Subtle (grey); both underlined.",
+      "variants": "Appearance Default (blue) / Subtle (grey), both underlined; State Default / Disabled; Icon only. Properties: Label, Icon before, Icon after, Icon.",
       "use": "A text link: Forgot password, Back to sign in, Resend.",
       "thumb": "<span class=\"ds-btn ds-btn--link\">Forgot password</span>"
     },
@@ -327,7 +327,7 @@
     },
     {
       "slug": "progress-tracker", "name": "Progress tracker", "group": "Status indicators", "status": "draft", "doc": "components/progress-tracker.md",
-      "variants": "Progress tracker: Steps 3 / 4 / 5. Step: Current, Visited, Unvisited.",
+      "variants": "Progress tracker: Steps 3 / 4 / 5. Progress tracker step: State Current / Visited / Unvisited; Show step, Step, Label, Show icon.",
       "use": "Shows the steps of a flow.",
       "thumb": "<ol class=\"ds-tracker\" style=\"width:206px\"><li class=\"ds-tracker__step is-visited\"><span class=\"ds-tracker__label\">Items</span></li><li class=\"ds-tracker__step is-current\"><span class=\"ds-tracker__label\">Review</span></li><li class=\"ds-tracker__step\"><span class=\"ds-tracker__label\">Confirm</span></li></ol>"
     },

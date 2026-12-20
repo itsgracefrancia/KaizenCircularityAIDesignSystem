@@ -56,7 +56,7 @@ An optional check on visited steps and a lock on steps that aren't open yet.
 ## Anatomy
 
 ```tree
-Progress tracker   fills the width, 52 high, padding 12/16, gap 8
+Progress tracker   fills the width, 53 high (73 with step numbers), padding 12/16, gap 8
                    background/stepper, 1 px border/default, radius 8, elevation/card
   Step             shares the width equally, gap 6
     Overline       optional: "Step n", Label caps
@@ -78,7 +78,9 @@ Progress tracker   fills the width, 52 high, padding 12/16, gap 8
 |---|---|
 | Steps | 3 (default), 4, 5 |
 | Step: State | Current (default), Visited, Unvisited |
-| Step: Step, Label | "Step n" (hidden by default) and the step's name |
+| Step: Show step, Step | Off by default; "Step n" |
+| Step: Label | The step's name |
+| Step: Show icon | Off by default: a check on a Visited step, a lock on an Unvisited one |
 
 # Usage
 
@@ -102,6 +104,7 @@ Progress tracker   fills the width, 52 high, padding 12/16, gap 8
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | 53 high since the steps' gap became 6 (the page said 52); the examples were 6 taller from a page list style, now fixed. Show step and Show icon properties |
 | 18 Dec 2026 | Padding and gap on the even scale: 12/16 (was 12/15), steps 6 apart (were 5) |
 | 4 Dec 2026 | Full page: 3, 4 and 5 steps, the step states, step numbers and icons; specs, usage and accessibility |
 | 3 Dec 2026 | Renamed from Stepper; steps are Current, Visited and Unvisited |

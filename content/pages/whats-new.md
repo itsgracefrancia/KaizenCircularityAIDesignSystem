@@ -8,6 +8,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **Clock and Avatar for both platforms.** The Clock hugs its text, so a longer date such as Wed Jan 13 fits, and gains a Date property. The Avatar is a light tile with a border and dark initials, 15.7:1 in light mode (the white initials were 2.2:1), and gains an Initials property. [Avatar](#/components/avatar)
 - **A new text style, Initials small.** SemiBold 10/14 on both platforms, for the Row avatar's initials: at the desktop's smallest size, 12, two wide letters such as MW fill its 20 × 20 tile. [Typography](#/foundations/typography)
 - **Section message and Empty state properties.** The Section message gains Title and Message properties, and its label comes with the appearance. The Empty state gains Show actions, which hides both buttons and the space they take. [Section message](#/components/section-message)
+- **Breadcrumbs and Progress tracker values.** Breadcrumb separators are 6 from each side, and the Progress tracker is 53 high, both on the even scale. The tracker's steps gain Show step and Show icon, and its examples lose 6 of extra height that a page list style added. [Progress tracker](#/components/progress-tracker)
 
 ## 18 Dec 2026
 

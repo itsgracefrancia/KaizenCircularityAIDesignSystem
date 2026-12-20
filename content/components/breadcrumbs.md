@@ -38,7 +38,7 @@ Past 8 items, the middle collapses to an ellipsis. Selecting it shows the hidden
 |---|---|
 | Text | `Body`, `text/secondary` |
 | Link | Underlined on hover |
-| Separator | `/` in `text/tertiary`, 5 on each side |
+| Separator | `/` in `text/tertiary`, 6 on each side |
 | Current page | Last, in the same `text/secondary`; not a link, with no separator after it |
 | Collapsing | Past 8 items, the first and the last stay and the middle becomes an ellipsis |
 | Wrapping | Wraps to a second line when it doesn't fit |
@@ -98,5 +98,6 @@ Don't show the steps of a flow as breadcrumbs.
 
 | Date | Change |
 |---|---|
+| 19 Dec 2026 | The separator is 6 from each side, on the even scale (the page said 5; the examples already drew 6) |
 | 4 Dec 2026 | Full page: hover, Properties and Accessibility |
 | 4 Dec 2026 | First version |
