@@ -17,14 +17,20 @@ lead: A row split left and right: a label or a title and description on the left
 </div>
 ```
 
-## Tablet
+## Sizes
 
 ```tree
 Settings rows    V, gap 0
-└ Row            H, space-between, centred, pad 6/0, 51 high, bottom 1 px border/subtle (none on the last row)
+└ Row            H, space-between, centred, pad 6/0, bottom 1 px
+   │             border/subtle (none on the last row)
+   │             51 high on the tablet; 49 on the desktop with a title
+   │             and description
    ├ Left        label (Body, text/primary)
-   │             or title (Body) over description (Body, text/secondary), + optional Lozenge (gap 10)
+   │             or title (Body) over description (Body, text/secondary),
+   │             + optional Lozenge (gap 10)
    └ Right       one compact control (31 high)
 ```
 
-Controls in use: Number field, compact, with unit (195 wide); Select, compact (hugs, may show a Tag); Segmented control; Number field, compact, with stepper; Button, compact (Default; Danger for Disable); an icon-only edit button.
+Controls in use: Number field, compact, with unit (195 wide); Select, compact (hugs, may show a Tag); Segmented control; Number field, compact, with stepper; Button, compact (Default; Danger for Disable); an icon-only edit button. The desktop's rows use the Number field with unit.
+
+On the desktop, a group of rows is 570 to 800 wide, so each control stays near its label, at least 30 from the text.

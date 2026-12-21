@@ -25,9 +25,11 @@ lead: Floating menus for selectors and row actions. They open 6 below their anch
 </div>
 ```
 
-## Tablet
+## Sizes
+
+The same on both platforms:
 
 - Container padding 6/0 (row menus) or 10/0 (the Context selector's menu).
-- Width: the anchor's for selectors (the Context selector's menu 352, the country menu 280); 238 for row action menus.
+- Width: the anchor's for selectors (the Context selector's menu 352, the country menu 280, a field's menu in a 400 dialog 360); 238 for row action menus, and on the desktop for filter chip menus.
 - Rows: 38 high, padding 0/16, gap 10 (16 with a leading icon), `Body` `text/primary`.
 - Group labels: `Label caps`, `text/tertiary`, padding 0/16.

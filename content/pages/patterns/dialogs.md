@@ -12,6 +12,7 @@ In all three: the close button at the far right of the header; Cancel at the lef
 - **Loading:** blocks the screen while the system works. A centred modal with a spinner, a title, a message and context lines. Its spinner is 61; any other wait uses the [Spinner](#/components/spinner).
 - **Opening:** at once, with no transition, over a black background at 50 %. {{decision:3 Dec 2026}}
 - **Panel or dialog:** to view or edit one item, or for a short task, while the page stays in view, use a [Panel](#/components/panel). Dialogs are for adding, confirmations and anything that needs full attention. Today's Edit dialogs stay as they are. {{decision:4 Dec 2026}}
+- **Confirming a deletion:** the dialog asks a question (“Delete this item?”) and its primary action is Danger bold, a filled red [Button](#/components/button) with white text. The deletion starts from the red-label Danger button in the panel, the Edit dialog or the row. {{decision:14 Dec 2026}}
 - **A finished action** is confirmed with a [Flag](#/components/flag), not a dialog.
 
 ```example Default dialog {block}
@@ -24,38 +25,51 @@ In all three: the close button at the far right of the header; Cancel at the lef
 </div>
 ```
 
-## Tablet
+## Sizes
 
 ### Default
 
 ```tree
-Scrim          1194 × 834, black 50 %, pad 6, centres the dialog
-Dialog         Small 400, Medium 600, Large 800 or X-large 1000 wide (today's 504-wide dialogs move to 600)
-               V, background/panel, 1 px border/default, r5, elevation/dialog
-               hugs its height: as tall as its form
-├ Header       70 high, pad 20/20/10/20, background/panel, bottom 1 px border/default
+Scrim          the screen, background/scrim (black 50 %), pad 6,
+               centres the dialog
+Dialog         Small 400, Medium 600, Large 800 or X-large 1000 wide
+               V, background/panel, 1 px border/default, r5,
+               elevation/dialog; hugs its height: as tall as its form
+├ Header       70 high, pad 20/20/10/20, background/panel,
+│              bottom 1 px border/default
 │              title Heading · close (Default, icon only) at the right
 ├ Body         pad 20, gap 20, hugs: the form
-└ Footer       70 high, pad 10/20/20/20, background/footer, top 1 px border/default, space-between
+└ Footer       70 high, pad 10/20/20/20, background/footer,
+               top 1 px border/default, space-between
                Cancel (Default) · primary (hugs its label: "Save")
 ```
+
+The footer's buttons are Default size (39) on the tablet and Compact (31) on the desktop.
 
 ### Full-screen
 
 ```tree
-Scrim          1194 × 834, pad 6 (keeps a 6 px margin on every side)
-Container      1182 × 822, background/page, 1 px border/default, r15
+Scrim          the screen, pad 6 (keeps a 6 px margin on every side)
+Container      1182 × 822 on the tablet, 1524 × 852 on the desktop;
+               background/page, 1 px border/default, r15
 ├ Header       the app-bar layout: 69 high, pad 20/0/10/0, inner pad 0/16
-│              title Heading · actions at the right: [Danger "Delete" with icon on Edit] · close
+│              title (Heading on the tablet, Title on the desktop)
+│              · actions at the right: [Danger "Delete" with icon on
+│              Edit] · close
 ├ Body         pad 10/20/20/20, sections 20 apart
-└ Footer       70 high, as in Default: Cancel at the left · Primary 250 wide ("Confirm") at the right
+└ Footer       70 high, as in Default: Cancel at the left
+               · Primary 250 wide ("Confirm") at the right
                Read-only dialogs: one Default "Close" at the right
 ```
 
 ### Loading
 
+No desktop screen uses it yet.
+
 ```tree
-Dialog  centred, hugs (≈264), V, pad 36/40, gap 16, background/panel, 1 px border/default, r5, elevation/dialog
+Dialog  centred, hugs (≈264), V, pad 36/40, gap 16, background/panel,
+        1 px border/default, r5, elevation/dialog
         spinner 61 (track 3 px border/default, arc 3 px border/accent)
-        title Heading · message Body text/secondary · context lines Body text/secondary
+        title Heading · message Body text/secondary
+        · context lines Body text/secondary
 ```

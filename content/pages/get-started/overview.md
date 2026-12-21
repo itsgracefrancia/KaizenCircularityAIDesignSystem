@@ -11,7 +11,7 @@ Everything here is a draft until it's reviewed. [Release phases](#/get-started/r
 | Platform | Screen | Values on this site |
 |---|---|---|
 | Tablet | 1194 × 834, landscape | Yes |
-| Desktop | 1536 × 864 | In progress: the foundations, and the components whose Specs give desktop values |
+| Desktop | 1536 × 864 | In progress: the foundations, the components whose Specs give desktop values, and the patterns whose Sizes give them |
 
 - **Rules** hold on every platform and are written once.
 - **Values** (token values and sizes) belong to a platform. Where the platforms differ, a page gives both; the examples show the tablet's.

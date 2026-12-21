@@ -5,6 +5,7 @@ lead: One row of filter chips and the add action, with the search field on its o
 ## Rules
 
 - One row: filter chips and “Clear all” (Subtle) at the left, the add action (Primary with `add`) at the right. The [search field](#/components/search-field) on its own row, 10 below, full width.
+- When the list has no add action, the right end can hold a control that changes the whole view instead: a period [Segmented control](#/components/segmented-control) or a [Toggle field](#/components/toggle-field).
 - **Idle [filter chip](#/components/filter-chip):** input surface, 1 px border, label in secondary text, `expand_more`.
 - **Active chip:** accent surface, no border, label in body strong and accent-deep text, the value as an active Tag (a count or the value), `expand_more`, and `close_small` (default icon colour) to clear it.
 - A chip opens its options in a [Dropdown menu](#/components/dropdown-menu): Checkbox items for several values, a search field when the list is long, and a Clear footer.
@@ -24,15 +25,19 @@ lead: One row of filter chips and the add action, with the search field on its o
 </div>
 ```
 
-## Tablet
+## Sizes
 
 ```tree
 Filter Bar   H, space-between, full width
 ├ Filters    H, gap 10: filter chips · Clear all (Subtle)
 └ Action     Primary with icon add; Default size, Compact in settings
+             or a view control: a period Segmented control (Compact)
+             or a Toggle field
 Search       Search field, Default, full width, on its own row 10 below
 ```
 
-- A filter chip: horizontal, padding 6/10, gap 6, radius 5, about 33 high.
+The same on both platforms:
+
+- A filter chip: horizontal, padding 6/10, gap 6, radius 5, 33 high.
 - Idle chip: `background/input`, 1 px `border/default`; label `Body` `text/secondary`.
 - Active chip: `background/accent-subtle`, no border; label `Body strong` `text/information`; the value as an active Tag.

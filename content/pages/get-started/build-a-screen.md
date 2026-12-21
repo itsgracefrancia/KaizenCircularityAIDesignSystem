@@ -18,3 +18,11 @@ lead: The steps from an empty screen to a checked one. They hold on every platfo
 - **App bar:** the Chip shows the page name; a Context selector if the page is about one location or unit; page controls go before the Clock.
 - **Tall pages:** the screen keeps its height and the content column scrolls.
 :::
+
+:::platform Desktop values
+- **Screen:** 1536 × 864; app bar 59, main area 805.
+- **Templates:** A full-width body, B side nav + content, C list panel + content, E live page or F detail page. Dialogs: Default, Full-screen or Loading.
+- **App bar:** as on the tablet, with Back on a page opened from another page and the live figures before the Clock.
+- **Controls:** Default (39) for page-level controls; Compact (31) in panels, dialogs and tables.
+- **Tall pages:** the screen keeps its height and the content scrolls.
+:::

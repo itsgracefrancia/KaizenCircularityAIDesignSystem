@@ -20,3 +20,10 @@ lead: Every screen passes these checks before anyone sees it.
 - [ ] Screen 1194 × 834; app bar 69; main area 765.
 - [ ] A taller page keeps the screen height; the content column scrolls.
 - [ ] A Full-screen dialog is 1182 × 822 inside a 6 px margin.
+
+## Desktop
+
+- [ ] Screen 1536 × 864; app bar 59; main area 805.
+- [ ] Controls: Default (39) at page level; Compact (31) in panels, dialogs and tables.
+- [ ] A taller page keeps the screen height; the content scrolls.
+- [ ] A Full-screen dialog is 1524 × 852 inside a 6 px margin.

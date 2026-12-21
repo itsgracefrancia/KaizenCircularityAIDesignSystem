@@ -1,20 +1,20 @@
 ---
 title: Navigation drawer
-lead: The app's main menu: an overlay at the left that opens from the menu button, up to three columns deep.
+lead: The app's main menu: an overlay at the left that opens from the menu button. One column on the desktop, up to three on the tablet.
 ---
 ## Rules
 
 - Opens from the menu button as an overlay at the left. It dims the page (black 50 %) and closes on a click outside.
-- The logo at the top; groups, each an overline label over nav items; Settings and Sign out at the bottom, Sign out in destructive text.
-- A nested level opens as a further column.
+- The logo at the top; groups, each an overline label over nav items; Settings and Sign out at the bottom, Sign out in destructive text. A group with one item has no label.
+- On the tablet, a nested level opens as a further column. On the desktop the drawer stays one column: a section with many pages, such as Admin, is one item that opens a page with a side nav ([Page templates](#/patterns/page-templates), B).
 
-## Tablet
+## Sizes
 
 | Part | Value |
 |---|---|
-| Widths | One column 270, two 540, three 810 |
+| Widths | One column 270 on both platforms; on the tablet, two 540 and three 810 |
 | Opening | At the top left, slides in over 50 ms, black 50 % behind, closes on a click outside |
 | Column | V, padding 20/16, gap 10, `background/panel`, right 1 px `border/divider`. The first column carries `elevation/sticky-edge` |
-| Header | Logo: the mark (AI=On, 39) and the wordmark (AI=Off), gap 16 |
-| Groups | A section label (`Label caps`, `text/tertiary`, padding 0/10) over [Menu items](#/components/menu-item) (full width, 238). A spacer pushes the Settings group to the bottom |
-| Items | Menu item with an icon (39) or a Text Icon (43). Sign out uses `text/danger` and `logout` |
+| Header | The logo: the mark (AI=On, 39) and the wordmark (AI=Off), gap 16. On the desktop, the product's name in `Title`, 39 high, padding 0/10 |
+| Groups | A section label (`Label caps`, `text/tertiary`; padding 0/10 on the tablet, 4/10/2/10 on the desktop) over [Menu items](#/components/menu-item) (full width, 238), 2 apart on the desktop. A spacer pushes the Settings group to the bottom |
+| Items | On the tablet, Menu item with an icon (39) or a text icon (43). On the desktop, Compact Menu items without icons (31). Sign out uses `text/danger`, with `logout` on the tablet |

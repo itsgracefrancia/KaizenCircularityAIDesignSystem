@@ -2,6 +2,12 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 20 Dec 2026
+
+- **Desktop sections, settings rows, choice rows and forms.** On the desktop a section's title sits 10 above its content (16 on the tablet), and a section in a dialog takes a smaller `Label caps` title. Settings rows are 49 high on the desktop, in a group 570 to 800 wide. In dialogs and panels, radio cards stack 10 apart, and a checked card can hold the fields its choice needs. In desktop forms, fields are Compact in panels and dialogs, pair 16 apart and stack 12 apart in a side panel; a long form is one column; and the values a form works out go in a Calculated values box at its end. [Forms](#/patterns/forms)
+- **Desktop filter bar, list panel, menus and dialogs.** With no add action, a filter bar's right end can hold a view control: a period Segmented control or a Toggle field. A list of records is a card, with records grouped under bands, a row per record, and the selected one tinted with an accent bar. Menus and filter chips keep the tablet's sizes on the desktop. A dialog that confirms a deletion asks a question and confirms with Danger bold; desktop dialog footers use Compact buttons. [Dialogs](#/patterns/dialogs)
+- **Seven new pattern pages.** Data visualization (choosing a chart and the rules charts share), Status colour in data, Editing in place and AI recommendations join Data; Schedules and time views and Repeating events start a Time group; Upload and download joins Flows. Patterns now give their sizes on each platform. [Patterns](#/patterns)
+
 ## 19 Dec 2026
 
 - **Chip, Logo and Panel for both platforms.** They keep their sizes on the desktop, and their text follows the text styles: the Chip's title is `Heading` (16/20 on the desktop) and the Panel's title is `Panel title` (20/24). The Chip gains a Title property. [Chip](#/components/chip)
@@ -9,6 +15,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **A new text style, Initials small.** SemiBold 10/14 on both platforms, for the Row avatar's initials: at the desktop's smallest size, 12, two wide letters such as MW fill its 20 × 20 tile. [Typography](#/foundations/typography)
 - **Section message and Empty state properties.** The Section message gains Title and Message properties, and its label comes with the appearance. The Empty state gains Show actions, which hides both buttons and the space they take. [Section message](#/components/section-message)
 - **Breadcrumbs and Progress tracker values.** Breadcrumb separators are 6 from each side, and the Progress tracker is 53 high, both on the even scale. The tracker's steps gain Show step and Show icon, and its examples lose 6 of extra height that a page list style added. [Progress tracker](#/components/progress-tracker)
+- **Desktop app shell.** The App bar is 59 high on the desktop and gains Back on pages opened from another page, buttons to related pages, and live figures before the clock. The navigation drawer is one column on the desktop, with Compact items and no icons; a section with many pages opens a page with a side nav. Page templates give desktop sizes and two new templates: Live page and Detail page. [Page templates](#/patterns/page-templates)
 
 ## 18 Dec 2026
 

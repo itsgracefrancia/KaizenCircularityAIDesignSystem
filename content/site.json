@@ -54,8 +54,8 @@
       "pages": [
         { "path": "patterns", "label": "Overview", "file": "pages/patterns/overview.md" },
         { "path": "patterns/app-bar", "label": "App bar", "group": "App shell", "file": "pages/patterns/app-bar.md", "blurb": "The bar above every app screen: title, context and user controls." },
-        { "path": "patterns/navigation-drawer", "label": "Navigation drawer", "group": "App shell", "file": "pages/patterns/navigation-drawer.md", "blurb": "The overlay menu, up to three columns deep." },
-        { "path": "patterns/page-templates", "label": "Page templates", "group": "App shell", "file": "pages/patterns/page-templates.md", "blurb": "Full-width body, side nav, list panel, task flow, sign-in and dialogs." },
+        { "path": "patterns/navigation-drawer", "label": "Navigation drawer", "group": "App shell", "file": "pages/patterns/navigation-drawer.md", "blurb": "The overlay menu: one column on the desktop, up to three on the tablet." },
+        { "path": "patterns/page-templates", "label": "Page templates", "group": "App shell", "file": "pages/patterns/page-templates.md", "blurb": "Full-width body, side nav, list panel, task flow, live and detail pages, sign-in and dialogs." },
         { "path": "patterns/section", "label": "Section", "group": "Layout", "file": "pages/patterns/section.md", "blurb": "A titled block of content; sections stack 20 apart." },
         { "path": "patterns/settings-rows", "label": "Settings rows", "group": "Layout", "file": "pages/patterns/settings-rows.md", "blurb": "A label on the left, one compact control on the right." },
         { "path": "patterns/choice-rows", "label": "Choice rows", "group": "Layout", "file": "pages/patterns/choice-rows.md", "blurb": "Full-width Radio cards." },
@@ -64,9 +64,16 @@
         { "path": "patterns/tables", "label": "Tables", "group": "Data", "file": "pages/patterns/tables.md", "blurb": "The card table, wide tables and their variants." },
         { "path": "patterns/list-panel", "label": "List panel", "group": "Data", "file": "pages/patterns/list-panel.md", "blurb": "Grouped options and faceted filters beside the content." },
         { "path": "patterns/kpi", "label": "KPI tiles and graphs", "group": "Data", "file": "pages/patterns/kpi.md", "blurb": "Tiles in a row and graph cards." },
+        { "path": "patterns/data-visualization", "label": "Data visualization", "group": "Data", "file": "pages/patterns/data-visualization.md", "blurb": "Choosing a chart, and the rules charts share: colours, targets, time and legends." },
+        { "path": "patterns/status-colour", "label": "Status colour in data", "group": "Data", "file": "pages/patterns/status-colour.md", "blurb": "Tinted cells, boxed values and the key that names them." },
+        { "path": "patterns/editing-in-place", "label": "Editing in place", "group": "Data", "file": "pages/patterns/editing-in-place.md", "blurb": "Changing a value in its cell, or a row's values together." },
+        { "path": "patterns/ai-recommendations", "label": "AI recommendations", "group": "Data", "file": "pages/patterns/ai-recommendations.md", "blurb": "Suggestions inline where they apply, decisions in a list, and what each action does." },
+        { "path": "patterns/time-views", "label": "Schedules and time views", "group": "Time", "file": "pages/patterns/time-views.md", "blurb": "The period navigator, the zoom, the current time and live views." },
+        { "path": "patterns/repeating-events", "label": "Repeating events", "group": "Time", "file": "pages/patterns/repeating-events.md", "blurb": "Setting a repeat, and deleting one, later ones or all." },
         { "path": "patterns/menus", "label": "Menus", "group": "Overlays", "file": "pages/patterns/menus.md", "blurb": "Selector and row action menus." },
         { "path": "patterns/dialogs", "label": "Dialogs", "group": "Overlays", "file": "pages/patterns/dialogs.md", "blurb": "Default, Full-screen and Loading." },
         { "path": "patterns/flows", "label": "Flows", "group": "Flows", "file": "pages/patterns/flows.md", "blurb": "Progress trackers and where the forward button goes." },
+        { "path": "patterns/upload-download", "label": "Upload and download", "group": "Flows", "file": "pages/patterns/upload-download.md", "blurb": "Bringing a file in and taking data out as a file." },
         { "path": "patterns/auth", "label": "Sign-in screens", "group": "Flows", "file": "pages/patterns/auth.md", "blurb": "Sign-in, two-factor and password screens." }
       ]
     },
