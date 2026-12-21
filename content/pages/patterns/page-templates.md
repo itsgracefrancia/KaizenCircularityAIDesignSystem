@@ -13,6 +13,7 @@ lead: Every screen starts from one of these templates. Start from the nearest ex
 | E. Live page | A main card (a timeline, a table or a process flow) with its key under it, beside a right column of sections | Following work as it happens, with what needs attention beside it |
 | F. Detail page | A row of KPI tiles, then two columns of cards and tables | One unit or item in depth |
 | Sign-in | No app bar; one narrow column centred on the page | Sign-in, two-factor and password screens |
+| TV board | No app bar; a header row, then table cards in the [TV text styles](#/foundations/typography) | Status boards on a shop-floor TV, read from across the room |
 | Dialogs | Default, Full-screen, Loading ([Dialogs](#/patterns/dialogs)) | Forms, reviews and waits that block the page |
 | Panel | At the right edge below the app bar, beside the content, which narrows ([Panel](#/components/panel)) | Viewing or editing one item while the page stays in view |
 
@@ -130,4 +131,27 @@ Main Area      V, pad 10/16/10/16 (page-margin at the sides), gap 16
 └ Columns      H, gap 16
    ├ Left      fills (988), V, gap 16: cards and tables
    └ Right     500, V, gap 16: sections
+```
+
+### TV board
+
+Drawn on the desktop only, at 1536 × 864. A TV board has no app bar and no menus: Back returns to the page it opened from.
+
+```tree
+Body          V, fill, background/page; no app bar
+└ Content     V, pad 40/64 (64 at the sides), gap 24
+   ├ TV header  H, 40 high: Back (Default, icon only) · the title, 24
+   │            after it · the last update at the right (TV label,
+   │            text/secondary)
+   │            Title: the unit in TV label, text/primary, then the
+   │            page's name in TV label, text/secondary, 16 apart
+   └ TV body    V, gap 24: tables, each a card (background/card,
+      │         1 px border/default, r5)
+      ├ Header  56 high, pad 0/32, gap 32, background/table-header,
+      │         bottom 1 px border/default; TV label, text/secondary
+      └ Rows    88 high, pad 0/32, gap 32, bottom 1 px border/default;
+                values in TV value, text/primary; a status as a
+                Lozenge at TV size (52 high, an 18 dot, TV label); the
+                next one in background/accent-subtle with an 8-wide
+                background/accent bar
 ```

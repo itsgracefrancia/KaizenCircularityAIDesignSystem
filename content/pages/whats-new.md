@@ -2,6 +2,14 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 21 Dec 2026
+
+- **Chart colours reach 3:1 in both modes.** Five categories get a darker light value (cyan, green, blue, light grey and yellow) and purple a lighter dark value, so every chart colour reaches 3:1 against a card. Numbers inside chart parts take `text/on-chart` where it reads better. [Colour](#/foundations/colour)
+- **Range slider: Show now.** A 2 × 12 tick in `text/primary` marks the current time on a time slider's track, 4.9:1 on the chosen part in light mode. [Range slider](#/components/range-slider)
+- **A TV board template.** No app bar, a header row and table cards in the TV text styles, for status boards read from across the room. [Page templates](#/patterns/page-templates)
+- **Flags sit 20 from the left and the bottom.** The content gutter, on the even scale. [Flag](#/components/flag)
+- **Changing a repeating event asks which ones.** Saving a change asks the same three choices as deleting, and confirms with Primary. [Repeating events](#/patterns/repeating-events)
+
 ## 20 Dec 2026
 
 - **Desktop sections, settings rows, choice rows and forms.** On the desktop a section's title sits 10 above its content (16 on the tablet), and a section in a dialog takes a smaller `Label caps` title. Settings rows are 49 high on the desktop, in a group 570 to 800 wide. In dialogs and panels, radio cards stack 10 apart, and a checked card can hold the fields its choice needs. In desktop forms, fields are Compact in panels and dialogs, pair 16 apart and stack 12 apart in a side panel; a long form is one column; and the values a form works out go in a Calculated values box at its end. [Forms](#/patterns/forms)

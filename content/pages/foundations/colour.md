@@ -49,7 +49,7 @@ Each meaning has a text colour, an icon colour for marks, a subtle tint at 15 %,
 - Categories take `chart/category-1` to `12` in order. Slot 3 has the same value as `icon/ai`: never both in one chart.
 - On target {{token:chart/category-1}}; below target {{token:chart/below-plan}}; far below {{token:chart/far-below}}; the target line dashed {{token:chart/target}}. Areas fade 50 → 38 → 0 %.
 - Predicted values are cyan ({{token:chart/predicted}}), optimized values violet ({{token:icon/ai}}), out of spec red ({{token:icon/danger}}).
-- Known issues: against a light card, slots 5, 7, 9, 10 and 11 are 1.7:1 to 2.9:1, under the 3:1 graphics need; against a dark card, slot 12 is 1.6:1.
+- Every category reaches 3:1 against a card in both modes: slots 5, 7, 9, 10 and 11 have a darker light value, and slot 12 a lighter dark value. In light mode, slots 1 and 5 (blues) and 8 and 10 (greys) are close, so name the parts on the chart or in its legend.
 - **Legend:** only with a graph. A colour key under a table counts as a legend. {{decision:3 Dec 2026}}
 
 {{tokens group="Charts"}}

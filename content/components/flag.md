@@ -61,7 +61,7 @@ Filled with the status colour, for messages that need attention. No close button
 
 ## Stacked
 
-Flags stack at the bottom left of the screen, newest on top, 10 apart.
+Flags stack at the bottom left of the screen, 20 from the left and the bottom (the content gutter), newest on top, 10 apart.
 
 ```example Stacked
 <div class="ds-flags">
@@ -85,7 +85,7 @@ Flags stack at the bottom left of the screen, newest on top, 10 apart.
 | Close | A Small `close` icon, `icon/default` |
 | Bold fill | Success `background/success-bold`, Information `background/information-bold`, Warning `background/warning-bold`, Error `background/danger-bold` |
 | Bold text and icon | `text/inverse` on Success and Warning; `text/on-bold` on Information and Error. Actions underlined |
-| Position | The bottom left of the screen, over the content |
+| Position | The bottom left of the screen, over the content: 20 from the left and the bottom |
 | Stack | Newest on top, 10 apart |
 
 ## Properties
@@ -154,6 +154,7 @@ Don't use a flag for a field's error: show it on the field.
 
 | Date | Change |
 |---|---|
+| 21 Dec 2026 | Position: 20 from the left and the bottom of the screen, the content gutter |
 | 14 Dec 2026 | One flag for the tablet and the desktop. Padding 16, the description 6 under the title and actions 16 apart (were 15, 5 and 15) |
 | 14 Dec 2026 | Colours follow the merged colour set: Bold Error fills with `background/danger-bold`, #e0202a (4.8:1), and Bold Warning with the darker `text/warning` (5.2:1) |
 | 4 Dec 2026 | Full page: each appearance as its own example, stacked flags, Properties and Accessibility |

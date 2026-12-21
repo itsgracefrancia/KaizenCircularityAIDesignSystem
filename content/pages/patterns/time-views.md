@@ -22,8 +22,8 @@ Period controls  H, gap 20, above the view
 └ Zoom           Segmented control, Compact; 330 wide with five spans
 Live controls    H, gap 10, at the right end of the legend row, 20 after
 │                the legend
-├ Time slider    H, gap 10: a Range slider with two thumbs, 156 wide, and
-│                a 2 × 12 tick at now on its track · its value at the
-│                right
+├ Time slider    H, gap 10: a Range slider with two thumbs, 156 wide,
+│                with Show now on (a tick at now on its track) · its
+│                value at the right
 └ Now            Button, Default: “Now”
 ```

@@ -1067,6 +1067,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-slider__track, .ds-slider__range { position: absolute; top: 17.5px; height: 4px; border-radius: 2px; }
 .ds-slider__track { left: 0; right: 0; background: var(--border-default); }
 .ds-slider__range { background: var(--background-accent); }
+.ds-slider__now { position: absolute; top: 13.5px; width: 2px; height: 12px; margin-left: -1px; border-radius: 1px; background: var(--text-primary); }
 .ds-slider__thumb { position: absolute; top: 9.5px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: var(--text-on-bold); border: 1px solid var(--border-control); box-shadow: var(--elev-card); }
 .ds-slider.is-disabled { opacity: .4; }
 .ds-modal__body .ds-slider { width: 100%; }

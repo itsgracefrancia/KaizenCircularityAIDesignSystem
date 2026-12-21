@@ -1,6 +1,6 @@
 ---
 title: Repeating events
-lead: Events that repeat, such as weekly maintenance: setting the repeat, and deleting one, later ones or all.
+lead: Events that repeat, such as weekly maintenance: setting the repeat, and changing or deleting one, later ones or all.
 ---
 ## Rules
 
@@ -8,6 +8,7 @@ lead: Events that repeat, such as weekly maintenance: setting the repeat, and de
 - In views, a repeating event is marked after its box, and the key names the mark: “Repeats” ([Timeline](#/components/timeline), day grid).
 - Where a repeat is described, write it in words: “every Monday, 7AM–1PM”.
 - Deleting a repeating event asks which ones: this one only, this and later ones, or all in the series, as [Radio cards](#/components/radio-card). The dialog asks a question and confirms with Danger bold ([Dialogs](#/patterns/dialogs)).
+- Saving a change to a repeating event asks the same: this one only, this and later ones, or all in the series, in the same dialog. It confirms with Primary.
 
 ```example Repeat {block}
 <div style="display:flex;flex-direction:column;align-items:flex-start;gap:10px">
@@ -39,4 +40,4 @@ Repeat         V, gap 10, under the event's times
 └ Until        a field: the label 6 above a Date picker
 ```
 
-The choice of which events to delete: Radio cards, 360 wide in a 400 dialog, 10 apart ([Choice rows](#/patterns/choice-rows)).
+The choice of which events to change or delete: Radio cards, 360 wide in a 400 dialog, 10 apart ([Choice rows](#/patterns/choice-rows)).

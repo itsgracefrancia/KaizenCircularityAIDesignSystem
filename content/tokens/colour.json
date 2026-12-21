@@ -565,7 +565,7 @@
         },
         {
           "name": "chart/category-5",
-          "light": "#00b0f0",
+          "light": "#009fd9",
           "dark": "#00b0f0",
           "use": "Slot 5 (cyan)"
         },
@@ -577,7 +577,7 @@
         },
         {
           "name": "chart/category-7",
-          "light": "#92d050",
+          "light": "#6aa42c",
           "dark": "#92d050",
           "use": "Slot 7 (green)"
         },
@@ -589,26 +589,26 @@
         },
         {
           "name": "chart/category-9",
-          "light": "#529ddd",
+          "light": "#4d9adc",
           "dark": "#529ddd",
           "use": "Slot 9 (blue)"
         },
         {
           "name": "chart/category-10",
-          "light": "#a9a6a4",
+          "light": "#989492",
           "dark": "#a9a6a4",
           "use": "Slot 10 (light grey)"
         },
         {
           "name": "chart/category-11",
-          "light": "#fdc001",
+          "light": "#bb8e01",
           "dark": "#fdc001",
           "use": "Slot 11 (yellow)"
         },
         {
           "name": "chart/category-12",
           "light": "#6525ac",
-          "dark": "#6525ac",
+          "dark": "#9657db",
           "use": "Slot 12 (purple)"
         },
         {
