@@ -870,8 +870,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-avatar--edit { position: relative; width: 34px; height: 34px; font-size: 16px; overflow: hidden; }
 .ds-avatar--edit::after { content: ""; position: absolute; inset: 0; background: var(--background-avatar-overlay); }
 .ds-avatar--edit :is(svg.i, .msym) { position: absolute; z-index: 1; font-size: 19px; color: var(--text-on-bold); }
-/* The app icon's tile is white in both modes: it isn't a token. */
-.ds-app-icon { flex: none; width: 46px; height: 46px; display: inline-flex; align-items: center; justify-content: center; background: #ffffff; }
+.ds-app-icon { flex: none; width: 46px; height: 46px; display: inline-flex; align-items: center; justify-content: center; }
 .ds-app-icon svg { width: 36px; height: 36px; }
 
 

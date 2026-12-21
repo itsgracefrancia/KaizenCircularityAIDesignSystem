@@ -177,7 +177,7 @@
     },
     {
       "slug": "app-icon", "name": "App icon", "group": "Images and icons", "status": "draft", "doc": "components/app-icon.md",
-      "variants": "Default, 46 × 46: the logo mark (36) on a white tile.",
+      "variants": "Default, 46 × 46: the logo mark (36), with no tile.",
       "use": "The app icon.",
       "thumb": "<span class=\"ds-app-icon\"><svg><use href=\"assets/logo.svg#logo-mark\"/></svg></span>"
     },

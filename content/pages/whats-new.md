@@ -9,6 +9,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 - **A TV board template.** No app bar, a header row and table cards in the TV text styles, for status boards read from across the room. [Page templates](#/patterns/page-templates)
 - **Flags sit 20 from the left and the bottom.** The content gutter, on the even scale. [Flag](#/components/flag)
 - **Changing a repeating event asks which ones.** Saving a change asks the same three choices as deleting, and confirms with Primary. [Repeating events](#/patterns/repeating-events)
+- **App icon: no tile.** The mark sits on whatever is behind it, in light and dark mode; it was on a white tile in both. [App icon](#/components/app-icon)
 
 ## 20 Dec 2026
 
