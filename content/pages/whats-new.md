@@ -5,6 +5,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ## 22 Dec 2026
 
 - **The drawer's header is the logo on both platforms.** On the desktop it was the product's name; now it's the mark at 39 and the wordmark without AI at 164 × 20, 16 apart, as on the tablet. At its full 194 the wordmark doesn't fit beside the mark. [Navigation drawer](#/patterns/navigation-drawer)
+- **The past on a timeline is darker than the future in both modes.** A new token, `chart/past-shade`, shades it: near-black at 5 % in light mode, as before, and black at 20 % in dark mode, one step (1.1:1) below the lane in each. It was `text/primary` at 5 %, which turned white in dark mode and made the past lighter than the future. [Timeline](#/components/timeline)
 
 ## 21 Dec 2026
 

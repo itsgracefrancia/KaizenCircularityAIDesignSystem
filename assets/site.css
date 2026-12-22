@@ -1121,7 +1121,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-timeline__hours > span { flex: 1; min-width: 0; }
 .ds-timeline__track { flex: 1; min-width: 0; align-self: stretch; position: relative; }
 .ds-timeline__shade { position: absolute; z-index: 0; top: 0; bottom: 0; pointer-events: none; background: var(--chart-hour-shade); }
-.ds-timeline__shade--past { top: var(--tl-head, 39px); background: color-mix(in srgb, var(--text-primary) 5%, transparent); }
+.ds-timeline__shade--past { top: var(--tl-head, 39px); background: var(--chart-past-shade); }
 .ds-tl-bar, .ds-tl-delay { position: absolute; z-index: 1; top: var(--bar-top); height: 22px; box-sizing: border-box; padding: 0 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 400 11px/22px var(--font); }
 .ds-tl-bar { border-radius: 2px; background: var(--tl-fill, var(--chart-planned)); color: var(--tl-text, var(--text-primary)); }
 .ds-tl-bar--done { --tl-fill: var(--chart-done); --tl-text: var(--text-on-chart); }

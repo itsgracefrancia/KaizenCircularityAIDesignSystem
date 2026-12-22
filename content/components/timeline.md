@@ -228,7 +228,7 @@ Timeline        a card: 1 px border/default, radius 5, elevation/card; full widt
 ├ Window        4 high, radius 2, 4 under the lane's bars
 ├ Marker        a 10 × 8 triangle whose point marks the time, 4 above the bars; its label above it (Label, text/primary), 2 apart
 ├ Shading       alternate hours in chart/hour-shade, through the axis and every lane
-│               the past in text/primary at 5 %, under the axis only
+│               the past in chart/past-shade, under the axis only
 ├ Hour lines    1 px, border/default, at each hour after the first: from under the axis to the last lane, over the shading
 └ Now line      a tag in the middle of the axis (Tag strong, text/inverse, padding 2/6, radius 5)
                 over a 2 px line to the last lane, both background/inverse
@@ -275,7 +275,7 @@ Day grid          the same card, with the days as its axis
 | Delay | `background/card`, `chart/delay` stripes, a border in its bar's colour; its cause in `text/primary` |
 | Threshold | Danger `icon/danger` for a maximum, Warning `icon/warning` for a level to act at, Neutral `text/secondary` for a minimum, Success `icon/success` for a target or a target band |
 | Outage | its type's chart category colour, or `chart/stop` for an unplanned stop; the time in `text/on-chart` or `text/on-bold`, whichever reads better on it |
-| Shading | `chart/hour-shade`; the past `text/primary` at 5 % |
+| Shading | `chart/hour-shade`; the past `chart/past-shade` |
 | Hour lines | `border/default` |
 | Now line | `background/inverse`, so it stays clear over every bar colour |
 
@@ -308,6 +308,7 @@ Day grid          the same card, with the days as its axis
 - Bars by state: Done for what's done, Now for what runs now, Planned for what's planned, Later for later orders in a schedule, Reference plan for the plan to compare against, Downtime for planned downtime, Stop for a stop.
 - A delay joins the end of its bar: set the bar's Join to End and start the delay where the bar ends. Give the delay its bar's colour as its border, and its cause as its label when it fits.
 - Show as many hours as the view covers, labelled like 8AM. Shade alternate hours from the top of the axis and the past from under it. Centre the now tag in the axis and run its line to the last lane. {{decision:16 Dec 2026}}
+- The past is darker than the future in both modes: `chart/past-shade` is near-black at 5 % in light mode and black at 20 % in dark mode, one step below the lane in each (1.1:1). {{decision:22 Dec 2026}}
 - Draw a 1 px line at each hour after the first, from under the axis to the last lane, over the shading. {{decision:17 Dec 2026}}
 - Thresholds by tone: Danger for a maximum, Warning for a level to act at, Neutral for a minimum, Success for a target or a target band. {{decision:17 Dec 2026}}
 - In a day grid, group resources in area bands and key the outage types under the grid. Give each outage type a chart category, and an unplanned stop `chart/stop`, the red a timeline uses for a stop. {{decision:17 Dec 2026}}
@@ -332,6 +333,7 @@ Day grid          the same card, with the days as its axis
 
 | Date | Change |
 |---|---|
+| 22 Dec 2026 | The past is shaded in `chart/past-shade`, near-black at 5 % in light mode as before and black at 20 % in dark mode, so it is darker than the future in both modes. It was `text/primary` at 5 %, which turned white in dark mode and made the past lighter |
 | 18 Dec 2026 | On the even scale: a marker sits 4 above its lane's bars and a window 4 under them (both were 3) |
 | 17 Dec 2026 | Hour lines: a 1 px `border/default` line at each hour after the first, from under the axis to the last lane, as the desktop draws them. Thresholds: new Success tone for a target or a target band. Day grid: an unplanned stop is `chart/stop` |
 | 16 Dec 2026 | Alternate-hour shading runs through the axis as well as the lanes, as the desktop draws it; the past is still shaded under the axis only. The now tag sits in the middle of the axis (was at its top) |
