@@ -166,7 +166,7 @@
     {
       "slug": "logo", "name": "Logo", "group": "Images and icons", "status": "draft", "doc": "components/logo.md",
       "variants": "Two parts: the mark (AI=On) and the wordmark (AI=On / Off).",
-      "use": "The mark and the wordmark, “kaizen circularity AI”, in the drawer header and on the sign-in screen. In the drawer, the AI=Off wordmark sits beside the mark.",
+      "use": "The mark and the wordmark, “kaizen circularity AI”, in the drawer header and on the sign-in screen. In the drawer, on both platforms, the AI=Off wordmark sits beside the mark at 164 × 20.",
       "thumb": "<span class=\"ds-logo\" style=\"gap:10px\"><svg class=\"ds-logo-mark\" style=\"width:36px;height:36px\"><use href=\"assets/logo.svg#logo-mark\"/></svg><svg class=\"ds-logo-wordmark ds-logo-wordmark--plain\" style=\"width:140px;height:17.3px\"><use href=\"assets/logo.svg#logo-wordmark-plain\"/></svg></span>"
     },
     {

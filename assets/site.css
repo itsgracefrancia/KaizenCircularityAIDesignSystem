@@ -866,6 +866,7 @@ html.loading body { opacity: 0; animation: ds-reveal 0s 2.5s forwards; }
 .ds-logo-mark--39 { width: 39px; height: 39px; }
 .ds-logo-wordmark { flex: none; width: 219px; height: 24px; }
 .ds-logo-wordmark--plain { width: 194px; }
+.ds-logo-wordmark--164 { width: 164px; height: 20.29px; }
 .ds-avatar--default { width: 39px; height: 39px; font-size: 16px; }
 .ds-avatar--edit { position: relative; width: 34px; height: 34px; font-size: 16px; overflow: hidden; }
 .ds-avatar--edit::after { content: ""; position: absolute; inset: 0; background: var(--background-avatar-overlay); }

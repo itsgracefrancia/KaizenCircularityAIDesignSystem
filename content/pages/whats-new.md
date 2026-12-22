@@ -2,6 +2,10 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 22 Dec 2026
+
+- **The drawer's header is the logo on both platforms.** On the desktop it was the product's name; now it's the mark at 39 and the wordmark without AI at 164 × 20, 16 apart, as on the tablet. At its full 194 the wordmark doesn't fit beside the mark. [Navigation drawer](#/patterns/navigation-drawer)
+
 ## 21 Dec 2026
 
 - **Chart colours reach 3:1 in both modes.** Five categories get a darker light value (cyan, green, blue, light grey and yellow) and purple a lighter dark value, so every chart colour reaches 3:1 against a card. Numbers inside chart parts take `text/on-chart` where it reads better. [Colour](#/foundations/colour)
