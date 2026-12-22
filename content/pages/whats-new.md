@@ -4,6 +4,7 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 22 Dec 2026
 
+- **A date shows its year only when it isn't this year.** Dec 4, 9:05 AM this year, and Dec 4, 2025, 9:05 AM for another; without a time, Fri Dec 4 and Dec 4, 2025. A period always keeps its year: Jan 11–17, 2027. [Copy and content](#/foundations/content)
 - **The drawer's header is the logo on both platforms.** On the desktop it was the product's name; now it's the mark at 39 and the wordmark without AI at 164 × 20, 16 apart, as on the tablet. At its full 194 the wordmark doesn't fit beside the mark. [Navigation drawer](#/patterns/navigation-drawer)
 - **The past on a timeline is darker than the future in both modes.** A new token, `chart/past-shade`, shades it: near-black at 5 % in light mode, as before, and black at 20 % in dark mode, one step (1.1:1) below the lane in each. It was `text/primary` at 5 %, which turned white in dark mode and made the past lighter than the future. [Timeline](#/components/timeline)
 

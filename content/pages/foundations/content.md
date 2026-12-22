@@ -48,6 +48,7 @@ Numbers in fields; words in text. {{decision:14 Dec 2026}}
 | A date range | `11/09/26` → `12/01/26` | Jan 11–17, 2027 |
 | Hours on a chart axis | — | 8AM |
 
+- **Year:** a date shows its year only when it isn't this year: Dec 4, 9:05 AM, but Dec 4, 2025, 9:05 AM. Without a time, a date with a year drops its weekday: Fri Dec 4, but Dec 4, 2025. A period always keeps its year: Jan 11–17, 2027. {{decision:22 Dec 2026}}
 - Months in charts and month columns read Feb ’25 (with a right single quote).
 - The app-bar clock keeps its own format.
 - A week or a month picked in a [Date picker](#/components/date-picker) reads in words, since it isn't typed: Jan 11–17, 2027; January 2027. {{decision:14 Dec 2026}}
