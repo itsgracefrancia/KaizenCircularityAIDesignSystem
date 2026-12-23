@@ -136,6 +136,12 @@
           "use": "Rows, tags and unit boxes in inactive tables"
         },
         {
+          "name": "background/unavailable",
+          "light": "#fafafa",
+          "dark": "#222222",
+          "use": "A card or table row for something out of service"
+        },
+        {
           "name": "background/selected",
           "light": "#e8f3ff",
           "dark": "#38383a",
@@ -650,7 +656,7 @@
         {
           "name": "chart/past-shade",
           "light": "#191b1f a0.05",
-          "dark": "#000000 a0.2",
+          "dark": "#000000 a0.4",
           "use": "The past on a timeline, shaded up to the now line; darker than the future in both modes"
         },
         {

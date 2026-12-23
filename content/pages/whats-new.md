@@ -2,6 +2,11 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 23 Dec 2026
+
+- **The past on a timeline is darker still in dark mode.** `chart/past-shade` goes from black at 20 % to 40 %, so the past's hour bands are darker than the future's lanes too, as they already are in light mode. Light mode doesn't change. [Timeline](#/components/timeline)
+- **Something out of service has its own fill.** A new token, `background/unavailable`, fills its card or table row: #fafafa in light mode and #222222 in dark mode, a small step below the card in each. [Colour](#/foundations/colour)
+
 ## 22 Dec 2026
 
 - **A date shows its year only when it isn't this year.** Dec 4, 9:05 AM this year, and Dec 4, 2025, 9:05 AM for another; without a time, Fri Dec 4 and Dec 4, 2025. A period always keeps its year: Jan 11–17, 2027. [Copy and content](#/foundations/content)

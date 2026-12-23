@@ -15,11 +15,11 @@ lead: Colour comes from one set of tokens for the tablet and the desktop, with a
 
 | Group | What it colours |
 |---|---|
-| `background/` | Fills: the page; panels (the app bar, the navigation drawer, dialogs, side panels, menus); cards; table header and footer bands; inputs; chips; controls; hover and selected rows; disabled areas; tooltips (`inverse`); the dim behind dialogs (`scrim`). Each meaning's subtle tint and bold fill, the accent, and tracks. Toggle, radio and scrollbar parts |
+| `background/` | Fills: the page; panels (the app bar, the navigation drawer, dialogs, side panels, menus); cards; table header and footer bands; inputs; chips; controls; hover and selected rows; disabled areas; something out of service (`unavailable`); tooltips (`inverse`); the dim behind dialogs (`scrim`). Each meaning's subtle tint and bold fill, the accent, and tracks. Toggle, radio and scrollbar parts |
 | `text/` | Text: primary, secondary, tertiary, placeholder, disabled; on bold fills (`on-bold`) and on inverse surfaces (`inverse`); selected and control labels; links and their icons (`accent`); each meaning's text |
 | `icon/` | Icons and marks such as dots, markers and swatches: default, primary, on bold fills, and each meaning's mark |
 | `border/` | Strokes: default, subtle, divider, control, focus, invalid, the selected tab, the accent, and each meaning's 43 % tone border |
-| `chart/` | Data: categories 1 to 12, predicted values, target lines, below plan, far below, delays and hour shading |
+| `chart/` | Data: categories 1 to 12, predicted values, target lines, below plan, far below, delays, and the shading of hours and of the past |
 | `button/` | The top and bottom of each button gradient: primary, default, inverse and danger |
 | `shadow/`, `logo/` | The colours of the elevation styles; the logo |
 
