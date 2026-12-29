@@ -97,7 +97,7 @@ Tabs            a bar that fills its container: 2 to 5 tabs, hugging their label
 
 - **Keyboard:** Tab moves to the selected tab, then into its content. The arrow keys move between tabs, and the selection follows.
 - **Screen reader:** use `role="tablist"` with a name, `role="tab"` with `aria-selected` on each tab, and `role="tabpanel"` on the content, labelled by its tab.
-- **Contrast:** labels are 4.9:1 in light mode and 7.9:1 on a dark card (9.0:1 on a dark panel); the selected label is 17.2:1 and 14.4:1 (16.3:1). The underline is 3.5:1 against a light card and 4.4:1 against a dark one (5.0:1 on a dark panel), above the 3:1 graphics need. The rule is decorative (1.3:1 and 1.2:1): the bold label and the underline mark the selection.
+- **Contrast:** labels are 4.9:1 in light mode and 8.7:1 on a dark card (9.3:1 on a dark panel); the selected label is 17.2:1 and 15.9:1 (16.9:1). The underline is 3.5:1 against a light card and 4.9:1 against a dark one (5.2:1 on a dark panel), above the 3:1 graphics need. The rule is decorative (1.3:1 and 1.2:1): the bold label and the underline mark the selection.
 
 ## Related
 

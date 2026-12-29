@@ -99,7 +99,7 @@ Don't show a flow's steps with it: use a Progress tracker.
 
 - **Screen reader:** use `role="progressbar"`, named by its label, with `aria-valuenow` from 0 to 100. An indeterminate bar has no value. Announce when the process is done.
 - **Motion:** the indeterminate segment stops when reduced motion is on.
-- **Contrast:** against the card, the blue fill is 3.5:1 in light mode and 4.4:1 in dark. Known issues: against its track, the blue fill is 2.1:1 in light mode (2.8:1 in dark) and the green Success fill 1.3:1 (4.5:1 in dark), under the 3:1 graphics need; the label above the bar says how far it has got.
+- **Contrast:** against the card, the blue fill is 3.5:1 in light mode and 4.9:1 in dark. Known issues: against its track, the blue fill is 2.1:1 in light mode (2.8:1 in dark) and the green Success fill 1.3:1 (4.5:1 in dark), under the 3:1 graphics need; the label above the bar says how far it has got.
 
 ## Related
 

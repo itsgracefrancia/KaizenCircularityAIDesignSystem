@@ -119,7 +119,7 @@ A page number, and the current page, selected.
 
 - **Screen reader:** a `nav` named "Pagination". Name the page buttons "Page 3", and mark the current one `aria-current="page"`. The arrows are named First page, Previous page, Next page and Last page. Announce the new range after a change.
 - **Keyboard:** every control is in the tab order; disabled arrows are skipped.
-- **Contrast:** page numbers and the range are 4.9:1 in light mode and 9.7:1 in dark; the current page is 17.2:1 and 11:1.
+- **Contrast:** page numbers and the range are 4.9:1 in light mode and 9.7:1 in dark; the current page is 17.2:1 and 12.3:1.
 
 ## Related
 

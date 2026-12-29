@@ -93,7 +93,7 @@ Period navigator   hugs its parts, 10 apart (space/control-gap); Default 39 or C
 
 - **Keyboard:** Tab moves through Today, Previous, the period and Next; Enter or Space activates each.
 - **Screen reader:** name the arrows by the step they take, such as “Previous week” and “Next week”. The period is a button that opens a dialog (`aria-haspopup="dialog"`, with `aria-expanded` while the Calendar is open). Announce the new period after each step, with a polite live region.
-- **Contrast:** the period is 17.2:1 in light mode and 17.6:1 on the dark page (14.4:1 on a dark card); `expand_more` is 5.3:1 and 6.1:1 (5.0:1 on a dark card). For the buttons, see [Button](#/components/button).
+- **Contrast:** the period is 17.2:1 in light mode and 17.6:1 on the dark page (15.9:1 on a dark card); `expand_more` is 5.3:1 and 6.1:1 (5.6:1 on a dark card). For the buttons, see [Button](#/components/button).
 
 ## Related
 

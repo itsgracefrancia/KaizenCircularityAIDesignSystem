@@ -8,7 +8,7 @@ lead: Colour comes from one set of tokens for the tablet and the desktop, with a
 - A token's name says what it colours, then what it means: `background/danger-subtle`, `text/success`, `icon/warning`, `border/information`. Pick a token by its name, not by its hex. {{decision:14 Dec 2026}}
 - Tokens with the same value in both modes are one token. Each token's use says where it goes. {{decision:14 Dec 2026}}
 - Every fill, stroke and effect colour is a token. No raw hex. {{decision:16 Oct 2026}}
-- Dark mode uses neutral greys: a #191919 page with #2a2a2a cards, #202020 bars and #282828 inputs. {{decision:9 and 13 Oct 2026}}
+- Dark mode uses neutral greys: a #191919 page with #222222 cards, #1d1d1d bars, #212121 inputs and #131313 recessed boxes. {{decision:23 Dec 2026}}
 - Brand artwork (the logo, flags, QR codes) keeps the same value in every mode, on purpose.
 
 ## Groups

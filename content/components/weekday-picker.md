@@ -82,7 +82,7 @@ A chosen day is filled with the accent and has a white letter, as a chosen day i
 
 - **Keyboard:** each day is a button in the tab order; Enter or Space turns it on or off.
 - **Screen reader:** use buttons with `aria-pressed`, each named by its full day, such as “Monday”, because letters repeat (T, S). Group them with `role="group"` and the field's label, such as “Repeats on”.
-- **Contrast:** an off day's letter is 17.2:1 at the top of its fill and 15.7:1 at the bottom in light mode, and 12.6:1 and 14.7:1 in dark. An on day's fill is 3.5:1 against a light page and 5.4:1 against the dark page (4.4:1 on a dark card). Known issues: an on day's white letter is 3.5:1 on its fill in light mode and 3.2:1 in dark, as in the Date picker; an off day's border is 1.3:1 against a light page and 1.5:1 against the dark page (1.2:1 on a dark card), as the Default button's.
+- **Contrast:** an off day's letter is 17.2:1 at the top of its fill and 15.7:1 at the bottom in light mode, and 13.9:1 and 16.1:1 in dark. An on day's fill is 3.5:1 against a light page and 5.4:1 against the dark page (4.9:1 on a dark card). Known issues: an on day's white letter is 3.5:1 on its fill in light mode and 3.2:1 in dark, as in the Date picker; an off day's border is 1.3:1 against a light page and 1.4:1 against the dark page (1.2:1 on a dark card), as the Default button's.
 
 ## Related
 

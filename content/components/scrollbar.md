@@ -85,7 +85,7 @@ The thumb takes `text/secondary`, through `background/scrollbar`, as the desktop
 ## Accessibility
 
 - **Keyboard and screen reader:** the thumb is decorative; the area scrolls with a wheel, touch or the keyboard. Give a scroll area that holds nothing focusable `tabindex="0"` and a name, so keyboard users can reach it.
-- **Contrast:** the thumb is 4.9:1 on a light card and 7.9:1 on a dark one (4.6:1 and 7.3:1 on a table header, 9.0:1 on a dark panel), above the 3:1 graphics need.
+- **Contrast:** the thumb is 4.9:1 on a light card and 8.7:1 on a dark one (4.6:1 and 8.0:1 on a table header, 9.3:1 on a dark panel), above the 3:1 graphics need.
 
 ## Related
 

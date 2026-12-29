@@ -37,7 +37,7 @@ App icon   46 × 46, no fill
 ## Accessibility
 
 - Name the icon "Kaizen Circularity AI".
-- The mark keeps its own colours in both modes. Its blue K and AI are 5.1:1 on white (the light page and cards), 3.4:1 on the dark page and 2.8:1 on a dark card; the pale arrows are decorative.
+- The mark keeps its own colours in both modes. Its blue K and AI are 5.1:1 on white (the light page and cards), 3.4:1 on the dark page and 3.1:1 on a dark card; the pale arrows are decorative.
 
 ## Related
 

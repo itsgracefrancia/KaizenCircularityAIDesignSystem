@@ -141,7 +141,7 @@ Don't put a state in a badge: a state is a Lozenge.
 ## Accessibility
 
 - **Screen reader:** a number alone needs context. The label before it usually gives it ("Assigned, 3"); otherwise add words, such as "12 unread". Read 99+ as "more than 99".
-- **Contrast:** Neutral, Information, Success, Warning and Danger meet 4.5:1 in both modes (Warning is 4.7:1 in light mode; Danger 4.9:1 on a card in dark), and so do Success bold, Warning bold (5.2:1 in light mode) and Danger bold (4.8:1 in both modes). Known issue: Information bold is 3.5:1 in light mode and 3.2:1 in dark.
+- **Contrast:** Neutral, Information, Success, Warning and Danger meet 4.5:1 in both modes (Warning is 4.7:1 in light mode; Danger 5.4:1 on a card in dark), and so do Success bold, Warning bold (5.2:1 in light mode) and Danger bold (4.8:1 in both modes). Known issue: Information bold is 3.5:1 in light mode and 3.2:1 in dark.
 
 ## Content guidelines
 

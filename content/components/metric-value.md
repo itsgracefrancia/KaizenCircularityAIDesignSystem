@@ -198,7 +198,7 @@ Don't fill it red: Danger bold is for a live reading that needs action now.
 ## Accessibility
 
 - **Screen reader:** read the value and its unit together, such as “1,250 lb”, and the words that give its state.
-- **Contrast:** on a card, plain Neutral is 17.2:1 in light mode and 14.4:1 in dark; Information, Success and Danger are 6.4:1 in light mode and 5.7:1 or more in dark; Warning 5.2:1 and 7.1:1; the unit 4.9:1 and 7.9:1. Boxed, the value and the unit on the tint: Neutral 15.1:1 and 11.7:1, Information 5.3:1 and 5.4:1, Success 5.7:1 and 5.3:1, Warning 4.7:1 and 5.4:1, Danger 5.2:1 and 4.8:1. Danger bold is 4.8:1 in both modes.
+- **Contrast:** on a card, plain Neutral is 17.2:1 in light mode and 15.9:1 in dark; Information, Success and Danger are 6.4:1 in light mode and 6.3:1 or more in dark; Warning 5.2:1 and 7.8:1; the unit 4.9:1 and 8.7:1. Boxed, the value and the unit on the tint: Neutral 15.1:1 and 13.0:1, Information 5.3:1 and 5.9:1, Success 5.7:1 and 5.9:1, Warning 4.7:1 and 6.0:1, Danger 5.2:1 and 5.4:1. Danger bold is 4.8:1 in both modes.
 
 ## Related
 

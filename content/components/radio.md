@@ -69,7 +69,7 @@ There's no Disabled, Invalid or Required state. Inside a disabled menu row, the 
 
 - **Keyboard:** Tab moves into the set, to the checked option. The arrow keys move the choice.
 - **Screen reader:** group the options (`role="radiogroup"`) and give the group a name, such as "Verification method". Each option is named by its label.
-- **Contrast:** the checked radio meets 3:1. Known issue: in light mode the unchecked radio's border is 1.3:1, under the 3:1 that controls need. It's 4.9:1 in dark mode.
+- **Contrast:** the checked radio meets 3:1. Known issue: in light mode the unchecked radio's border is 1.3:1, under the 3:1 that controls need. It's 5.4:1 in dark mode.
 
 ## Related
 

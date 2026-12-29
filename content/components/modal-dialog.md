@@ -196,7 +196,7 @@ Don't confirm a finished action with a dialog: show a Flag.
 
 - **Keyboard:** focus moves into the dialog when it opens and stays there until it closes. Escape closes it, like Cancel, and focus returns to the control that opened it.
 - **Screen reader:** use `role="dialog"` with `aria-modal="true"`, named by its title. Name the close button “Close”. Give the Loading dialog `aria-busy="true"` and announce its title.
-- **Contrast:** the title and the body text are 17.2:1 in light mode and 16.3:1 in dark. In the Loading dialog the message is 4.9:1 in light mode and 9.0:1 in dark, and the spinner's arc is 3.5:1 and 5.0:1.
+- **Contrast:** the title and the body text are 17.2:1 in light mode and 16.9:1 in dark. In the Loading dialog the message is 4.9:1 in light mode and 9.3:1 in dark, and the spinner's arc is 3.5:1 and 5.2:1.
 
 ## Related
 

@@ -143,7 +143,7 @@ Legends only with a graph. A colour key under a table counts as a legend.
 ## Accessibility
 
 - **Screen reader:** the names are text, so they're read in order. Give the graph a text alternative with its values, as on the [KPI graph](#/components/kpi-graph).
-- **Contrast:** labels are 4.9:1 in light mode and 7.9:1 in dark on a card. A Tint chip's label is 4.6:1 or more on its tint in both modes (Warning 4.7:1 in light mode, Low 4.6:1). A marker has its series' colour: see the KPI graph's known issues.
+- **Contrast:** labels are 4.9:1 in light mode and 8.7:1 in dark on a card. A Tint chip's label is 4.6:1 or more on its tint in both modes (Warning 4.7:1 in light mode, Low 4.6:1). A marker has its series' colour: see the KPI graph's known issues.
 
 ## Related
 

@@ -93,7 +93,7 @@ A file that can't be used shows the way a field shows an error: the drop area's 
 
 - **Keyboard:** the link to browse opens the file chooser, so the field works without dragging. Tab reaches the link, or the close once a file is chosen.
 - **Screen reader:** name the link by what it does, such as “Browse for a plan file”, and the close by its file, such as “Remove plan_2027_01.xlsx”. Link the message with `aria-describedby`, and announce a chosen file or an error in a polite live region.
-- **Contrast:** the file's name is 17.2:1 in light mode and 14.4:1 on a dark card; its details are 4.9:1 and 7.9:1, and the message 6.4:1 and 5.7:1. On the drop area in dark mode, the prompt is 11.5:1 and the link 6.5:1. Known issues: on the drop area in light mode, the prompt is 4.4:1 and the link 3.2:1. The dashed border is 1.2:1 and 1.8:1, and the red border 1.9:1 and 2.4:1, under the 3:1 controls need, as a field's error border is.
+- **Contrast:** the file's name is 17.2:1 in light mode and 15.9:1 on a dark card; its details are 4.9:1 and 8.7:1, and the message 6.4:1 and 6.3:1. On the drop area in dark mode, the prompt is 10.2:1 and the link 5.7:1. Known issues: on the drop area in light mode, the prompt is 4.4:1 and the link 3.2:1. The dashed border is 1.2:1 and 1.4:1, and the red border 1.9:1 and 2.4:1, under the 3:1 controls need, as a field's error border is.
 
 ## Related
 

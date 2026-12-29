@@ -99,7 +99,7 @@ KPI tiles and graph cards are cards on both platforms: `background/card` with `e
 ## Accessibility
 
 - **Screen reader:** read the label, then the value: mark each tile up as a pair, such as a `dl` with the label as `dt`. In the app bar and the strip, read the label, the value and the target in that order.
-- **Contrast:** the label is 4.9:1 in light mode and 7.9:1 in dark on the card, and a plain value 17.2:1 and 14.4:1. Boxed values are as on [Metric value](#/components/metric-value). In the app bar, the label and the target are 4.9:1 and 9.0:1 on the panel; the values are 6.4:1 or more in light mode and 6.5:1 or more in dark.
+- **Contrast:** the label is 4.9:1 in light mode and 8.7:1 in dark on the card, and a plain value 17.2:1 and 15.9:1. Boxed values are as on [Metric value](#/components/metric-value). In the app bar, the label and the target are 4.9:1 and 9.3:1 on the panel; the values are 6.4:1 or more in light mode and 6.7:1 or more in dark.
 
 ## Related
 

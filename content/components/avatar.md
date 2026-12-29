@@ -79,7 +79,7 @@ Every variant: `background/chip` fill, a 1 px `border/default` border, radius 5,
 
 - **Screen reader:** an avatar next to the person's name is decorative: hide it. On its own, name it with the full name. When the avatar is a button, name it by what it does.
 - **Touch:** the app-bar avatar is 39 × 39, a full touch target.
-- **Contrast:** the initials are 15.7:1 on the avatar in light mode and 11.0:1 in dark. The edit icon is 3.1:1 on the Edit wash in light mode and 15.5:1 in dark, above the 3:1 icons need.
+- **Contrast:** the initials are 15.7:1 on the avatar in light mode and 12.3:1 in dark. The edit icon is 3.1:1 on the Edit wash in light mode and 16.3:1 in dark, above the 3:1 icons need.
 
 ## Related
 

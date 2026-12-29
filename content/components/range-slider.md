@@ -100,7 +100,7 @@ The control is 39 high on both platforms. With its label, a range slider is 64 h
 
 - **Keyboard:** each thumb takes focus. The arrow keys move it by one step, Page Up and Page Down by a larger step, and Home and End to the ends of the scale.
 - **Screen reader:** each thumb is a `role="slider"` with its minimum, maximum and current value, and a text value with the unit, such as “200 lb”. With two thumbs, name them after what they set, such as “Minimum weight” and “Maximum weight”.
-- **Contrast:** the label is 17.2:1 in light mode and 17.6:1 in dark; the value 4.9:1 and 9.7:1; the chosen part of the track 3.5:1 and 5.4:1; the now tick 4.9:1 on the chosen part and 13.4:1 on the track in light mode, 3.2:1 and 11.7:1 in dark. Known issues: the track is 1.3:1 in light mode and 1.5:1 in dark, and the thumb's border is 1.3:1 against the page in light mode, under the 3:1 controls need.
+- **Contrast:** the label is 17.2:1 in light mode and 17.6:1 in dark; the value 4.9:1 and 9.7:1; the chosen part of the track 3.5:1 and 5.4:1; the now tick 4.9:1 on the chosen part and 13.4:1 on the track in light mode, 3.2:1 and 13.0:1 in dark. Known issues: the track is 1.3:1 in light mode and 1.4:1 in dark, and the thumb's border is 1.3:1 against the page in light mode, under the 3:1 controls need.
 
 ## Related
 

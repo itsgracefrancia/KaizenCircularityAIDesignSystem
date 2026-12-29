@@ -46,7 +46,7 @@ The chip is 39 high on both platforms. Its title is `Heading`: 16/23 on the tabl
 ## Accessibility
 
 - **Screen reader:** the Chip is the page's main heading (`h1`). The page's document title should match it.
-- **Contrast:** the title is 15.7:1 in light mode and 11:1 in dark.
+- **Contrast:** the title is 15.7:1 in light mode and 12.3:1 in dark.
 
 ## Related
 

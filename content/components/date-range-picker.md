@@ -181,7 +181,7 @@ The same as the [Select](#/components/select): Placeholder, Filled, Focused, Dis
 
 - **Keyboard:** Tab moves to the preset, then to the dates. Enter or Space opens the menu or the calendar. In the calendar, the arrow keys move by day, Page Up and Page Down by month, Enter picks the start and then the end, and Escape closes it without a change.
 - **Screen reader:** name each part with its value: "Preset, Last 30 days" and "Dates, November 5 to December 4, 2026". Days are buttons named by their full date, in a grid; the range's length in the footer is announced when it changes.
-- **Contrast:** dates, names and codes meet 4.5:1. Known issues: weekday labels are 2.1:1 in light mode and 2.7:1 in dark; a start or end day's number is 3.5:1 on its fill; the field's border is 1.3:1 in light mode.
+- **Contrast:** dates, names and codes meet 4.5:1. Known issues: weekday labels are 2.1:1 in light mode and 2.8:1 in dark; a start or end day's number is 3.5:1 on its fill; the field's border is 1.3:1 in light mode.
 
 ## Content guidelines
 

@@ -65,7 +65,7 @@ Calculated values   a box at the end of a form: background/sunken, radius 5, pad
 ## Accessibility
 
 - **Screen reader:** group the values with `role="group"` and a name, such as “Calculated”, and announce changes in a polite live region, so people hear the new values as they edit the fields.
-- **Contrast:** values are 15.7:1 in light mode and 21.0:1 in dark; labels are 11.5:1 in dark. Known issue: labels are 4.4:1 in light mode on the box's grey, just under the 4.5:1 text needs.
+- **Contrast:** values are 15.7:1 in light mode and 18.6:1 in dark; labels are 10.2:1 in dark. Known issue: labels are 4.4:1 in light mode on the box's grey, just under the 4.5:1 text needs.
 
 ## Related
 

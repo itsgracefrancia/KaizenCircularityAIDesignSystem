@@ -88,7 +88,7 @@ A step not recorded yet is Pending, as the Progress tracker shows a step not rea
 ## Accessibility
 
 - **Screen reader:** use an ordered list, one item per step, with the time to the next step inside the step's item. Add a Pending step's state in text, such as “Shipped, not recorded yet”, since its dot is only colour.
-- **Contrast:** titles are 17.2:1 in light mode and 14.4:1 on a dark card. A Pending title, the sources and the times' labels are 4.9:1 and 7.9:1 (9.0:1 on a dark panel). A recorded step's dot is 3.5:1 against a light card and 4.4:1 against a dark one. Known issue: a Pending step's dot is 1.3:1 in light mode and 1.2:1 on a dark card (1.4:1 on a dark panel), as the Progress tracker's unvisited bar is; its grey title and the missing time also mark it.
+- **Contrast:** titles are 17.2:1 in light mode and 15.9:1 on a dark card. A Pending title, the sources and the times' labels are 4.9:1 and 8.7:1 (9.3:1 on a dark panel). A recorded step's dot is 3.5:1 against a light card and 4.9:1 against a dark one. Known issue: a Pending step's dot is 1.3:1 in light mode and 1.2:1 on a dark card (1.3:1 on a dark panel), as the Progress tracker's unvisited bar is; its grey title and the missing time also mark it.
 
 ## Related
 

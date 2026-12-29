@@ -110,7 +110,7 @@ A key to a value's ranges runs over more than a line, so it's a Popup, not a Too
 
 - **Keyboard:** the control that opens it is a button: Enter or Space opens the popup, and Escape closes it and returns focus to the control. A close, when shown, is a button in the tab order and does the same.
 - **Screen reader:** set `aria-expanded` on the control and point it to the popup with `aria-controls`. Give the popup `role="dialog"`, named by its title, or by its message when it has no title. Name the close button "Close".
-- **Contrast:** the title is 17.2:1 and the message 4.9:1 in light mode; 16.3:1 and 9.0:1 in dark. The Information icon is 3.5:1 and the Error icon 3.6:1 in light mode; the close is 5.3:1 (5.7:1 in dark). Known issue: the Warning icon is 1.9:1 in light mode, under the 3:1 icons need (7.3:1 in dark).
+- **Contrast:** the title is 17.2:1 and the message 4.9:1 in light mode; 16.9:1 and 9.3:1 in dark. The Information icon is 3.5:1 and the Error icon 3.6:1 in light mode; the close is 5.3:1 (5.9:1 in dark). Known issue: the Warning icon is 1.9:1 in light mode, under the 3:1 icons need (7.6:1 in dark).
 
 ## Related
 

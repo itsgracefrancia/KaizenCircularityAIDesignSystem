@@ -84,7 +84,7 @@ A chip opens its options in a [Dropdown menu](#/components/dropdown-menu): Check
 
 - **Keyboard:** the chip is a button that opens its menu; `close_small` is a separate button that clears the filter.
 - **Screen reader:** give the chip `aria-haspopup` and `aria-expanded`, and a name that includes its value, such as “Status, 2 selected”. Name the clear button “Clear Status”.
-- **Contrast:** the idle label is 4.9:1 in light mode and 8.1:1 in dark; the active label is 5.7:1 and 6.2:1; the icons meet 3:1. Known issues: the idle chip's border is 1.3:1 in light mode and 1.5:1 in dark, under the 3:1 controls need; the active value Tag's text is 4.3:1 in light mode and 4.0:1 in dark.
+- **Contrast:** the idle label is 4.9:1 in light mode and 8.9:1 in dark; the active label is 5.7:1 and 6.2:1, and the active value Tag's text 6.4:1 and 7.3:1; the icons meet 3:1. Known issue: the idle chip's border is 1.3:1 in light mode and 1.4:1 in dark, under the 3:1 controls need.
 
 ## Related
 
