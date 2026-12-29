@@ -89,7 +89,7 @@ Popover     180 to 420 wide (300 by default); hugs its height
 |---|---|
 | Position | 6 below its control, aligned to its left edge. When there isn't room below in the visible scroll area and there's more room above, 6 above it; if it fits neither way, the side with more room, no taller than that room, scrolling |
 | Background | None: the screen stays in view |
-| Closing | Cancel, the close or Escape close it without saving; the action saves and closes it |
+| Closing | Cancel, the close or Escape close it without saving; the action saves and closes it. A click outside doesn't close it |
 
 # Usage
 
@@ -103,6 +103,7 @@ Cancel at the left and the action at the right, as in dialog footers.
 - A longer form, or one that needs full attention, is a [Modal dialog](#/components/modal-dialog). A task on an item beside the page is a [Panel](#/components/panel).
 - A list of actions that run at once is a [Dropdown menu](#/components/dropdown-menu). A popover's list is a choice that its action confirms.
 - A message with no controls is a [Popup](#/components/popup).
+- A click outside doesn't close it, so nothing typed is lost. {{decision:29 Dec 2026}}
 
 :::do
 <div class="ds-popover" style="width:220px"><div class="ds-popover__head"><span>Rename</span></div><div class="ds-popover__foot"><button class="ds-btn ds-btn--compact">Cancel</button><button class="ds-btn ds-btn--primary ds-btn--compact">Save</button></div></div>
@@ -138,5 +139,6 @@ Don't put both buttons at the right.
 
 | Date | Change |
 |---|---|
+| 29 Dec 2026 | The rule for closing says that a click outside doesn't close it |
 | 18 Dec 2026 | Where it opens is worded as for menus: 6 above its control when there isn't room below and there's more room above; if it fits neither way, the side with more room |
 | 14 Dec 2026 | First version: Form and List, for the tablet and the desktop |

@@ -2,6 +2,15 @@
 title: Decisions log
 lead: Dated decisions about the design system, newest first. Each one is also on the page it changes.
 ---
+## 29 Dec 2026
+
+- **Which day a week starts on.** A calendar for a day or a range starts its weeks on Sunday. The week calendar and the Weekday picker start on Monday, as the week numbers do. [Calendar](#/components/calendar) · [Weekday picker](#/components/weekday-picker)
+- **Three rules confirmed.** A Popover stays open on a click outside, so nothing typed is lost. Upload stays disabled until a usable file is chosen. Low keeps its own blue, apart from Information's. [Popover](#/components/popover) · [File upload](#/components/file-upload) · [Colour](#/foundations/colour)
+- **`background/avatar` is removed.** The Avatar became a light tile on 19 Dec, and nothing uses the old blue any more. Use `background/chip`. [Avatar](#/components/avatar)
+- **Colour and label rules confirmed.** Light mode has a white page. AI has two violets, the darker one for text. The filled Danger button darkens slightly downwards. Links and their icons share one blue. Bold lozenges have no border, Large lozenges are 26 high on both platforms, a Category lozenge's dot takes a chart colour, and AI lozenges are violet. Badges are 20 high on the tablet and 22 on the desktop. Grey lozenge text stays 4.3:1 in light mode, a known issue. [Colour](#/foundations/colour) · [Lozenge](#/components/lozenge) · [Badge](#/components/badge)
+- **The remaining December rules are confirmed** as the pages give them: pop-ups, fields, charts, navigation, typography and spacing. [Components](#/components) · [Foundations](#/foundations)
+- **A gauge's track stays as it is,** `background/tab-strip`. It's 1.1:1 on a card, now listed as a known issue. [KPI graph](#/components/kpi-graph)
+
 ## 23 Dec 2026
 
 - **Dark mode is darker.** Cards go from #2a2a2a to #222222 on the same #191919 page, and the other raised surfaces move down with them: bars and panels #1d1d1d, inputs #212121, table headers #292929, chips #353535, lines #313133. Recessed boxes (`background/sunken`) go from black to #131313, the same small step below a panel as in light mode. Text on a card gains contrast: primary text goes from 14.4:1 to 15.9:1. Light mode doesn't change. [Colour](#/foundations/colour)
