@@ -9,13 +9,13 @@ An axis, a lane per unit, bars for spans of time, markers for moments, the now l
 
 ```example Timeline {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="Four lanes from 8AM to 4PM; the time is 10:15AM. Unit A: batch 101 done at 9:30AM, delivery A-101 done; batch 102 runs until 11:00AM; batch 103 planned, with delivery A-103 at 12:45PM; batch 104 later, with a window from 1:00PM to 2:30PM. Unit B: a stop from 8:00AM to 8:45AM, then batch 202 runs until 10:30AM and is delayed until 11:15AM; batch 203 planned. Unit C: batch 301 done at 9:15AM, cleaning until 10:45AM, batch 302 planned, maintenance from 1:30PM to 3:30PM. Unit A plan: the four batches as planned.">
+<div class="ds-timeline" role="img" aria-label="Four lanes from 8AM to 4PM; the time is 10:15 AM. Unit A: batch 101 done at 9:30 AM, delivery A-101 done; batch 102 runs until 11:00 AM; batch 103 planned, with delivery A-103 at 12:45 PM; batch 104 later, with a window from 1:00 PM to 2:30 PM. Unit B: a stop from 8:00 AM to 8:45 AM, then batch 202 runs until 10:30 AM and is delayed until 11:15 AM; batch 203 planned. Unit C: batch 301 done at 9:15 AM, cleaning until 10:45 AM, batch 302 planned, maintenance from 1:30 PM to 3:30 PM. Unit A plan: the four batches as planned.">
 <div class="ds-timeline__row ds-timeline__row--axis"><span class="ds-timeline__label">Unit</span><span class="ds-timeline__hours"><span>8AM</span><span>9AM</span><span>10AM</span><span>11AM</span><span>12PM</span><span>1PM</span><span>2PM</span><span>3PM</span></span></div>
 <div class="ds-timeline__row ds-timeline__row--tall"><span class="ds-timeline__label">Unit A</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--done" style="left:calc(0% + 1px);width:calc(18.75% - 2px)">Batch 101</span><span class="ds-tl-bar ds-tl-bar--now" style="left:calc(18.75% + 1px);width:calc(18.75% - 2px)">Batch 102</span><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(40.625% + 1px);width:calc(18.75% - 2px)">Batch 103</span><span class="ds-tl-bar ds-tl-bar--later" style="left:calc(62.5% + 1px);width:calc(18.75% - 2px)">Batch 104</span><span class="ds-tl-marker ds-tl-marker--done" style="left:18.75%">A-101</span><span class="ds-tl-marker" style="left:59.375%">A-103</span><span class="ds-tl-window" style="left:calc(62.5% + 1px);width:calc(18.75% - 2px)"></span></span></div>
 <div class="ds-timeline__row"><span class="ds-timeline__label">Unit B</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--stop" style="left:calc(0% + 1px);width:calc(9.375% - 2px)">Stop</span><span class="ds-tl-bar ds-tl-bar--now ds-tl-bar--join-end" style="left:calc(9.375% + 1px);width:calc(21.875% - 2px)">Batch 202</span><span class="ds-tl-delay" style="left:calc(31.25% - 1px);width:9.375%">Delay</span><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(43.75% + 1px);width:calc(18.75% - 2px)">Batch 203</span></span></div>
 <div class="ds-timeline__row"><span class="ds-timeline__label">Unit C</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--done" style="left:calc(0% + 1px);width:calc(15.625% - 2px)">Batch 301</span><span class="ds-tl-bar ds-tl-bar--downtime" style="left:calc(15.625% + 1px);width:calc(18.75% - 2px)">Cleaning</span><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(37.5% + 1px);width:calc(18.75% - 2px)">Batch 302</span><span class="ds-tl-bar ds-tl-bar--downtime" style="left:calc(68.75% + 1px);width:calc(25% - 2px)">Maintenance</span></span></div>
 <div class="ds-timeline__row"><span class="ds-timeline__label">Unit A plan</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(0% + 1px);width:calc(15.625% - 2px)">Batch 101</span><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(15.625% + 1px);width:calc(18.75% - 2px)">Batch 102</span><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(37.5% + 1px);width:calc(18.75% - 2px)">Batch 103</span><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(59.375% + 1px);width:calc(18.75% - 2px)">Batch 104</span></span></div>
-<span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.125);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.375);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.625);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.875);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade ds-timeline__shade--past" style="left:calc(var(--tl-x) + var(--tl-w) * 0);width:calc(var(--tl-w) * 0.28125)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.125)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.25)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.375)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.5)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.625)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.75)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.875)"></span><span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15AM</span><span class="ds-tl-now__line"></span></span>
+<span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.125);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.375);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.625);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade" style="left:calc(var(--tl-x) + var(--tl-w) * 0.875);width:calc(var(--tl-w) * 0.125)"></span><span class="ds-timeline__shade ds-timeline__shade--past" style="left:calc(var(--tl-x) + var(--tl-w) * 0);width:calc(var(--tl-w) * 0.28125)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.125)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.25)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.375)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.5)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.625)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.75)"></span><span class="ds-tl-hourline" style="left:calc(var(--tl-x) + var(--tl-w) * 0.875)"></span><span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15 AM</span><span class="ds-tl-now__line"></span></span>
 </div><div class="ds-legend" style="margin-top:10px"><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-done)"></span>Done</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-now)"></span>Now</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-planned)"></span>Planned</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-downtime)"></span>Downtime</span><span class="ds-legend__item"><span class="ds-legend__mark" style="background:var(--chart-stop)"></span>Stop</span></div>
 </div>
 ```
@@ -30,7 +30,7 @@ What's done.
 
 ```example Done bar {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="A done bar: Batch 101 from 8:30AM to 11:30AM">
+<div class="ds-timeline" role="img" aria-label="A done bar: Batch 101 from 8:30 AM to 11:30 AM">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Done</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--done" style="left:calc(6.25% + 1px);width:calc(37.5% - 2px)">Batch 101</span></span></div>
 </div>
 </div>
@@ -42,7 +42,7 @@ What runs now.
 
 ```example Now bar {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="A now bar: Batch 102 from 8:30AM to 11:30AM">
+<div class="ds-timeline" role="img" aria-label="A now bar: Batch 102 from 8:30 AM to 11:30 AM">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Now</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--now" style="left:calc(6.25% + 1px);width:calc(37.5% - 2px)">Batch 102</span></span></div>
 </div>
 </div>
@@ -54,7 +54,7 @@ What's planned next.
 
 ```example Planned bar {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="A planned bar: Batch 103 from 8:30AM to 11:30AM">
+<div class="ds-timeline" role="img" aria-label="A planned bar: Batch 103 from 8:30 AM to 11:30 AM">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Planned</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(6.25% + 1px);width:calc(37.5% - 2px)">Batch 103</span></span></div>
 </div>
 </div>
@@ -66,7 +66,7 @@ Later orders in a schedule: Planned at 50 %.
 
 ```example Later bar {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="A later bar: Batch 104 from 8:30AM to 11:30AM">
+<div class="ds-timeline" role="img" aria-label="A later bar: Batch 104 from 8:30 AM to 11:30 AM">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Later</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--later" style="left:calc(6.25% + 1px);width:calc(37.5% - 2px)">Batch 104</span></span></div>
 </div>
 </div>
@@ -78,7 +78,7 @@ The plan to compare against: no fill and a dashed outline.
 
 ```example Reference plan bar {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="A reference plan bar: Batch 101 from 8:30AM to 11:30AM">
+<div class="ds-timeline" role="img" aria-label="A reference plan bar: Batch 101 from 8:30 AM to 11:30 AM">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Reference plan</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--plan" style="left:calc(6.25% + 1px);width:calc(37.5% - 2px)">Batch 101</span></span></div>
 </div>
 </div>
@@ -90,7 +90,7 @@ Planned downtime.
 
 ```example Downtime bar {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="A downtime bar: Cleaning from 8:30AM to 11:30AM">
+<div class="ds-timeline" role="img" aria-label="A downtime bar: Cleaning from 8:30 AM to 11:30 AM">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Downtime</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--downtime" style="left:calc(6.25% + 1px);width:calc(37.5% - 2px)">Cleaning</span></span></div>
 </div>
 </div>
@@ -102,7 +102,7 @@ A stop.
 
 ```example Stop bar {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="A stop bar: Stop from 8:30AM to 11:30AM">
+<div class="ds-timeline" role="img" aria-label="A stop bar: Stop from 8:30 AM to 11:30 AM">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Stop</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--stop" style="left:calc(6.25% + 1px);width:calc(37.5% - 2px)">Stop</span></span></div>
 </div>
 </div>
@@ -113,7 +113,7 @@ A stop.
 A delay joins the end of its bar for as long as it lasts. The bar's end corners are square (Join: End) and so are the delay's start corners, so the two read as one. The delay's border takes its bar's colour, and its cause sits inside.
 
 ```example Delay {block}
-<div class="ds-timeline" role="img" aria-label="Batch 202 runs from 8:30AM to 10:30AM and is delayed until 11:30AM. Batch 203 is planned from 8:30AM to 10:30AM, with a late load delaying it until 11:30AM.">
+<div class="ds-timeline" role="img" aria-label="Batch 202 runs from 8:30 AM to 10:30 AM and is delayed until 11:30 AM. Batch 203 is planned from 8:30 AM to 10:30 AM, with a late load delaying it until 11:30 AM.">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Now</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--now ds-tl-bar--join-end" style="left:calc(6.25% + 1px);width:calc(25% - 2px)">Batch 202</span><span class="ds-tl-delay" style="left:calc(31.25% - 1px);width:12.5%">Delay</span></span></div>
 <div class="ds-timeline__row"><span class="ds-timeline__label">Planned</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--planned ds-tl-bar--join-end" style="left:calc(6.25% + 1px);width:calc(25% - 2px)">Batch 203</span><span class="ds-tl-delay" style="left:calc(31.25% - 1px);width:12.5%;--tl-join:var(--chart-planned)">Late load</span></span></div>
 </div>
@@ -124,7 +124,7 @@ A delay joins the end of its bar for as long as it lasts. The bar's end corners 
 A window, such as when something can be filled: a strip under the lane's bars, from the window's start to its end. Now or Planned.
 
 ```example Windows {block}
-<div class="ds-timeline" role="img" aria-label="A now window from 8:30AM to 11:30AM under batch 102, and a planned window from 12:00PM to 3:00PM under batch 103.">
+<div class="ds-timeline" role="img" aria-label="A now window from 8:30 AM to 11:30 AM under batch 102, and a planned window from 12:00 PM to 3:00 PM under batch 103.">
 <div class="ds-timeline__row"><span class="ds-timeline__label">Now</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--now" style="left:calc(6.25% + 1px);width:calc(25% - 2px)">Batch 102</span><span class="ds-tl-window ds-tl-window--now" style="left:calc(6.25% + 1px);width:calc(37.5% - 2px)"></span></span></div>
 <div class="ds-timeline__row"><span class="ds-timeline__label">Planned</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(50% + 1px);width:calc(18.75% - 2px)">Batch 103</span><span class="ds-tl-window" style="left:calc(50% + 1px);width:calc(37.5% - 2px)"></span></span></div>
 </div>
@@ -135,7 +135,7 @@ A window, such as when something can be filled: a strip under the lane's bars, f
 A moment, such as a delivery: the triangle's point marks the time, and its label sits above. Done, Now or Planned.
 
 ```example Markers {block}
-<div class="ds-timeline" role="img" aria-label="Three deliveries: A-101 done at 9:30AM, A-102 now at 11:00AM, A-103 planned at 12:45PM.">
+<div class="ds-timeline" role="img" aria-label="Three deliveries: A-101 done at 9:30 AM, A-102 now at 11:00 AM, A-103 planned at 12:45 PM.">
 <div class="ds-timeline__row ds-timeline__row--tall"><span class="ds-timeline__label">Markers</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--done" style="left:calc(0% + 1px);width:calc(18.75% - 2px)">Batch 101</span><span class="ds-tl-bar ds-tl-bar--now" style="left:calc(18.75% + 1px);width:calc(18.75% - 2px)">Batch 102</span><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(40.625% + 1px);width:calc(18.75% - 2px)">Batch 103</span><span class="ds-tl-marker ds-tl-marker--done" style="left:18.75%">A-101</span><span class="ds-tl-marker ds-tl-marker--now" style="left:37.5%">A-102</span><span class="ds-tl-marker" style="left:59.375%">A-103</span></span></div>
 </div>
 ```
@@ -145,10 +145,10 @@ A moment, such as a delivery: the triangle's point marks the time, and its label
 The current time. The tag shows Now or the time and sits in the middle of the axis; the line runs from it to the last lane. The past is shaded up to it.
 
 ```example Now line {block}
-<div class="ds-timeline" role="img" aria-label="Unit A ran batch 101 until 10:15AM, the current time, and batch 102 is planned until 12:00PM.">
+<div class="ds-timeline" role="img" aria-label="Unit A ran batch 101 until 10:15 AM, the current time, and batch 102 is planned until 12:00 PM.">
 <div class="ds-timeline__row ds-timeline__row--axis"><span class="ds-timeline__label">Unit</span><span class="ds-timeline__hours"><span>8AM</span><span>9AM</span><span>10AM</span><span>11AM</span><span>12PM</span><span>1PM</span><span>2PM</span><span>3PM</span></span></div>
 <div class="ds-timeline__row"><span class="ds-timeline__label">Unit A</span><span class="ds-timeline__track"><span class="ds-tl-bar ds-tl-bar--done" style="left:calc(0% + 1px);width:calc(28.125% - 2px)">Batch 101</span><span class="ds-tl-bar ds-tl-bar--planned" style="left:calc(28.125% + 1px);width:calc(21.875% - 2px)">Batch 102</span></span></div>
-<span class="ds-timeline__shade ds-timeline__shade--past" style="left:calc(var(--tl-x) + var(--tl-w) * 0);width:calc(var(--tl-w) * 0.28125)"></span><span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15AM</span><span class="ds-tl-now__line"></span></span>
+<span class="ds-timeline__shade ds-timeline__shade--past" style="left:calc(var(--tl-x) + var(--tl-w) * 0);width:calc(var(--tl-w) * 0.28125)"></span><span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15 AM</span><span class="ds-tl-now__line"></span></span>
 </div>
 ```
 
@@ -158,10 +158,10 @@ A value over time inside a timeline: the line is solid up to now and dashed afte
 
 ```example Value lane {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="Level from 8AM to 4PM against a maximum, a minimum to start and a minimum. It rose to just under the minimum to start by 10:15AM, the current time, and is forecast to reach it before 2 loads at 11:50AM and again before 2 loads at 1:50PM.">
+<div class="ds-timeline" role="img" aria-label="Level from 8AM to 4PM against a maximum, a minimum to start and a minimum. It rose to just under the minimum to start by 10:15 AM, the current time, and is forecast to reach it before 2 loads at 11:50 AM and again before 2 loads at 1:50 PM.">
 <div class="ds-timeline__row ds-timeline__row--axis"><span class="ds-timeline__label">Value</span><span class="ds-timeline__hours"><span>8AM</span><span>9AM</span><span>10AM</span><span>11AM</span><span>12PM</span><span>1PM</span><span>2PM</span><span>3PM</span></span></div>
-<div class="ds-timeline__row ds-timeline__row--value"><span class="ds-timeline__label">Level</span><span class="ds-timeline__track"><span class="ds-tl-threshold ds-tl-threshold--danger" style="top:18px"><span>Max</span></span><span class="ds-tl-threshold ds-tl-threshold--warning" style="top:44px"><span>Min to start</span></span><span class="ds-tl-threshold" style="top:70px"><span>Min</span></span><svg class="ds-tl-line" viewBox="0 0 800 96" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,62.0 50.0,57.0 100.0,51.0 150.0,46.0 200.0,42.0 225.0,40.0" style="fill:none;stroke:var(--chart-category-1);stroke-width:2;stroke-linejoin:round;vector-effect:non-scaling-stroke"/><polyline points="225.0,40.0 300.0,32.0 383.3,27.0 385.0,56.0 500.0,44.0 583.3,33.0 585.0,60.0 800.0,47.0" style="fill:none;stroke:var(--chart-category-1);stroke-width:2;stroke-dasharray:6 4;stroke-linejoin:round;vector-effect:non-scaling-stroke"/></svg><span class="ds-tl-event" style="left:47.9167%;--ev-h:43px"><i></i>2 loads · 11:50AM</span><span class="ds-tl-event" style="left:72.9167%;--ev-h:37px"><i></i>2 loads · 1:50PM</span></span></div>
-<span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15AM</span><span class="ds-tl-now__line"></span></span>
+<div class="ds-timeline__row ds-timeline__row--value"><span class="ds-timeline__label">Level</span><span class="ds-timeline__track"><span class="ds-tl-threshold ds-tl-threshold--danger" style="top:18px"><span>Max</span></span><span class="ds-tl-threshold ds-tl-threshold--warning" style="top:44px"><span>Min to start</span></span><span class="ds-tl-threshold" style="top:70px"><span>Min</span></span><svg class="ds-tl-line" viewBox="0 0 800 96" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,62.0 50.0,57.0 100.0,51.0 150.0,46.0 200.0,42.0 225.0,40.0" style="fill:none;stroke:var(--chart-category-1);stroke-width:2;stroke-linejoin:round;vector-effect:non-scaling-stroke"/><polyline points="225.0,40.0 300.0,32.0 383.3,27.0 385.0,56.0 500.0,44.0 583.3,33.0 585.0,60.0 800.0,47.0" style="fill:none;stroke:var(--chart-category-1);stroke-width:2;stroke-dasharray:6 4;stroke-linejoin:round;vector-effect:non-scaling-stroke"/></svg><span class="ds-tl-event" style="left:47.9167%;--ev-h:43px"><i></i>2 loads · 11:50 AM</span><span class="ds-tl-event" style="left:72.9167%;--ev-h:37px"><i></i>2 loads · 1:50 PM</span></span></div>
+<span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15 AM</span><span class="ds-tl-now__line"></span></span>
 </div><div class="ds-legend" style="margin-top:10px"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--line"></span>Actual</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--chart-category-1)"></span>Forecast</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--icon-danger)"></span>Max</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--icon-warning)"></span>Min to start</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--text-secondary)"></span>Min</span></div>
 </div>
 ```
@@ -172,10 +172,10 @@ A target or a target band on a value lane is a Success threshold, labelled with 
 
 ```example Target {block}
 <div>
-<div class="ds-timeline" role="img" aria-label="Temperature from 8AM to 4PM against a target band of 70 to 75. It rose to just under the target by 10:15AM, the current time, and is forecast to stay just under it.">
+<div class="ds-timeline" role="img" aria-label="Temperature from 8AM to 4PM against a target band of 70 to 75. It rose to just under the target by 10:15 AM, the current time, and is forecast to stay just under it.">
 <div class="ds-timeline__row ds-timeline__row--axis"><span class="ds-timeline__label">Value</span><span class="ds-timeline__hours"><span>8AM</span><span>9AM</span><span>10AM</span><span>11AM</span><span>12PM</span><span>1PM</span><span>2PM</span><span>3PM</span></span></div>
 <div class="ds-timeline__row ds-timeline__row--value"><span class="ds-timeline__label">Temperature</span><span class="ds-timeline__track"><span class="ds-tl-threshold ds-tl-threshold--success" style="top:36px"><span>70–75</span></span><svg class="ds-tl-line" viewBox="0 0 800 96" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,70.0 50.0,64.0 100.0,57.0 150.0,50.0 200.0,45.0 225.0,43.0" style="fill:none;stroke:var(--chart-category-1);stroke-width:2;stroke-linejoin:round;vector-effect:non-scaling-stroke"/><polyline points="225.0,43.0 300.0,41.0 400.0,42.0 500.0,40.0 600.0,41.0 700.0,42.0 800.0,41.0" style="fill:none;stroke:var(--chart-category-1);stroke-width:2;stroke-dasharray:6 4;stroke-linejoin:round;vector-effect:non-scaling-stroke"/></svg></span></div>
-<span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15AM</span><span class="ds-tl-now__line"></span></span>
+<span class="ds-tl-now" style="left:calc(var(--tl-x) + var(--tl-w) * 0.28125)"><span class="ds-tl-now__tag">10:15 AM</span><span class="ds-tl-now__line"></span></span>
 </div><div class="ds-legend" style="margin-top:10px"><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--line"></span>Actual</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--chart-category-1)"></span>Forecast</span><span class="ds-legend__item"><span class="ds-legend__mark ds-legend__mark--dashed" style="--mk:var(--icon-success)"></span>Target</span></div>
 </div>
 ```
@@ -186,7 +186,7 @@ Outages by resource and day. Resources sit in area bands, and each outage takes 
 
 ```example Day grid {block}
 <div>
-<div class="ds-timeline ds-timeline--grid" style="--tl-units:6" role="img" aria-label="Outages from Monday January 11 to Friday January 15; today is Wednesday January 13, 10:15AM. Area A: Resource 1, maintenance from Monday 8AM to Tuesday 8PM, ended; Resource 2, an unplanned stop on Tuesday from 12AM to 8PM, ended, and inspection today from 6AM to 6PM. Area B: Resource 3, maintenance from Thursday 12AM to Friday 12PM; Resource 4, inspection all Tuesday, ended, and maintenance on Friday from 6AM to 6PM, repeating.">
+<div class="ds-timeline ds-timeline--grid" style="--tl-units:6" role="img" aria-label="Outages from Monday January 11 to Friday January 15; today is Wednesday January 13, 10:15 AM. Area A: Resource 1, maintenance from Monday 8AM to Tuesday 8PM, ended; Resource 2, an unplanned stop on Tuesday from 12AM to 8PM, ended, and inspection today from 6AM to 6PM. Area B: Resource 3, maintenance from Thursday 12AM to Friday 12PM; Resource 4, inspection all Tuesday, ended, and maintenance on Friday from 6AM to 6PM, repeating.">
 <div class="ds-timeline__row ds-timeline__row--days"><span class="ds-timeline__label">Resource</span><span class="ds-timeline__days"><span class="ds-tl-day ds-tl-day--past">Mon<b>Jan 11</b></span><span class="ds-tl-day ds-tl-day--past">Tue<b>Jan 12</b></span><span class="ds-tl-day ds-tl-day--today"><span class="ds-tl-day__date">Wed Jan <span class="ds-badge ds-badge--information-bold">13</span></span></span><span class="ds-tl-day">Thu<b>Jan 14</b></span><span class="ds-tl-day">Fri<b>Jan 15</b></span></span></div>
 <div class="ds-timeline__row ds-timeline__row--band"><span class="ds-timeline__label">Area A</span></div>
 <div class="ds-timeline__row ds-timeline__row--resource"><span class="ds-timeline__label">Resource 1</span><span class="ds-timeline__track"><span class="ds-tl-outage ds-tl-outage--ended" style="left:5.5556%;width:25%">Mon 8AM–Tue 8PM</span></span></div>
@@ -315,7 +315,7 @@ Day grid          the same card, with the days as its axis
 
 ## Accessibility
 
-- **Screen reader:** give the timeline a text alternative that lists each span with its lane, times and meaning, such as “Unit B stopped from 8:00AM to 8:45AM”. Bars carry their names inside, and markers their labels.
+- **Screen reader:** give the timeline a text alternative that lists each span with its lane, times and meaning, such as “Unit B stopped from 8:00 AM to 8:45 AM”. Bars carry their names inside, and markers their labels.
 - **Not colour alone:** bars carry their names and the legend names the states; a delay has its stripes and its cause; outages have their times and the key.
 - **Contrast:** axis labels are 4.6:1 in light mode and 8.0:1 in dark (4.5:1 and 6.9:1 under an hour's shading, which lies over them); lane labels 17.2:1 and 15.9:1; the now line 17.2:1 and 15.9:1. Hour lines are decorative (1.3:1 in light mode, 1.2:1 in dark): the axis labels carry the hours. Names inside bars are 7.8:1 on Done, 4.9:1 on Now, 10.2:1 on Planned, 13.4:1 on Later, 4.9:1 on Reference plan, 9.1:1 on Downtime and 4.8:1 on Stop in light mode, and 4.8:1 or more in dark. A delay's cause is 8.6:1 on its stripes (7.8:1 in dark). Against a lane, the Now and Stop bars are 3.5:1 and 4.8:1 in light mode (4.9:1 and 3.3:1 in dark); markers are 6.4:1 (Done), 3.5:1 (Now) and 17.2:1 (Planned), and 4.9:1 or more in dark. Thresholds: Danger 3.6:1, Neutral 4.9:1 (4.6:1 and 8.7:1 in dark). Outage times: 4.6:1 on `chart/category-4` (5.8:1 in dark), 4.9:1 on `chart/category-3` in light mode, and 4.8:1 on `chart/stop` in both modes.
 - **Known issues:** in light mode the Done, Downtime and Planned bars are 2.2:1, 1.9:1 and 1.7:1 against a lane and Later 1.3:1 (Planned and Later stay under 3:1 in dark), under the 3:1 graphics need; their names and the legend carry the meaning. The Warning and Success thresholds are 1.9:1 and 2.2:1 in light mode (7.1:1 and 7.9:1 in dark). The time on a `chart/category-3` outage is 3.8:1 in dark mode. An ended outage's time fades with it, to 1.5:1–2.6:1. A Reference plan name over the shaded past is 4.4:1 in light mode.
@@ -333,6 +333,7 @@ Day grid          the same card, with the days as its axis
 
 | Date | Change |
 |---|---|
+| 29 Dec 2026 | Times in text have a space, as Copy and content asks: 10:15 AM (they had none) |
 | 23 Dec 2026 | The past is darker in dark mode: `chart/past-shade` goes from black at 20 % to 50 %, as the lanes themselves are darker too. At 20 % the past's hour bands were still lighter than the future's lanes |
 | 22 Dec 2026 | The past is shaded in `chart/past-shade`, near-black at 5 % in light mode as before and black at 20 % in dark mode, so it is darker than the future in both modes. It was `text/primary` at 5 %, which turned white in dark mode and made the past lighter |
 | 18 Dec 2026 | On the even scale: a marker sits 4 above its lane's bars and a window 4 under them (both were 3) |
