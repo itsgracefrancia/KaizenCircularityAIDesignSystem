@@ -87,7 +87,7 @@ A file that can't be used shows the way a field shows an error: the drop area's 
 - Name the file type in the prompt, such as (.xlsx), and in the message when a file can't be used.
 - Once the file is read, show what it holds under its name, so people can check it's the right one.
 - The close removes the file and brings the drop area back.
-- In a dialog, keep the action that sends the file, such as Upload, disabled until a usable file is chosen.
+- In a dialog, keep the action that sends the file, such as Upload, disabled until a usable file is chosen. {{decision:29 Dec 2026}}
 
 ## Accessibility
 

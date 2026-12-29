@@ -175,6 +175,7 @@ The Calendar picks a week or a month as well as a day. The Date picker opens it,
 :::
 
 - The Calendar opens from a field. Don't put it on a page on its own.
+- A calendar for a day or a range starts its weeks on Sunday. The week calendar starts on Monday, as its week numbers do. {{decision:29 Dec 2026}}
 - Week: picking a row selects the whole week, Monday to Sunday. Month: picking a month selects it.
 - One month for a single date: picking a day sets it and closes the calendar. Two months for a range: Apply sets the range, Cancel leaves it as it was.
 - Disable days that can't be picked rather than hiding them.

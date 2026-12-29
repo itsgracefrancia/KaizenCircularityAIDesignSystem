@@ -128,7 +128,7 @@ KPI graph      388 × 297 in the library (fills its column; Stacked bar and Dura
 
 - **Screen reader:** give each card a text summary of what the chart shows, such as "Output, 1,248 units, up 4.2%". Offer the numbers as a table for people who need them.
 - **Not colour alone:** orange marks values past the target and red past the limit, and the dashed lines show both too. Parts of a whole have their names and values in the legend, and duration parts their minutes inside.
-- **Contrast:** axis labels and legends meet 4.5:1. `chart/far-below` is 3.6:1 against the card in light mode and 4.6:1 in dark. The minutes inside duration parts are 4.9:1 on category 1 and 4.6:1 on category 4 (`text/on-chart`, light mode; 5.3:1 and 5.8:1 in dark), and 5.9:1 on category 2 and 4.9:1 on category 3 (`text/on-bold`, light mode). Known issues, light mode: `chart/below-plan` is 1.9:1 against the card, under the 3:1 graphics need; the four category colours meet 3:1 against the card but are close to each other, so rely on the legend. Known issue, dark mode: the minutes on categories 2 and 3 are 3.9:1 and 3.8:1; these colours change between modes and no fixed text colour reaches 4.5:1 on them in both.
+- **Contrast:** axis labels and legends meet 4.5:1. `chart/far-below` is 3.6:1 against the card in light mode and 4.6:1 in dark. The minutes inside duration parts are 4.9:1 on category 1 and 4.6:1 on category 4 (`text/on-chart`, light mode; 5.3:1 and 5.8:1 in dark), and 5.9:1 on category 2 and 4.9:1 on category 3 (`text/on-bold`, light mode). Known issues, light mode: `chart/below-plan` is 1.9:1 against the card, under the 3:1 graphics need; the four category colours meet 3:1 against the card but are close to each other, so rely on the legend. Known issue, dark mode: the minutes on categories 2 and 3 are 3.9:1 and 3.8:1; these colours change between modes and no fixed text colour reaches 4.5:1 on them in both. Known issue, both modes: a gauge's track is 1.1:1 against the card, so its empty part hardly shows; the value above the gauge says how full it is.
 
 ## Related
 
@@ -139,6 +139,7 @@ KPI graph      388 × 297 in the library (fills its column; Stacked bar and Dura
 
 | Date | Change |
 |---|---|
+| 29 Dec 2026 | The contrast of a gauge's track is listed as a known issue |
 | 15 Dec 2026 | Both platforms: Bar can show a target and a limit, past the limit in `chart/far-below`; a summary line can take the value's place; the legend goes above or below the chart; new Duration bar type. Padding 10/16 and header gap 6 (were 10/15 and 5) |
 | 14 Dec 2026 | The value takes Key value, Medium on both platforms (it was Bold) |
 | 4 Dec 2026 | Full page: an example of each type with invented data; specs, usage and accessibility |

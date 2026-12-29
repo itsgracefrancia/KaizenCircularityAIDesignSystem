@@ -75,7 +75,7 @@ A chosen day is filled with the accent and has a white letter, as a chosen day i
 ## Usage
 
 - Use it to pick the days a weekly repeat falls on, such as an event that happens every Monday, Wednesday and Friday.
-- Days run Monday to Sunday, as the [Calendar](#/components/calendar)'s weeks do.
+- Days run Monday to Sunday, as in the week [Calendar](#/components/calendar).
 - Give it the height of the fields around it: Default or Compact.
 
 ## Accessibility

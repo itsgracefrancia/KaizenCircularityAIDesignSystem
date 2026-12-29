@@ -97,7 +97,7 @@
           "name": "background/tab-strip",
           "light": "#f4f4f5",
           "dark": "#292929",
-          "use": "Container of a Segmented control"
+          "use": "Container of a Segmented control; a gauge’s track"
         },
         {
           "name": "background/stepper",
@@ -158,12 +158,6 @@
           "light": "#191b1f",
           "dark": "#ffffff",
           "use": "Tooltips; high-emphasis inverted surfaces"
-        },
-        {
-          "name": "background/avatar",
-          "light": "#6ab7d6",
-          "dark": "#5aa9c9",
-          "use": "Kept for existing designs; the Avatar uses background/chip since 19 Dec 2026"
         },
         {
           "name": "background/avatar-overlay",
@@ -264,7 +258,7 @@
           "name": "background/track",
           "light": "#c4c7cb",
           "dark": "#48484a",
-          "use": "Progress and gauge tracks; planned bars on a timeline"
+          "use": "Progress tracks; planned bars on a timeline"
         }
       ],
       "note": "Each meaning has a subtle tint (15 %) and a bold fill here; its text is in Text, its mark in Icons and its 43 % border in Borders."

@@ -53,7 +53,7 @@ The tablet's colour tokens took new names when the tablet and desktop colours be
 | `surface/disabled-row` | `background/disabled-row` |
 | `surface/inverse` | `background/inverse` |
 | `surface/header-chip` | Removed: no use defined |
-| `surface/avatar` | `background/avatar` |
+| `surface/avatar` | `background/chip` |
 | `surface/avatar-overlay` | `background/avatar-overlay` |
 | `surface/scrim` | `background/wash` |
 | `surface/veil` | Removed: no use defined |
