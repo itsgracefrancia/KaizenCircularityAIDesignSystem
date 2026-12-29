@@ -36,7 +36,7 @@ A short code instead of an icon, such as a location's code. The item is 43 high.
 
 ## In the navigation drawer
 
-Groups of items under overline labels, 10 apart. Sign out is in destructive text.
+Groups of items under `Label caps` labels, 10 apart. Sign out is in destructive text.
 
 ```example In the navigation drawer
 <nav class="ds-nav-col" aria-label="Main">

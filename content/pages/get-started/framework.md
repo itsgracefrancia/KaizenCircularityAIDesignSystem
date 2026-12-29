@@ -10,15 +10,15 @@ lead: What this site is made of, how a component page is built, and what comes n
 | Tokens | [All tokens](#/foundations/tokens): search, group chips, light and dark values, copy |
 | Colour | [Colour](#/foundations/colour): rules, groups, meanings and charts |
 | Typography | [Typography](#/foundations/typography): font, rules, 30 styles with tablet and desktop values |
-| Spacing and grid | [Spacing](#/foundations/spacing): one scale in steps of 2, nine spacing tokens and four heights. Grids are covered by [Page templates](#/patterns/page-templates) |
+| Spacing and grid | [Spacing](#/foundations/spacing): one scale in steps of 2, nine spacing tokens and eight heights. Grids are covered by [Page templates](#/patterns/page-templates) |
 | Shape | [Shape and borders](#/foundations/shape), [Elevation](#/foundations/elevation) |
 | Icons, illustrations, logos | [Icons](#/foundations/icons): Google's Material Symbols; the [Logo](#/components/logo). Illustrations: not yet |
 | Motion | [Motion and interaction](#/foundations/motion) |
 | Accessibility | Planned |
 | Content | [Copy and content](#/foundations/content). Voice and tone, messages: planned |
-| Components | 58 components in 10 groups; tabs Examples, Specs, Usage, Changelog |
+| Components | 66 components in 10 groups; tabs Examples, Specs, Usage, Changelog |
 | Code library | Not needed yet: the system is documented for design first |
-| Patterns | [Patterns](#/patterns): the app shell, page templates, layout, data, overlays and flows |
+| Patterns | [Patterns](#/patterns): the app shell, page templates, layout, data, time, overlays and flows |
 | Release phases | [Release phases](#/get-started/release-phases): Planned, Draft, In review, Ready; Caution, Deprecated |
 | News | [Decisions log](#/whats-new); a Changelog tab per component |
 
@@ -49,7 +49,6 @@ Not yet: redirects for moved pages.
 ## Next
 
 1. Review this structure and the [release phases](#/get-started/release-phases).
-2. Add the desktop's values beside the tablet's.
-3. Give every component its full page: an example of each variant, state and size, specs, and usage with accessibility notes.
-4. Write Accessibility, Voice and tone, and Designing messages.
-5. Add the parts still missing, such as Popup, Tabs and Banner.
+2. Add the desktop's values beside the tablet's where they're still missing.
+3. Write Accessibility, Voice and tone, and Designing messages.
+4. Add the parts still missing, such as Banner.
