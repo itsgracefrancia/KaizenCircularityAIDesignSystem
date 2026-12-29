@@ -135,7 +135,7 @@ Approve, Modify and Reject are icon buttons on both platforms, inline and on a d
 
 - **Screen reader:** the mark carries no text, so name the suggestion, such as “Suggested: 400 lb”. Name the buttons Approve, Modify and Reject, and give each a [Tooltip](#/components/tooltip), as on every icon-only button. A Decision card is a group named by its title. The Pending count is a status, so a new count is read out. A Chip is a button named by its label.
 - **Keyboard:** the three buttons are in the tab order, after the value. In a decision list, card by card.
-- **Contrast:** the value is 5.6:1 in light mode and 6.2:1 in dark on a row (5.0:1 and 5.9:1 on a Selected row); the mark is 4.9:1 and 3.8:1. The Chip's label is 4.6:1 and 5.2:1 on its tint, and the Pending count 5.6:1 and 7.0:1 on a panel. On a Decision card, text is 17.2:1 and 16.3:1 collapsed and 14.4:1 and 13.4:1 expanded; a detail is 4.9:1 and 9.0:1.
+- **Contrast:** the value is 5.6:1 in light mode and 6.9:1 in dark on a row (5.0:1 and 5.9:1 on a Selected row); the mark is 4.9:1 and 4.2:1. The Chip's label is 4.6:1 and 5.7:1 on its tint, and the Pending count 5.6:1 and 7.3:1 on a panel. On a Decision card, text is 17.2:1 and 16.9:1 collapsed and 14.4:1 and 13.9:1 expanded; a detail is 4.9:1 and 9.3:1.
 
 ## Related
 

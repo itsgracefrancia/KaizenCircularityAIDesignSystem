@@ -120,7 +120,7 @@ There's no Invalid or Required state.
 - **Keyboard:** Tab moves to the checkbox. Space checks and unchecks it.
 - **Screen reader:** the label names the checkbox. Indeterminate is announced as mixed (`aria-checked="mixed"`). A checkbox without a visible label still needs a name, such as "Select F. Lastname".
 - **Touch:** tapping the label checks the box too.
-- **Contrast:** the label and the checked box meet the minimum. Known issues, light mode: the unchecked box's border is 1.3:1 against its fill, under the 3:1 that controls need (4.9:1 in dark mode); and a disabled unchecked box doesn't show at all, because it has no fill and its border, `border/input-disabled`, is transparent.
+- **Contrast:** the label and the checked box meet the minimum. Known issues, light mode: the unchecked box's border is 1.3:1 against its fill, under the 3:1 that controls need (5.4:1 in dark mode); and a disabled unchecked box doesn't show at all, because it has no fill and its border, `border/input-disabled`, is transparent.
 
 ## Content guidelines
 

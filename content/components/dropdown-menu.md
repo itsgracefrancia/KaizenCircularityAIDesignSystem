@@ -241,7 +241,7 @@ Don't put a destructive action first, or in the default colour.
 
 - **Keyboard:** Enter, Space or Down on the trigger opens the menu on its first item. Up and Down move, Home and End jump to the ends, Enter or Space picks, and Escape closes it and returns focus to the trigger. Typing a letter moves to the next item that starts with it.
 - **Screen reader:** an action menu is `role="menu"` with `menuitem` rows; Checkbox items are `menuitemcheckbox` and Radio items `menuitemradio`, with `aria-checked`. A menu that picks a value is a `listbox` with `aria-selected`. The trigger has `aria-haspopup` and `aria-expanded`; a group label names its `group`. A disabled item is `aria-disabled`.
-- **Contrast:** item text, Danger text and icons meet 4.5:1. Known issues: group labels are 2.1:1 in light mode and 2.7:1 in dark; the unchecked checkbox's border is 1.3:1 in light mode, and a disabled unchecked checkbox doesn't show, as on [Checkbox](#/components/checkbox).
+- **Contrast:** item text, Danger text and icons meet 4.5:1. Known issues: group labels are 2.1:1 in light mode and 2.8:1 in dark; the unchecked checkbox's border is 1.3:1 in light mode, and a disabled unchecked checkbox doesn't show, as on [Checkbox](#/components/checkbox).
 
 ## Content guidelines
 

@@ -4,8 +4,9 @@ lead: Dated decisions about the design system, newest first. Each one is also on
 ---
 ## 23 Dec 2026
 
-- **The past on a timeline is darker still in dark mode.** `chart/past-shade` goes from black at 20 % to 40 %, so the past's hour bands are darker than the future's lanes too, as they already are in light mode. Light mode doesn't change. [Timeline](#/components/timeline)
-- **Something out of service has its own fill.** A new token, `background/unavailable`, fills its card or table row: #fafafa in light mode and #222222 in dark mode, a small step below the card in each. [Colour](#/foundations/colour)
+- **Dark mode is darker.** Cards go from #2a2a2a to #222222 on the same #191919 page, and the other raised surfaces move down with them: bars and panels #1d1d1d, inputs #212121, table headers #292929, chips #353535, lines #313133. Recessed boxes (`background/sunken`) go from black to #131313, the same small step below a panel as in light mode. Text on a card gains contrast: primary text goes from 14.4:1 to 15.9:1. Light mode doesn't change. [Colour](#/foundations/colour)
+- **The past on a timeline is darker still in dark mode.** `chart/past-shade` goes from black at 20 % to 50 %, so the past's hour bands are darker than the future's lanes too, as they already are in light mode. Light mode doesn't change. [Timeline](#/components/timeline)
+- **Something out of service has its own fill.** A new token, `background/unavailable`, fills its card or table row: #fafafa in light mode and #191919 in dark mode, a small step below the card in each. [Colour](#/foundations/colour)
 
 ## 22 Dec 2026
 

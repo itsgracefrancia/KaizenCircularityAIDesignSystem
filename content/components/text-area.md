@@ -99,7 +99,7 @@ The same as the [Text field](#/components/text-field): Placeholder, Filled, Focu
 
 - **Keyboard:** Tab moves to the field. Enter adds a new line; it doesn't submit the form.
 - **Screen reader:** the label names the field. Link the message with `aria-describedby`; when it's Invalid, set `aria-invalid`.
-- **Contrast:** the text and label meet 4.5:1. Known issues, light mode: the placeholder is 3.5:1 and the field's border 1.3:1. In dark mode, Inactive text is 2.5:1.
+- **Contrast:** the text and label meet 4.5:1. Known issues, light mode: the placeholder is 3.5:1 and the field's border 1.3:1. In dark mode, Inactive text is 2.7:1.
 
 ## Content guidelines
 

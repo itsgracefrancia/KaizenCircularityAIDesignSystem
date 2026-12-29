@@ -194,7 +194,7 @@ Don't show a state as a grey Tag.
 
 - **Screen reader:** the label says the state; the dot and icons are decorative. In a table, the column header gives it context.
 - **Colour:** the label carries the meaning, so the state doesn't rely on colour.
-- **Contrast:** on a card, Success is 5.7:1 in light mode and 5.3:1 in dark, Information 5.3:1 and 5.4:1, Warning 4.7:1 and 5.4:1, and Danger 5.2:1 and 4.9:1. Bold: Danger is 4.8:1 in both modes, Success 6.4:1 and 8.4:1, Warning 5.2:1 and 8.4:1. AI is 4.6:1 and 5.2:1. Category uses Neutral's label; its dot isn't the only cue, since the label names the type. Known issues: Neutral and Category are 4.3:1 in light mode; Information bold is 3.5:1 in light mode and 3.2:1 in dark.
+- **Contrast:** on a card, Success is 5.7:1 in light mode and 5.9:1 in dark, Information 5.3:1 and 5.9:1, Warning 4.7:1 and 6.0:1, and Danger 5.2:1 and 5.4:1. Bold: Danger is 4.8:1 in both modes, Success 6.4:1 and 8.4:1, Warning 5.2:1 and 8.4:1. AI is 4.6:1 and 5.7:1. Category uses Neutral's label; its dot isn't the only cue, since the label names the type. Known issues: Neutral and Category are 4.3:1 in light mode; Information bold is 3.5:1 in light mode and 3.2:1 in dark.
 
 ## Related
 

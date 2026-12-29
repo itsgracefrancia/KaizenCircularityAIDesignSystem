@@ -83,7 +83,7 @@ Links hug their text: no fill, no padding. They look the same at both spacings.
 
 - **Keyboard:** Tab moves to the link; Enter follows it.
 - **Screen reader:** use `<a href>` for a link that goes somewhere and `<button>` for one that acts on the page, such as Resend. The text says where it goes; an icon-only link needs a name (`aria-label`).
-- **Contrast:** Subtle meets 4.5:1. Known issue: Default's blue is 3.5:1 in light mode and 4.4:1 on a card in dark, under 4.5:1. The underline shows it's a link without relying on colour.
+- **Contrast:** Subtle meets 4.5:1. Known issue: in light mode Default's blue is 3.5:1, under 4.5:1 (4.9:1 on a card in dark). The underline shows it's a link without relying on colour.
 
 ## Related
 

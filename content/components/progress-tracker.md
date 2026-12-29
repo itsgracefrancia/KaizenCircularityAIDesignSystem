@@ -94,7 +94,7 @@ Progress tracker   fills the width, 53 high (73 with step numbers), padding 12/1
 ## Accessibility
 
 - **Screen reader:** an ordered list named "Progress", with `aria-current="step"` on the current step. Add the state to each visited and unvisited step in text, such as "Choose items, done".
-- **Contrast:** the current label and the bars of visited steps meet the minimum. Known issues: unvisited labels are 1.9:1 in light mode and 2.4:1 in dark; the unvisited bar is 1.2:1. Without the icons, a visited step differs from an unvisited one only by colour, so show the icons where that matters.
+- **Contrast:** the current label and the bars of visited steps meet the minimum. Known issues: unvisited labels are 1.9:1 in light mode and 2.7:1 in dark; the unvisited bar is 1.2:1. Without the icons, a visited step differs from an unvisited one only by colour, so show the icons where that matters.
 
 ## Related
 

@@ -77,7 +77,7 @@ Don't swap them: a category has no dot, and a state isn't grey.
 ## Accessibility
 
 - **Screen reader:** type the label in sentence case and let the style set upper case, so it's read as a word rather than spelled out. An active Tag that holds only a number needs words, such as "2 filters".
-- **Contrast:** a default Tag is 15.7:1 in light mode and 11:1 in dark. An active Tag is 6.4:1 in light mode and 6.7:1 in dark.
+- **Contrast:** a default Tag is 15.7:1 in light mode and 12.3:1 in dark. An active Tag is 6.4:1 in light mode and 7.3:1 in dark.
 
 ## Related
 

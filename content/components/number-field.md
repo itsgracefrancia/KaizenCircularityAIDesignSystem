@@ -149,7 +149,7 @@ The library's Default field is 280 wide; in a form it fills its column. With its
 
 - **Keyboard:** Tab moves to the field. The arrow keys change the value by one when there's a stepper. The − and + buttons are in the tab order after the field.
 - **Screen reader:** the label names the field, and the unit should be part of its name or description ("Threshold, percent"). Link the message with `aria-describedby`; when it's Invalid, set `aria-invalid`. A previous value needs words, such as "was 70".
-- **Contrast:** values, labels, messages and the previous value meet 4.5:1. Known issues: in light mode the placeholder is 3.5:1, the field's border 1.3:1 and the focus border 1.9:1, all under the minimum; in dark mode an Inactive value is 2.5:1.
+- **Contrast:** values, labels, messages and the previous value meet 4.5:1. Known issues: in light mode the placeholder is 3.5:1, the field's border 1.3:1 and the focus border 1.9:1, all under the minimum; in dark mode an Inactive value is 2.7:1.
 
 ## Content guidelines
 

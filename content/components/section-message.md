@@ -80,7 +80,7 @@ Section message  padding 10/16, gap 6, radius 5
 
 - **Screen reader:** the label says what kind of message it is, so it doesn't rely on colour. A message that appears after something happens goes in a live region: `role="status"`, or `role="alert"` for an error. Name the close button, such as "Dismiss".
 - **Keyboard:** the close button is in the tab order. After it closes, move focus to the next part of the task.
-- **Contrast:** titles, messages and labels meet 4.5:1 (the Warning label is 4.7:1 in light mode and the Error label 4.9:1 on a card in dark), and the close icon 3:1.
+- **Contrast:** titles, messages and labels meet 4.5:1 (the Warning label is 4.7:1 in light mode and the Error label 5.4:1 on a card in dark), and the close icon 3:1.
 
 ## Related
 

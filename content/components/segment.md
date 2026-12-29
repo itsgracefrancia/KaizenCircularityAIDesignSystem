@@ -81,7 +81,7 @@ Segment    fills its control's height, 37 (Default) or 29 (Compact)
 - Each segment is a `role="radio"` in the control's radiogroup, named by its label.
 - An icon next to a label is decorative: hide it from screen readers.
 - The live dot isn't read out: add “live” to the segment's name, such as “Day shift, live”.
-- Known issue: the live dot is 2.2:1 on a selected segment in light mode, under the 3:1 that graphics need (5.5:1 in dark). The label carries the meaning.
+- Known issue: the live dot is 2.2:1 on a selected segment in light mode, under the 3:1 that graphics need (6.1:1 in dark). The label carries the meaning.
 - See [Segmented control](#/components/segmented-control) for keyboard use and contrast.
 
 ## Related

@@ -157,7 +157,7 @@ The library's field is 280 wide; in a form it fills its column. With its label, 
 
 - **Keyboard:** Tab moves to the field. A disabled field is skipped; an Inactive one is read-only.
 - **Screen reader:** the label names the field (`<label for>`); a field without a visible label needs `aria-label`. Mark a required field with `required`, since the * isn't read. Link the message with `aria-describedby`; when it's Invalid, set `aria-invalid`.
-- **Contrast:** values, labels and messages meet 4.5:1. Known issues: the placeholder is 3.5:1 in light mode; the border is 1.3:1 and the focus and error borders about 2:1 in both modes, under the 3:1 controls need; an Inactive value is 2.4:1 on a card in dark mode.
+- **Contrast:** values, labels and messages meet 4.5:1. Known issues: the placeholder is 3.5:1 in light mode; the border is 1.3:1 and the focus and error borders about 2:1 in both modes, under the 3:1 controls need; an Inactive value is 2.7:1 on a card in dark mode.
 
 ## Content guidelines
 

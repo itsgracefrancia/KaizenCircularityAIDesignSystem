@@ -119,7 +119,7 @@ Don't put both buttons at the right.
 
 - **Keyboard:** the control that opens it is a button. Enter or Space opens it and moves focus to the first field or the selected row. Escape closes it, like Cancel, and focus returns to the control.
 - **Screen reader:** give it `role="dialog"`, named by its title, or by its control when it has none. Set `aria-expanded` on the control and point it to the popover with `aria-controls`. A list's rows are a group named by the group label.
-- **Contrast:** the title is 17.2:1 in light mode and 16.3:1 in dark; the group label 4.9:1 and 9.0:1.
+- **Contrast:** the title is 17.2:1 in light mode and 16.9:1 in dark; the group label 4.9:1 and 9.3:1.
 
 ## Content guidelines
 

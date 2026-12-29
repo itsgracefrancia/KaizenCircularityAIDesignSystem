@@ -184,7 +184,7 @@ The Calendar picks a week or a month as well as a day. The Date picker opens it,
 - **Keyboard:** the arrow keys move by day, Page Up and Page Down by month, Home and End to the start and end of the week. Enter picks the day; Escape closes the calendar and returns focus to its field.
 - **Week and Month:** in Week, Up and Down move by week and Enter picks the week; in Month, the arrow keys move by month and Page Up and Page Down by year.
 - **Screen reader:** use a grid of day buttons named by their full date, such as "Friday, December 18, 2026". Name a week by its number and dates, such as "Week 51, December 14 to 20, 2026", and a month by its name and year. Mark today with `aria-current="date"` and the chosen days with `aria-selected`. Name the previous and next buttons "Previous month" and "Next month".
-- **Contrast:** day numbers and months meet 4.5:1. Known issues: weekday labels and week numbers are 2.1:1 in light mode and 2.7:1 in dark; the selected day's or month's text is 3.5:1 on its fill in light mode and 3.2:1 in dark.
+- **Contrast:** day numbers and months meet 4.5:1. Known issues: weekday labels and week numbers are 2.1:1 in light mode and 2.8:1 in dark; the selected day's or month's text is 3.5:1 on its fill in light mode and 3.2:1 in dark.
 
 ## Related
 

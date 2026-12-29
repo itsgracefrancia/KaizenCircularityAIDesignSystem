@@ -70,7 +70,7 @@ It has the same look as the floating action panel.
 
 - **Screen reader:** give the bar `role="toolbar"` and a name, such as “Selected rows”. Announce the count when it changes, and name the checkbox so it says what it does: “Clear selection, 2 selected”.
 - **Keyboard:** the bar's controls follow the table in the tab order; Change status opens its menu with Enter or Space.
-- **Contrast:** the count is 17.2:1 in light mode and 13.9:1 in dark; the checked box is 3.5:1 and 4.3:1 against the bar.
+- **Contrast:** the count is 17.2:1 in light mode and 15.5:1 in dark; the checked box is 3.5:1 and 4.8:1 against the bar.
 
 ## Related
 
