@@ -16,6 +16,7 @@ No client names, client screens or client data, and no links to design files or 
 | `content/pages/**/*.md` | Every other page | You write or change guidance |
 | `content/tokens/*.json` | Colour (light and dark), spacing, type, radius, elevation, icons | A value changes |
 | `assets/site.css`, `assets/site.js` | The site's styles and renderer | Rarely |
+| `assets/logo.svg`, `assets/favicon.svg`, `assets/favicon-32.png` | The logo, and the copies of its mark that browsers show in the tab | The logo changes |
 
 The site's own colours come from `content/tokens/colour.json`, so a token change shows up on the site too.
 
