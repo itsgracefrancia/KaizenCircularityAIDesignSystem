@@ -4,7 +4,7 @@ lead: The bar above the main area on every app screen: the page title and its co
 ---
 ## Rules
 
-On every app screen, above the main area. Header surface ({{token:background/panel}}), bottom 1 px {{token:border/default}}.
+On every app screen, above the main area. Fill {{token:background/panel}}, bottom 1 px {{token:border/default}}.
 
 - **Left,** 10 apart: menu button (opens the [navigation drawer](#/patterns/navigation-drawer)) · Back, on a page opened from another page rather than from the drawer · page title (a [Chip](#/components/chip) with the page name) · [Context selector](#/components/context-selector) (the location or unit the page is about) · a grouping control, when the page has one.
 - **Right,** 10 apart: page controls (a date range, a page action, a button to a related page) · live figures, when the product has them ([KPI tile](#/components/kpi-tile), App bar) · clock · notifications · avatar.

@@ -4,8 +4,8 @@ lead: A panel beside the content with grouped options or faceted filters.
 ---
 ## Rules
 
-- **Groups:** a toggle row (`arrow_drop_down`, the title in heading 3, a count in tertiary text at the right) over its options, with a 1 px rule between groups.
-- **Options:** indented under the toggle, radius 5; the selected one on the navigation-selected surface.
+- **Groups:** a toggle row (`arrow_drop_down`, the title in `Subheading`, a count in tertiary text at the right) over its options, with a 1 px rule between groups.
+- **Options:** indented under the toggle, radius 5; the selected one on `background/selected`.
 - **Records:** a list of records, such as items in progress, is a card: search at the top, the records grouped under bands, a row per record with its key figures, and the add action in a footer. The selected record is tinted, with an accent bar at its left.
 - **Faceted filter:** the options are checkboxes with a count at the right. A group with active filters shows an active count Tag and “Clear”. Nested options are indented further, with a 1 px guide line. Options with 0 matches are disabled. Long lists show three items and “Show N more”. {{decision:21 Oct 2026}}
 

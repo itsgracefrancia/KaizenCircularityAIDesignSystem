@@ -7,7 +7,7 @@ lead: Labels sit above their fields; fields pair up 20 apart and stack 16 apart.
 - The label sits above the field, as part of the input. No separate label text.
 - Two fields side by side each fill their half of the row; short fields can sit three to a row.
 - Sections 20 apart. Sizes gives each platform's gaps between fields.
-- Options with toggles: a field-label title (OPTIONS) over toggle rows (raised surface, 1 px border, radius 5, label in body strong, toggle at the right).
+- Options with toggles: a `Field label` title (Options) over toggle rows (`background/control-raised`, 1 px border, radius 5, label in `Body strong`, toggle at the right).
 - A long form goes in a Full-screen dialog (Sizes gives each platform's layout).
 - Values the form works out from its fields, such as a duration, an end time or a total, go in a [Calculated values](#/components/calculated-values) box at the end of the form.
 - Required fields show a red *.
@@ -26,5 +26,5 @@ lead: Labels sit above their fields; fields pair up 20 apart and stack 16 apart.
 - **Side by side:** 20 apart on the tablet (`space/column-gap`), 16 on the desktop. In a 400 panel, two fields are 172 wide and three short ones 109.
 - **Stacked:** 16 apart on the tablet, 12 in a desktop side panel. In a Default dialog, the body's gap of 20 on both platforms.
 - **Toggle rows** (tablet; no desktop screen uses them yet): 39 high, padding 10/16, gap 16, `background/control-raised`, 1 px `border/default`, radius 5, label `Body strong`.
-- **Full-screen forms:** on the tablet, two columns of 552, gap 20, with a 1 px `background/skeleton` divider between them, and a recap box at the end of the right column: an overline-strong label (“You're adding”) over one sentence with the values in bold. On the desktop, one column: rows of fields, then sections, each a `Label caps` title over a table card, 20 apart.
+- **Full-screen forms:** on the tablet, two columns of 552, gap 20, with a 1 px `background/skeleton` divider between them, and a recap box at the end of the right column: a `Label caps strong` label (“You're adding”) over one sentence with the values in bold. On the desktop, one column: rows of fields, then sections, each a `Label caps` title over a table card, 20 apart.
 - **Calculated values:** at the end of the form, at its full width: `background/sunken`, radius 5, padding 10/16, values 16 apart.

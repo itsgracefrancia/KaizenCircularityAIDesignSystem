@@ -41,7 +41,7 @@ lead: The card table: a card with a 1 px border, radius 5 and card elevation, a 
 
 ## Rules
 
-- **The card table:** a card with a 1 px border, radius 5 and card elevation. A header band ({{token:background/table-header}}, column labels in the overline style, secondary text), then rows on {{token:background/card}}, each with a bottom 1 px border. Header and rows have 16 side padding and 16 between columns; a row menu cell takes the place of the left padding. Rows are 39 high on the tablet and 40 on the desktop, 48 for two lines and editing; the header is 39 on both.
+- **The card table:** a card with a 1 px border, radius 5 and card elevation. A header band ({{token:background/table-header}}, column labels in `Label caps`, secondary text), then rows on {{token:background/card}}, each with a bottom 1 px border. Header and rows have 16 side padding and 16 between columns; a row menu cell takes the place of the left padding. Rows are 39 high on the tablet and 40 on the desktop, 48 for two lines and editing; the header is 39 on both.
 - **Columns:** fixed widths; a header label and its cells share one width. A cell's text stays left. Size the columns so the total fits the body.
 - **Content:** body text; secondary details in secondary text. Numbers right-aligned, with the unit after a space (6.00 %, $ XX.XX / lb). An empty numeric cell shows “-”. A status is a [Lozenge](#/components/lozenge) and a category a [Tag](#/components/tag).
 - **Parts:** a table is built from the [Table](#/components/table) row and cell components.

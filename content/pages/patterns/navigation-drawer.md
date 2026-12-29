@@ -6,7 +6,7 @@ lead: The app's main menu: an overlay at the left that opens from the menu butto
 
 - Opens from the menu button as an overlay at the left. It dims the page (black 50 %) and closes on a click outside.
 - The logo at the top, on both platforms. {{decision:22 Dec 2026}}
-- Groups, each an overline label over nav items; Settings and Sign out at the bottom, Sign out in destructive text. A group with one item has no label.
+- Groups, each a `Label caps` label over nav items; Settings and Sign out at the bottom, Sign out in destructive text. A group with one item has no label.
 - On the tablet, a nested level opens as a further column. On the desktop the drawer stays one column: a section with many pages, such as Admin, is one item that opens a page with a side nav ([Page templates](#/patterns/page-templates), B).
 
 ## Sizes

@@ -6,7 +6,7 @@ lead: Three types: Default for short forms and confirmations, Full-screen for lo
 
 In all three: the close button at the far right of the header; Cancel at the left of the footer and the primary action at the right. {{decision:28 Oct 2026}}
 
-- **Default:** short forms and confirmations. A [Modal dialog](#/components/modal-dialog) centred on the screen: a header band (title in heading 2, close), the form (padding 20, gap 20), a footer band (Cancel, primary). It hugs its height: as tall as its form. {{decision:3 Dec 2026}}
+- **Default:** short forms and confirmations. A [Modal dialog](#/components/modal-dialog) centred on the screen: a header band (title in `Heading`, close), the form (padding 20, gap 20), a footer band (Cancel, primary). It hugs its height: as tall as its form. {{decision:3 Dec 2026}}
 - **Widths:** Small 400, Medium 600, Large 800 and X-large 1000. {{decision:14 Dec 2026}} Today's 504-wide tablet dialogs move to Medium 600 when those screens are next changed. {{decision:4 Dec 2026}}
 - **Full-screen:** long forms and review screens. A container that keeps a 6 px margin on every side: a header laid out like the app bar (title; actions such as Delete on Edit; close), the body (sections 20 apart), the footer (Cancel at the left, a wide primary at the right). A read-only dialog has one Default “Close” instead.
 - **Loading:** blocks the screen while the system works. A centred modal with a spinner, a title, a message and context lines. Its spinner is 61; any other wait uses the [Spinner](#/components/spinner).
